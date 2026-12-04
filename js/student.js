@@ -6,7 +6,8 @@
   const qs = new URLSearchParams(location.search);
   const code = (qs.get('ma') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   const wantReview = qs.has('on-tap');
-  const TOK = 'bg:tok:' + code;
+  const slot = (qs.get('hs') || '').replace(/[^a-z0-9]/gi, '').slice(0, 8);   // &hs=2: thêm một học sinh trên cùng máy
+  const TOK = 'bg:tok:' + code + (slot ? ':' + slot : '');
 
   let token = localStorage.getItem(TOK);
   let st = null, lesson = null, idx = 0, ch = null, pollT = null, lastRenderKey = '';
