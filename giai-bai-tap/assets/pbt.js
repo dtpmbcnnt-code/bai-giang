@@ -27,7 +27,7 @@
   const graders = [];   // các câu chấm tự động
   const showers = [];   // hiện đáp án sau khi nộp
 
-  fetch('data/pbt-' + so + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(() => {
+  fetch('data/pbt-' + so + '.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(() => {
     $('#app').append(h('p', {}, 'Không tìm thấy phiếu này. ', h('a', { href: './' }, 'Quay lại danh sách')));
   });
 
@@ -286,7 +286,7 @@
   }
 
   function counts() {
-    const ids = [...document.querySelectorAll('textarea, .inl-unit')].length + graders.length;
+    const ids = [...document.querySelectorAll('textarea, input.inl')].length + graders.length;  // mỗi ô trống tính một
     const filled = Object.values(answers).map(v => Array.isArray(v) ? v.filter(x => x && x.trim()).length : (v !== '' && v != null ? 1 : 0)).reduce((a, b) => a + b, 0);
     return [Math.min(filled, ids), ids];
   }

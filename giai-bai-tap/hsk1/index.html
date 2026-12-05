@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HSK 1 · Phiếu bài tập</title><link rel="icon" href="../assets/logo-bk.png"><link rel="stylesheet" href="../assets/pbt.css"></head>
+<title>HSK 1 · Phiếu bài tập</title><link rel="icon" href="../assets/logo-bk.png"><link rel="stylesheet" href="../assets/pbt.css?v=20261205b"></head>
 <body>
 <header class="topbar"><a href="../"><img class="logo" src="../assets/logo-bk.png" alt="BK Chinese Education"></a><a class="brand" href="../">BK Chinese Education<small>Giải bài tập về nhà</small></a><span class="crumbs" id="crumb">HSK 1</span></header>
 <main class="wrap">
@@ -9,7 +9,7 @@
  <div class="foot"><img src="../assets/logo-bk.png" alt=""><br>BK Chinese Education · 博凯学堂</div>
 </main>
 <script>
-fetch('data/list.json').then(r => r.json()).then(list => {
+fetch('data/list.json', { cache: 'no-cache' }).then(r => r.json()).then(list => {
   const box = document.getElementById('list');
   for (const p of list) {
     const s = JSON.parse(localStorage.getItem('pbt-hsk1-' + p.so) || '{}');
