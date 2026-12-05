@@ -310,10 +310,10 @@
      "n": 3,
      "imgs": [],
      "ref": {
-      "ans": "他房间里没有人听见了。（Hoặc: 房间里没有人听见他了。）",
-      "pinyin": "Tā fángjiān lǐ méi yǒu rén tīngjiàn le.",
-      "nghia": "Trong phòng anh ấy không có ai nghe thấy rồi.",
-      "giai": "Chủ ngữ chỉ nơi chốn '他房间里' + phủ định tồn tại '没有人' + động từ bổ ngữ kết quả '听见了'."
+      "ans": "他没听见房间里有人。",
+      "pinyin": "Tā méi tīngjiàn fángjiān lǐ yǒu rén.",
+      "nghia": "Anh ấy không nghe thấy trong phòng có người.",
+      "giai": "Chủ ngữ '他' + phủ định '没' + động từ có bổ ngữ kết quả '听见' + tân ngữ là cụm chủ vị '房间里有人'. Câu phủ định với '没' thì không thêm '了' (chữ '了' trong đề là thừa)."
      },
      "kind": "text",
      "q": "了     听     他     房间     没     人     见     有     里"
@@ -644,7 +644,7 @@
      "key": "XSI2IDkgMDEgNyA0IDIgNSAxMSAzIDggMSJb",
      "ref": [
       {
-       "ans": "Thứ tự đúng: ① → ⑧ → ③ → ⑪ → ⑤ → ② → ④ → ⑦ → ⑩ → ⑨ → ⑥ A：丽丽，你喜欢什么样的衣服？(①)B：我喜欢中式的。你帮我挑一件，好吗？(⑧)A：好啊。你喜欢什么颜色的？(③)B：红色的。(⑪)A：这件怎么样？颜色、样子都不错。你试试吧。(⑤)B：你看，合适不合适？(②)A：有点儿肥，换一件瘦一点儿的。(④)A：这件瘦一点儿，怎么样？(⑦)B：这件大小很合适。你觉得呢？(⑩)A：我也觉得非常好。太谢谢你了！(⑨) （Lưu ý: Câu ⑨ là lời B cảm ơn A, và câu ⑥ '你太客气了！' là lời A đáp lại）",
+       "ans": "Thứ tự đúng: ① → ⑧ → ③ → ⑪ → ⑤ → ② → ④ → ⑦ → ⑩ → ⑨ → ⑥ A：丽丽，你喜欢什么样的衣服？(①)B：我喜欢中式的。你帮我挑一件，好吗？(⑧)A：好啊。你喜欢什么颜色的？(③)B：红色的。(⑪)A：这件怎么样？颜色、样子都不错。你试试吧。(⑤)B：你看，合适不合适？(②)A：有点儿肥，换一件瘦一点儿的。(④)A：这件瘦一点儿，怎么样？(⑦)A：这件大小很合适。你觉得呢？(⑩)B：我也觉得非常好。太谢谢你了！(⑨)A：你太客气了！(⑥)",
        "pinyin": "Lìli, nǐ xǐhuan shénmeyàng de yīfu? — Wǒ xǐhuan Zhōngshì de. Nǐ bāng wǒ tiāo yí jiàn, hǎo ma? — Hǎo a. Nǐ xǐhuan shénme yánsè de? — Hóngsè de...",
        "nghia": "Hội thoại đi chọn mua quần áo kiểu Trung Quốc màu đỏ, thử chiếc đầu hơi rộng nên đổi sang chiếc ôm hơn và cảm ơn.",
        "giai": "Mạch hội thoại theo trình tự hỏi đáp tự nhiên: Hỏi kiểu dáng (①-⑧) -> Hỏi màu sắc (③-⑪) -> Chọn và mời thử chiếc 1 (⑤) -> Hỏi độ vừa vặn và nhận xét hơi rộng (②-④) -> Đưa chiếc ôm hơn và khen vừa vặn (⑦-⑩) -> Cảm ơn và đáp lễ (⑨-⑥)."

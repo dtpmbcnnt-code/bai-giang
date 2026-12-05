@@ -67,7 +67,7 @@
       "ans": "A 今天一月一日。",
       "pinyin": "Jīntiān yīyuè yīrì.",
       "nghia": "Hôm nay là ngày 1 tháng 1.",
-      "giai": "Câu hỏi hỏi ngày tháng cụ thể ('今天几月几日？' - Hôm nay ngày mấy tháng mấy?), tờ lịch ghi '一月 01' nên trả lời trực tiếp bằng câu vị ngữ danh từ '今天一月一日。' (Bản gốc bị lặp chữ '今今天', đã sửa thành '今天')."
+      "giai": "Câu hỏi hỏi ngày tháng cụ thể ('今天几月几日？' - Hôm nay ngày mấy tháng mấy?), tờ lịch ghi '一月 01' nên trả lời trực tiếp bằng câu vị ngữ danh từ '今天一月一日。'"
      },
      "kind": "pick",
      "q": "今天几月几日？",

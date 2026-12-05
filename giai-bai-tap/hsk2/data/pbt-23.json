@@ -198,7 +198,7 @@
       "giai": "Biểu thị sự việc sắp xảy ra dùng cấu trúc '快 + Số lượng/Động từ + 了'."
      },
      "kind": "text",
-     "q": "他今年二十一岁，二十二岁了。（Ghi chú: Câu gốc bị rớt từ chỉ sắp sửa）"
+     "q": "他今年二十一岁，二十二岁了。"
     },
     {
      "n": 4,
@@ -252,10 +252,10 @@
      "n": 8,
      "imgs": [],
      "ref": {
-      "ans": "他们在操场上正在比赛，咱们去看看吧。",
-      "pinyin": "Tāmen zài cāochǎng shàng zhèngzài bǐsài, zánmen qù kànkan ba.",
+      "ans": "他们正在操场上比赛，咱们去看看吧。",
+      "pinyin": "Tāmen zhèng zài cāochǎng shàng bǐsài, zánmen qù kànkan ba.",
       "nghia": "Bọn họ đang thi đấu trên sân vận động, chúng ta ra xem đi.",
-      "giai": "Chủ ngữ ('他们') phải đặt lên đầu câu trước cụm giới từ chỉ địa điểm ('在操场上')."
+      "giai": "Khi có cụm địa điểm '在操场上', phó từ '正' đứng trước và gộp thành '正在操场上 + Động từ'; không lặp '在' hai lần ('在操场上正在比赛'). Chủ ngữ '他们' nên đặt đầu câu."
      },
      "kind": "text",
      "q": "在操场上他们正在比赛，咱们去看看吧。"

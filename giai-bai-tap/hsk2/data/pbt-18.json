@@ -89,7 +89,7 @@
      "n": 2,
      "imgs": [],
      "ref": {
-      "ans": "我常常常用毛笔写汉字。（Hoặc: 我常常用毛笔写汉字。）",
+      "ans": "我常常用毛笔写汉字。",
       "pinyin": "Wǒ chángcháng yòng máobǐ xiě Hànzì.",
       "nghia": "Tôi thường dùng bút lông viết chữ Hán.",
       "giai": "Cụm giới từ chỉ công cụ '用毛笔' (bằng bút lông) phải đứng TRƯỚC động từ chính '写汉字' (viết chữ Hán), không đặt ở cuối câu như tiếng Việt."
@@ -379,10 +379,10 @@
      "n": 3,
      "imgs": [],
      "ref": {
-      "ans": "D 我非常喜欢大海，每个星期天我都去海边看大海。（Hoặc phương án D: 每个星期天我都去海边看大海）",
+      "ans": "D 我非常喜欢大海，每个星期天我都去海边看大海。",
       "pinyin": "Wǒ fēicháng xǐhuan dàhǎi, měi ge Xīngqītiān wǒ dōu qù hǎibiān kàn dàhǎi.",
       "nghia": "Tôi rất thích biển, Chủ nhật nào tôi cũng ra bờ biển ngắm biển.",
-      "giai": "Lưu ý ở phương án D trong bảng đề: '每个星期天都去海边看大海' (lược chủ ngữ 我 đã xuất hiện ở vế 1, dùng cấu trúc 每...都... đúng ngữ pháp nhất; phương án B sai vì đặt 都 trước 每个星期天)."
+      "giai": "Cấu trúc '每……都……': cụm thời gian '每个星期天' đứng trước, phó từ '都' đứng sau chủ ngữ và trước động từ. Phương án B sai vì đặt '都' trước '每个星期天'."
      },
      "kind": "pick",
      "q": "我非常喜欢大海， ____ 。",
