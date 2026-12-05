@@ -5,13 +5,15 @@
   {
    "zh": "把下列形容词分成各组反义词",
    "vi": "Chọn ra các cặp từ trái nghĩa",
-   "intro": [],
+   "intro": [
+    "重   少   轻   难   新   白   多   容易   旧   黑"
+   ],
    "notes": [],
    "items": [
     {
      "n": 1,
      "kind": "text",
-     "q": "重   少   轻   难   新   白   多   容易   旧   黑\n\n____ ><   ____",
+     "q": "____ ><   ____",
      "imgs": [],
      "ref": {
       "ans": "重 (zhòng - nặng)   ><   轻 (qīng - nhẹ)"

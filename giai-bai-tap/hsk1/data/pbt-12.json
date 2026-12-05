@@ -5,13 +5,15 @@
   {
    "zh": "用适当的疑问代词填空",
    "vi": "Chọn đại từ nghi vấn thích hợp điền vào chỗ trống",
-   "intro": [],
+   "intro": [
+    "谁   什么   哪   几   多少   哪儿"
+   ],
    "notes": [],
    "items": [
     {
      "n": 1,
      "kind": "text",
-     "q": "谁   什么   哪   几   多少   哪儿\n\n我不知道他是 ____ 国人。",
+     "q": "我不知道他是 ____ 国人。",
      "imgs": [],
      "ref": {
       "ans": "哪: 我不知道他是哪国人。 (Tôi không biết anh ấy là người nước nào.) — 哪 + Lượng từ/Danh từ (哪国人)."
