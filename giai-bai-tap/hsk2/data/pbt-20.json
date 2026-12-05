@@ -1,0 +1,373 @@
+{
+ "so": 20,
+ "topic": "祝你生日快乐 (Chúc bạn sinh nhật vui vẻ) — Cách diễn đạt ngày tháng năm, tuổi tác & câu vị ngữ danh từ",
+ "sections": [
+  {
+   "zh": "查一查词典然后连线",
+   "vi": "Tra từ điển rồi nối các thông tin có liên quan",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "match",
+     "left": [
+      "劳动节 (láodòngjié)",
+      "元旦 (Yuándàn)",
+      "圣诞节 (Shèngdànjié)",
+      "国庆节 (Guóqìngjié)"
+     ],
+     "right": [
+      "img/20-image1.jpg",
+      "img/20-image2.jpg",
+      "img/20-image3.jpg",
+      "img/20-image4.jpg"
+     ],
+     "key": "XTIgLDEgLDAgLDNb",
+     "ref": [
+      {
+       "ans": "劳动节  ↔  Tờ lịch số 4 (五月 01 - Ngày 1 tháng 5) 五月一日是国际劳动节。",
+       "pinyin": "Wǔyuè yīrì shì Guójì Láodòngjié.",
+       "nghia": "Ngày 1 tháng 5 là ngày Quốc tế Lao động.",
+       "giai": "劳动节 (Láodòngjié) là ngày Quốc tế Lao động, rơi vào ngày 01/05 (五月一日)."
+      },
+      {
+       "ans": "元旦  ↔  Tờ lịch số 1 (一月 01 - Ngày 1 tháng 1) 一月一日是元旦。",
+       "pinyin": "Yīyuè yīrì shì Yuándàn.",
+       "nghia": "Ngày 1 tháng 1 là Tết Dương lịch.",
+       "giai": "元旦 (Yuándàn) là Tết Dương lịch (Tết Tây), rơi vào ngày 01/01 (一月一日)."
+      },
+      {
+       "ans": "圣诞节  ↔  Tờ lịch số 2 (十二月 25 - Ngày 25 tháng 12) 十二月二十五日是圣诞节。",
+       "pinyin": "Shí'èryuè èrshíwǔrì shì Shèngdànjié.",
+       "nghia": "Ngày 25 tháng 12 là Lễ Giáng sinh.",
+       "giai": "圣诞节 (Shèngdànjié) là Lễ Giáng sinh (Noel), rơi vào ngày 25/12 (十二月二十五日)."
+      },
+      {
+       "ans": "国庆节  ↔  Tờ lịch số 3 (十月 01 - Ngày 1 tháng 10) 十月一日是中国的国庆节。",
+       "pinyin": "Shíyuè yīrì shì Zhōngguó de Guóqìngjié.",
+       "nghia": "Ngày 1 tháng 10 là ngày Quốc khánh của Trung Quốc.",
+       "giai": "国庆节 (Guóqìngjié) là ngày Quốc khánh; Quốc khánh nước CHND Trung Hoa là ngày 01/10 (十月一日)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "看图选择正确的回答",
+   "vi": "Căn cứ vào hình vẽ chọn câu trả lời đúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/20-image5.jpg"
+     ],
+     "ref": {
+      "ans": "A 今天一月一日。",
+      "pinyin": "Jīntiān yīyuè yīrì.",
+      "nghia": "Hôm nay là ngày 1 tháng 1.",
+      "giai": "Câu hỏi hỏi ngày tháng cụ thể ('今天几月几日？' - Hôm nay ngày mấy tháng mấy?), tờ lịch ghi '一月 01' nên trả lời trực tiếp bằng câu vị ngữ danh từ '今天一月一日。' (Bản gốc bị lặp chữ '今今天', đã sửa thành '今天')."
+     },
+     "kind": "pick",
+     "q": "今天几月几日？",
+     "options": [
+      "今天一月一日。",
+      "今天是圣诞节。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/20-image6.jpg"
+     ],
+     "ref": {
+      "ans": "A 昨天是十二月二十五日。",
+      "pinyin": "Zuótiān shì shí'èryuè èrshíwǔrì.",
+      "nghia": "Hôm qua là ngày 25 tháng 12.",
+      "giai": "Tờ lịch ghi hôm nay là ngày 26 tháng 12 ('十二月 26'), suy ra hôm qua ('昨天') là ngày 25 tháng 12 ('十二月二十五日')."
+     },
+     "kind": "pick",
+     "q": "昨天是几月几日？",
+     "options": [
+      "昨天是十二月二十五日。",
+      "昨天是元旦。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/20-image7.jpg"
+     ],
+     "ref": {
+      "ans": "B 明天是中国的国庆节。",
+      "pinyin": "Míngtiān shì Zhōngguó de Guóqìngjié.",
+      "nghia": "Ngày mai là ngày Quốc khánh của Trung Quốc.",
+      "giai": "Tờ lịch ghi hôm nay là ngày 30 tháng 9 ('九月 30'). Tháng 9 có 30 ngày nên ngày mai ('明天') là ngày 1 tháng 10 (十月一日) — chính là Quốc khánh Trung Quốc ('中国的国庆节'). Phương án A ghi '十月二日' (ngày 2/10) nên sai."
+     },
+     "kind": "pick",
+     "q": "明天是几月几日？",
+     "options": [
+      "明天是十月二日。",
+      "明天是中国的国庆节。"
+     ],
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "今天（是）一九八六年五月四日。",
+      "pinyin": "Jīntiān (shì) yījiǔbāliù nián wǔyuè sìrì.",
+      "nghia": "Hôm nay là ngày 4 tháng 5 năm 1986.",
+      "giai": "Sai ở chữ '第' (thứ tự). Năm trong tiếng Hán đọc từng con số trực tiếp + 年 (一九八六年), KHÔNG thêm '第' phía trước."
+     },
+     "kind": "text",
+     "q": "今天第一九八六年五月四日。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "你的老板今年多大了？",
+      "pinyin": "Nǐ de lǎobǎn jīnnián duō dà le?",
+      "nghia": "Sếp của bạn năm nay bao nhiêu tuổi rồi?",
+      "giai": "'几岁' chỉ dùng để hỏi tuổi trẻ em dưới 10 tuổi. Hỏi tuổi người lớn (đặc biệt là cấp trên/sếp) phải dùng '多大' hoặc lịch sự hơn là '多大年纪'."
+     },
+     "kind": "text",
+     "q": "你的老板今年几岁了？"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "他是美国人。（Hoặc: 他是美国的。）",
+      "pinyin": "Tā shì Měiguórén.",
+      "nghia": "Anh ấy là người Mỹ.",
+      "giai": "Câu phán đoán nêu quốc tịch bắt buộc phải có động từ '是' (không được lược bỏ '是' ở thể khẳng định) và thêm '人' thành '美国人'."
+     },
+     "kind": "text",
+     "q": "他美国的。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我明年大学毕业。",
+      "pinyin": "Wǒ míngnián dàxué bìyè.",
+      "nghia": "Sang năm tôi tốt nghiệp đại học.",
+      "giai": "'毕业' là động từ ly hợp (bản thân '业' đã mang nghĩa việc học), KHÔNG mang tân ngữ trực tiếp phía sau. Phải đưa '大学' lên trước làm định ngữ/chủ ngữ nhỏ: '大学毕业' hoặc '从大学毕业'."
+     },
+     "kind": "text",
+     "q": "我明年毕业大学。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "明天是9月8号星期三。",
+      "pinyin": "Míngtiān shì jiǔyuè bāhào xīngqīsān.",
+      "nghia": "Ngày mai là thứ Tư ngày 8 tháng 9.",
+      "giai": "Trật tự thời gian trong tiếng Hán luôn đi từ đơn vị LỚN đến NHỎ: Năm → Tháng → Ngày → Thứ (9月 → 8号 → 星期三)."
+     },
+     "kind": "text",
+     "q": "明天是星期三8号9月。"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "你哪年出生？",
+      "pinyin": "Nǐ nǎ nián chūshēng?",
+      "nghia": "Bạn sinh năm nào?",
+      "giai": "Hỏi về năm sinh cụ thể trong dãy nhiều năm ('năm nào'), dùng đại từ nghi vấn '哪年', không dùng '几年' (几年 hỏi số lượng bao nhiêu năm)."
+     },
+     "kind": "text",
+     "q": "你几年出生？"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "我打算在美国学习十个月。",
+      "pinyin": "Wǒ dǎsuan zài Měiguó xuéxí shí ge yuè.",
+      "nghia": "Tôi dự định học ở Mỹ 10 tháng.",
+      "giai": "Phân biệt điểm thời gian và khoảng thời gian: '十月' là tháng 10 (điểm thời gian); '十个月' là 10 tháng (bổ ngữ thời lượng diễn tả khoảng thời gian kéo dài)."
+     },
+     "kind": "text",
+     "q": "我打算在美国学习十月。"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "越南的国庆节是九月二日（二号）。",
+      "pinyin": "Yuènán de Guóqìngjié shì jiǔyuè èrrì (èrhào).",
+      "nghia": "Quốc khánh của Việt Nam là ngày 2 tháng 9.",
+      "giai": "Chỉ ngày trong tháng (điểm thời gian) dùng '日' (văn viết) hoặc '号' (khẩu ngữ). Chữ '天' chỉ số lượng ngày ('hai ngày'), không dùng để nói ngày mùng 2."
+     },
+     "kind": "text",
+     "q": "越南的国庆节是九月二天。"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "他们家每年都去中国旅行。",
+      "pinyin": "Tāmen jiā měi nián dōu qù Zhōngguó lǚxíng.",
+      "nghia": "Nhà họ năm nào cũng đi Trung Quốc du lịch.",
+      "giai": "Các danh từ chỉ thời gian mang tính đơn vị như '年' (năm), '天' (ngày) đi trực tiếp sau '每' thành '每年', '每天', KHÔNG thêm lượng từ '个' ở giữa."
+     },
+     "kind": "text",
+     "q": "他们家每个年都去中国旅行。"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "爸爸打电话告诉我，下个星期他要来河内看我。",
+      "pinyin": "Bàba dǎ diànhuà gàosu wǒ, xià ge xīngqī tā yào lái Hénèi kàn wǒ.",
+      "nghia": "Bố gọi điện thoại bảo tôi tuần sau bố sẽ đến Hà Nội thăm tôi.",
+      "giai": "Sai trật tự động từ + tân ngữ: '告诉' là động từ mang tân ngữ trực tiếp phía sau ('告诉我' - bảo tôi), không đặt tân ngữ '我' trước động từ '告诉'."
+     },
+     "kind": "text",
+     "q": "爸爸打电话我告诉下个星期他要来河内看我。"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "我的几个中国朋友送我一些很漂亮的生日礼物。",
+      "pinyin": "Wǒ de jǐ ge Zhōngguó péngyou sòng wǒ yìxiē hěn piàoliang de shēngri lǐwù.",
+      "nghia": "Mấy người bạn Trung Quốc của tôi tặng tôi một số món quà sinh nhật rất đẹp.",
+      "giai": "Câu hai tân ngữ với động từ '送' (tặng ai cái gì): Chủ ngữ ('我的几个中国朋友') + Động từ ('送') + Tân ngữ gián tiếp ('我') + Tân ngữ trực tiếp ('一些很漂亮的生日礼物')."
+     },
+     "kind": "text",
+     "q": "朋友     的     生日     中国     几个     一些     很     送我     漂亮     礼物     我的"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "今年我的生日正好是星期六。（Hoặc: 我的生日今年正好是星期六。）",
+      "pinyin": "Jīnnián wǒ de shēngri zhènghǎo shì xīngqīliù.",
+      "nghia": "Sinh nhật của tôi năm nay đúng vào thứ Bảy.",
+      "giai": "Phó từ '正好' (đúng lúc, vừa khéo) đứng trước động từ '是' để nhấn mạnh sự trùng hợp về thời gian."
+     },
+     "kind": "text",
+     "q": "今年     正好     我     是     的     星期六     生日"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "孩子也有不高兴的时候。",
+      "pinyin": "Háizi yě yǒu bù gāoxìng de shíhou.",
+      "nghia": "Trẻ con cũng có lúc không vui.",
+      "giai": "Cấu trúc '有 + [Định ngữ] + 的时候' (có lúc...): '不高兴的' làm định ngữ bổ nghĩa cho '时候'."
+     },
+     "kind": "text",
+     "q": "也     时候     有     孩子     高兴     不     的"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我收到了你寄给我的生日礼物。",
+      "pinyin": "Wǒ shōudào le nǐ jì gěi wǒ de shēngri lǐwù.",
+      "nghia": "Tôi đã nhận được quà sinh nhật bạn gửi cho tôi.",
+      "giai": "Cụm chủ vị '你寄给我' + '的' làm định ngữ bổ nghĩa cho danh từ trung tâm '生日礼物'."
+     },
+     "kind": "text",
+     "q": "收到了     你     礼物     生日     寄     给我     的     我"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "我准备在房间里举行个生日晚会。",
+      "pinyin": "Wǒ zhǔnbei zài fángjiān lǐ jǔxíng ge shēngri wǎnhuì.",
+      "nghia": "Tôi chuẩn bị tổ chức một buổi tiệc sinh nhật ở trong phòng.",
+      "giai": "Trật tự chuẩn: Chủ ngữ ('我') + Động từ năng nguyện ('准备') + Trạng ngữ chỉ địa điểm ('在房间里') + Động từ ('举行') + Tân ngữ ('(一)个生日晚会')."
+     },
+     "kind": "text",
+     "q": "准备     我     房间     个     在     生日     举行     里     晚会"
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "我打算在我的房间里举行一个生日晚会。",
+      "pinyin": "Wǒ dǎsuan zài wǒ de fángjiān lǐ jǔxíng yí ge shēngri wǎnhuì.",
+      "nghia": "Tôi dự định sẽ tổ chức một buổi sinh nhật tại phòng tôi.",
+      "giai": "'Dự định' dùng '打算' (hoặc '准备'); trạng ngữ địa điểm '在我的房间里' đặt trước động từ '举行' (tổ chức)."
+     },
+     "kind": "text",
+     "q": "Tôi dự định sẽ tổ chức một buổi sinh nhật tại phòng tôi."
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "王兰今年二十一岁，明年她就大学毕业了。（Hoặc: 明年她大学毕业。）",
+      "pinyin": "Wáng Lán jīnnián èrshíyī suì, míngnián tā jiù dàxué bìyè le.",
+      "nghia": "Vương Lan năm nay 21 tuổi. Sang năm bạn ấy sẽ tốt nghiệp đại học.",
+      "giai": "Nêu tuổi dùng câu vị ngữ danh từ '王兰今年二十一岁' (không cần '是'); 'tốt nghiệp đại học' dịch là '大学毕业' (tránh viết '毕业大学')."
+     },
+     "kind": "text",
+     "q": "Vương Lan năm nay 21 tuổi. Sang năm bạn ấy sẽ tốt nghiệp đại học."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "祝你生日快乐，这是送给你的礼物。",
+      "pinyin": "Zhù nǐ shēngri kuàilè, zhè shì sòng gěi nǐ de lǐwù.",
+      "nghia": "Chúc bạn sinh nhật vui vẻ, đây là quà tặng bạn.",
+      "giai": "Mẫu câu chúc mừng cố định '祝你……' + lời chúc; 'quà tặng bạn' dịch là '送给你的礼物'."
+     },
+     "kind": "text",
+     "q": "Chúc bạn sinh nhật vui vẻ, đây là quà tặng bạn."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "你弟弟今年多大了？（Hoặc nếu em trai còn nhỏ dưới 10 tuổi: 你弟弟今年几岁了？）",
+      "pinyin": "Nǐ dìdi jīnnián duō dà le?",
+      "nghia": "Năm nay em trai bạn bao nhiêu tuổi rồi?",
+      "giai": "Vì câu tiếng Việt chưa rõ độ tuổi của người em trai, dùng '多大了' là cách hỏi phổ biến và an toàn nhất (nếu biết chắc em nhỏ dưới 10 tuổi có thể dùng '几岁了')."
+     },
+     "kind": "text",
+     "q": "Năm nay em trai bạn bao nhiêu tuổi rồi?"
+    }
+   ]
+  }
+ ]
+}

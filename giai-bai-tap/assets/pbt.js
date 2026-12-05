@@ -1,0 +1,244 @@
+// Làm bài & chấm tự động phiếu bài tập. Dữ liệu: hsk2/data/pbt-<số>.json
+(function () {
+  const $ = (s, el = document) => el.querySelector(s);
+  const h = (tag, attrs = {}, ...kids) => {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === 'class') el.className = v;
+      else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+      else if (v !== undefined && v !== null && v !== false) el.setAttribute(k, v);
+    }
+    for (const c of kids.flat()) if (c !== null && c !== undefined) el.append(c.nodeType ? c : document.createTextNode(c));
+    return el;
+  };
+  const dec = k => JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(k), c => c.charCodeAt(0)).reverse()));
+  const LET = 'ABCDEF';
+  const CIRC = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
+
+  const so = new URLSearchParams(location.search).get('so');
+  const KEY = 'pbt-hsk2-' + so;
+  let state = JSON.parse(localStorage.getItem(KEY) || '{"a":{}}');
+  const save = () => localStorage.setItem(KEY, JSON.stringify(state));
+  const answers = state.a;
+  const graders = [];   // các câu chấm tự động
+  const showers = [];   // hiện đáp án sau khi nộp
+
+  fetch('data/pbt-' + so + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(render).catch(() => {
+    $('#app').append(h('p', {}, 'Không tìm thấy phiếu này. ', h('a', { href: './' }, 'Quay lại danh sách')));
+  });
+
+  function render(d) {
+    document.title = 'Phiếu bài tập số ' + d.so + ' · HSK 2';
+    $('#crumb').textContent = 'HSK 2 · Phiếu số ' + d.so;
+    const app = $('#app');
+    app.append(h('div', { class: 'hero' },
+      h('div', {}, h('h1', {}, 'Phiếu bài tập số ' + d.so), h('p', { class: 'zh' }, d.topic),
+        h('div', { class: 'bubble' }, 'Làm xong tất cả rồi bấm “Nộp bài” ở cuối trang nhé!')),
+      h('img', { class: 'hac', src: '../assets/hac.png', alt: '' })));
+    const resBox = h('div', { id: 'result' });
+    app.append(resBox);
+    d.sections.forEach((s, si) => app.append(section(s, si)));
+    const bar = h('div', { class: 'submitbar' },
+      h('span', { class: 'prog', id: 'prog' }),
+      h('button', { class: 'btn primary', id: 'submit', onclick: submit }, 'Nộp bài'),
+      h('button', { class: 'btn', id: 'redo', onclick: redo, style: 'display:none' }, 'Làm lại'));
+    document.body.append(bar);
+    updateProg();
+    if (state.done) finish(false);
+  }
+
+  function section(s, si) {
+    const box = h('section', { class: 'sec' },
+      h('h2', {}, '一二三四五六七八九十'[si] + '、', h('span', { class: 'zh' }, s.zh)),
+      h('div', { class: 'vi' }, s.vi));
+    if (s.intro && s.intro.length) box.append(h('div', { class: 'intro' }, s.intro.join('\n')));
+    if (s.gallery) box.append(h('div', { class: 'gallery' }, s.gallery.map(g => h('figure', {}, h('img', { src: g.img, alt: g.cap, loading: 'lazy' }), h('figcaption', { class: 'zh' }, g.cap)))));
+    s.items.forEach((it, ii) => box.append(item(it, si + '.' + ii, s.items.length > 1 ? it.n || ii + 1 : null)));
+    if (s.notes && s.notes.length) {
+      const n = h('div', { class: 'notes', style: 'display:none' }, s.notes.join('\n'));
+      showers.push(() => n.style.display = 'block');
+      box.append(n);
+    }
+    return box;
+  }
+
+  function qhead(it, num) {
+    const row = h('div', { class: 'qline' });
+    if (num) row.append(h('span', { class: 'qn' }, num));
+    if (it.q) row.append(h('div', { class: 'qt' }, it.q));
+    return row;
+  }
+  function pics(list, big) {
+    return list && list.length ? h('div', { class: 'pics' + (big ? ' big-pic' : '') }, list.map(src => h('img', { src, alt: 'Hình', loading: 'lazy' }))) : null;
+  }
+
+  function item(it, id, num) {
+    const box = h('div', { class: 'q' });
+    if (it.kind === 'fill') box.append(fillItem(it, id, num));
+    else if (it.kind === 'order') box.append(orderItem(it, id));
+    else if (it.kind === 'match') box.append(matchItem(it, id));
+    else {
+      box.append(...[qhead(it, num), pics(it.imgs, it.kind === 'text' && !num)].filter(Boolean));
+      if (it.kind === 'pick' || it.kind === 'pickimg') box.append(pickItem(it, id));
+      else box.append(textItem(id, it));
+    }
+    const refBox = h('div');
+    box.append(refBox);
+    showers.push(() => refBox.replaceChildren(...[].concat(it.ref).filter(Boolean).map((r, i) => refEl(r, it.kind === 'text'))));
+    return box;
+  }
+
+  function pickItem(it, id) {
+    const key = dec(it.key)[0];
+    const short = it.letters || it.kind === 'pickimg' || it.options.every(o => o.length <= 6);
+    const wrap = h('div', { class: 'opts' + (short ? '' : ' col') });
+    const btns = it.options.map((o, i) => {
+      const b = h('button', { type: 'button', class: 'opt' + (it.kind === 'pickimg' ? ' img' : ''), onclick: () => {
+        if (state.done) return;
+        answers[id] = i; save(); btns.forEach((x, j) => x.classList.toggle('sel', j === i)); updateProg();
+      } }, it.letters ? h('b', {}, o) : [h('b', {}, LET[i] + '.'), it.kind === 'pickimg' ? h('img', { src: o, alt: 'Hình ' + LET[i] }) : h('span', {}, o)]);
+      if (answers[id] === i) b.classList.add('sel');
+      return b;
+    });
+    wrap.append(...btns);
+    graders.push({ id, check: () => {
+      const ok = answers[id] === key;
+      btns.forEach((b, j) => { b.disabled = true; if (j === key) b.classList.add('right'); else if (j === answers[id]) b.classList.add('wrong'); });
+      wrap.after(h('span', { class: 'mark ' + (ok ? 'right' : 'wrong') }, ok ? '✓ Đúng' : '✗ Chưa đúng'));
+      return [ok ? 1 : 0, 1];
+    } });
+    return wrap;
+  }
+
+  function fillItem(it, id, num) {
+    const acc = dec(it.key);
+    const parts = it.q.split('{{}}');
+    const sels = [];
+    const line = h('div', { class: 'qt' });
+    parts.forEach((p, i) => {
+      line.append(p);
+      if (i < parts.length - 1) {
+        const bid = id + '.' + i;
+        const s = h('select', { class: 'blank', onchange: () => { answers[bid] = s.value; save(); updateProg(); } },
+          h('option', { value: '' }, '……'), it.options.map(o => h('option', { value: o }, o)));
+        s.value = answers[bid] || '';
+        sels.push([s, bid, acc[i] || []]);
+        line.append(s);
+      }
+    });
+    sels.forEach(([, bid]) => graders.push({ id: bid, check: () => {
+      const [s, , ok] = sels.find(x => x[1] === bid);
+      const good = ok.includes(answers[bid]);
+      s.disabled = true; s.classList.add(good ? 'right' : 'wrong');
+      if (!good && ok.length) s.title = 'Đáp án: ' + ok.join(' / ');
+      return [good ? 1 : 0, 1];
+    } }));
+    const row = h('div', { class: 'qline' });
+    if (num) row.append(h('span', { class: 'qn' }, num));
+    row.append(line);
+    return h('div', {}, row, pics(it.imgs));
+  }
+
+  function orderItem(it, id) {
+    const alts = dec(it.key);
+    const cur = () => (answers[id] || '').split(' ').filter(Boolean);
+    const out = h('div', { class: 'order-out' });
+    const btns = it.sents.map(s => {
+      const n = String(CIRC.indexOf(s[0]) + 1);
+      return h('button', { type: 'button', class: 'opt', 'data-n': n, onclick: () => {
+        if (state.done || cur().includes(n)) return;
+        answers[id] = cur().concat(n).join(' '); save(); paint(); updateProg();
+      } }, s);
+    });
+    const paint = () => {
+      const c = cur();
+      out.textContent = c.length ? c.map(n => CIRC[n - 1]).join(' → ') : 'Bấm lần lượt từng câu theo thứ tự đúng…';
+      btns.forEach(b => b.classList.toggle('used', c.includes(b.dataset.n)));
+    };
+    const clear = h('button', { type: 'button', class: 'linkbtn', onclick: () => { if (state.done) return; delete answers[id]; save(); paint(); updateProg(); } }, 'Xếp lại từ đầu');
+    paint();
+    graders.push({ id, check: () => {
+      const ok = alts.includes(cur().join(' '));
+      out.classList.add(ok ? 'right' : 'wrong'); clear.remove();
+      return [ok ? 1 : 0, 1];
+    } });
+    return h('div', {}, h('div', { class: 'order-list' }, btns), out, clear);
+  }
+
+  function matchItem(it, id) {
+    const key = dec(it.key);
+    const cal = h('div', { class: 'cal' }, it.right.map((src, i) => h('figure', {}, h('img', { src, alt: 'Tờ lịch ' + (i + 1) }), 'Tờ lịch ' + (i + 1))));
+    const rows = it.left.map((name, i) => {
+      const bid = id + '.' + i;
+      const s = h('select', { class: 'blank', onchange: () => { answers[bid] = s.value; save(); updateProg(); } },
+        h('option', { value: '' }, '……'), it.right.map((_, j) => h('option', { value: String(j) }, 'Tờ lịch ' + (j + 1))));
+      s.value = answers[bid] ?? '';
+      graders.push({ id: bid, check: () => {
+        const ok = answers[bid] === String(key[i]);
+        s.disabled = true; s.classList.add(ok ? 'right' : 'wrong');
+        return [ok ? 1 : 0, 1];
+      } });
+      return h('div', { class: 'match-row' }, h('span', { class: 'qn' }, i + 1), name, ' ↔ ', s);
+    });
+    return h('div', {}, cal, h('div', { class: 'match' }, rows));
+  }
+
+  function textItem(id, it) {
+    const lines = Math.min(8, Math.max(2, (it.q || '').split('\n').length));
+    const t = h('textarea', { rows: lines, placeholder: 'Viết câu trả lời của em…', oninput: () => { answers[id] = t.value; save(); updateProg(); } });
+    t.value = answers[id] || '';
+    showers.push(() => t.readOnly = true);
+    return t;
+  }
+
+  function refEl(r, isText) {
+    if (!r || !r.ans) return null;
+    const box = h('div', { class: 'ref' },
+      h('div', { class: 'lab' }, isText ? 'Đáp án tham khảo' : 'Đáp án'),
+      h('div', { class: 'ans' }, r.ans.replace(/[【】]/g, '')));
+    if (r.pinyin) box.append(h('div', { class: 'py' }, r.pinyin));
+    if (r.nghia) box.append(h('div', { class: 'ng' }, r.nghia));
+    if (r.giai) box.append(h('details', {}, h('summary', {}, 'Giải thích'), r.giai));
+    return box;
+  }
+
+  function counts() {
+    const ids = [...document.querySelectorAll('textarea')].length + graders.length;
+    const filled = Object.values(answers).filter(v => v !== '' && v !== undefined && v !== null).length;
+    return [Math.min(filled, ids), ids];
+  }
+  function updateProg() {
+    const [f, t] = counts();
+    $('#prog').textContent = state.done ? 'Đã nộp' : `Đã làm ${f}/${t}`;
+  }
+
+  function submit() {
+    const [f, t] = counts();
+    if (f < t && !confirm(`Em còn ${t - f} chỗ chưa làm. Vẫn nộp bài chứ?`)) return;
+    state.done = true; save();
+    finish(true);
+  }
+
+  function finish(scroll) {
+    let got = 0, all = 0;
+    graders.forEach(g => { const [a, b] = g.check(); got += a; all += b; });
+    showers.forEach(f => f());
+    const pct = all ? got / all : 1;
+    const msg = pct === 1 ? 'Xuất sắc! Em làm đúng hết phần trắc nghiệm.' : pct >= .8 ? 'Giỏi lắm! Xem lại vài câu sai nhé.' : pct >= .5 ? 'Khá rồi! Đọc kỹ phần giải thích để nhớ lâu hơn.' : 'Cố lên! Xem đáp án và giải thích rồi làm lại nhé.';
+    $('#result').replaceChildren(h('div', { class: 'result' },
+      h('img', { class: 'hac', src: '../assets/hac.png', alt: '' }),
+      h('div', {}, h('div', { class: 'score' }, `${got}/${all}`),
+        h('p', {}, 'Phần trắc nghiệm đúng ' + got + ' trên ' + all + ' câu. ' + msg),
+        h('p', { class: 'muted', style: 'font-size:.9em' }, 'Phần tự luận: so bài của em với đáp án tham khảo bên dưới từng câu.'))));
+    $('#submit').style.display = 'none';
+    $('#redo').style.display = '';
+    updateProg();
+    if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function redo() {
+    if (!confirm('Xóa hết bài đã làm của phiếu này để làm lại?')) return;
+    localStorage.removeItem(KEY);
+    location.reload();
+  }
+})();

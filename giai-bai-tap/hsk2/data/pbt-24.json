@@ -1,0 +1,625 @@
+{
+ "so": 24,
+ "topic": "我想学太极拳 — Động từ năng nguyện (会 / 能 / 可以 / 想 / 要 / 应该)",
+ "sections": [
+  {
+   "zh": "选择与图片内容一致的句子",
+   "vi": "Khoanh tròn câu có nội dung phù hợp với hình vẽ",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/24-image1.jpg"
+     ],
+     "ref": {
+      "ans": "A 周末我们要去公园玩儿。",
+      "pinyin": "Zhōumò wǒmen yào qù gōngyuán wánr.",
+      "nghia": "Cuối tuần chúng tôi sẽ đi công viên chơi.",
+      "giai": "Hình vẽ các bạn nhỏ đang đạp xe và chạy chơi vui vẻ trong công viên ('去公园玩儿')."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "周末我们要去公园玩儿。",
+      "下午老师要开会。",
+      "明天我们要看演出。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/24-image2.jpg"
+     ],
+     "ref": {
+      "ans": "B 上课不能睡觉。",
+      "pinyin": "Shàngkè bù néng shuìjiào.",
+      "nghia": "Trong giờ học không được ngủ.",
+      "giai": "Hình vẽ một học sinh đang gục đầu ngủ trên bàn học trong lớp ('上课不能睡觉')."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "睡觉以前不能吃糖。",
+      "上课不能睡觉。",
+      "飞机上不能用手机。"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/24-image3.jpg"
+     ],
+     "ref": {
+      "ans": "C 我们不想喝茶，我们想喝果汁。",
+      "pinyin": "Wǒmen bù xiǎng hē chá, wǒmen xiǎng hē guǒzhī.",
+      "nghia": "Chúng tôi không muốn uống trà, chúng tôi muốn uống nước hoa quả.",
+      "giai": "Hình vẽ hai bạn trẻ đang cầm cốc nước cam ép ('喝果汁')."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "妹妹不想吃药。",
+      "弟弟不想照相。",
+      "我们不想喝茶，我们想喝果汁。"
+     ],
+     "key": "XTJb"
+    },
+    {
+     "n": 4,
+     "imgs": [
+      "img/24-image4.jpg"
+     ],
+     "ref": {
+      "ans": "A 我可以看电视吗？",
+      "pinyin": "Wǒ kěyǐ kàn diànshì ma?",
+      "nghia": "Con có thể xem ti vi không ạ?",
+      "giai": "Hình vẽ cậu bé đang làm bài tập và chỉ tay về phía chiếc ti vi xin phép mẹ ('看电视')."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "我可以看电视吗？",
+      "我可以借这本杂志吗？",
+      "我可以跟你一起去机场吗？"
+     ],
+     "key": "XTBb"
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "我们再喝一杯啤酒吧。",
+      "pinyin": "Wǒmen zài hē yì bēi píjiǔ ba.",
+      "nghia": "Chúng ta uống thêm một cốc bia nữa nhé.",
+      "giai": "Phó từ '还' dùng cho hành động chưa xảy ra hoặc tiếp diễn; muốn biểu thị sự lặp lại/bổ sung một hành động trong tương lai phải dùng '再'."
+     },
+     "kind": "text",
+     "q": "我们还喝一杯啤酒吧。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "这些是馒头，还有这些是什么？",
+      "pinyin": "Zhèxiē shì mántou, háiyǒu zhèxiē shì shénme?",
+      "nghia": "Những cái này là màn thầu, còn những cái này là gì?",
+      "giai": "Khi liệt kê bổ sung danh từ/cụm danh từ phía sau, dùng liên từ '还有' (ngoài ra còn có), không đứng một mình phó từ '还'."
+     },
+     "kind": "text",
+     "q": "这些是馒头，还这些是什么？"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我上个星期太忙了，这个星期我想休息一下儿。",
+      "pinyin": "Wǒ shàng ge xīngqī tài máng le, zhè ge xīngqī wǒ xiǎng xiūxi yíxiàr.",
+      "nghia": "Tuần trước tôi bận quá, tuần này tôi muốn nghỉ ngơi một chút.",
+      "giai": "Động từ năng nguyện '想' phải đứng ngay trước động từ chính ('休息'), không đứng trước chủ ngữ '这个星期我'."
+     },
+     "kind": "text",
+     "q": "我上个星期太忙了，想这个星期我休息一下儿。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我应不应该去看他？（Hoặc: 我应该去看他吗？）",
+      "pinyin": "Wǒ yīng bu yīnggāi qù kàn tā?",
+      "nghia": "Tôi có nên đi thăm anh ấy không?",
+      "giai": "Khi đặt câu hỏi chính phản với động từ năng nguyện song âm tiết ('应该'), phải lặp lại động từ năng nguyện ('应不应该' hoặc '应该不应该'), không lặp lại động từ chính '去不去'."
+     },
+     "kind": "text",
+     "q": "我应该去不去看他？"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "一年以前他不会说汉语。",
+      "pinyin": "Yì nián yǐqián tā bú huì shuō Hànyǔ.",
+      "nghia": "Một năm trước anh ấy không biết nói tiếng Hán.",
+      "giai": "Động từ năng nguyện biểu thị năng lực/kỹ năng ('会') luôn phủ định bằng '不' ('不会'), KHÔNG bao giờ dùng '没' ('没会' là sai), kể cả ở quá khứ."
+     },
+     "kind": "text",
+     "q": "一年以前他没会说汉语。"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "我不会上网。",
+      "pinyin": "Wǒ bú huì shàngwǎng.",
+      "nghia": "Tôi không biết lên mạng.",
+      "giai": "Biểu thị không biết một kỹ năng thông qua học tập/thực hành dùng '不会', không dùng '不知道' (không biết thông tin/sự việc)."
+     },
+     "kind": "text",
+     "q": "我不知道上网。"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "那个地方还不错，他还想去一次。",
+      "pinyin": "Nàge dìfang hái búcuò, tā hái xiǎng qù yí cì.",
+      "nghia": "Nơi đó cũng khá ổn, anh ấy vẫn muốn đi thêm một lần nữa.",
+      "giai": "Khi có động từ năng nguyện ('想', '要', '能'), phó từ '还' (vẫn muốn/còn muốn) đặt TRƯỚC động từ năng nguyện: '还 + 想 + Động từ'."
+     },
+     "kind": "text",
+     "q": "那个地方还不错，他再想去一次。"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "我的房间离教室很近，可以走路来上课。",
+      "pinyin": "Wǒ de fángjiān lí jiàoshì hěn jìn, kěyǐ zǒulù lái shàngkè.",
+      "nghia": "Phòng của tôi cách phòng học rất gần, có thể đi bộ đến lớp.",
+      "giai": "Tính từ '近' không mang trực tiếp tân ngữ phía sau, phải dùng giới từ '离': 'A 离 B 很近'. (Đồng thời sửa lỗi gõ nhầm '房问' -> '房间')."
+     },
+     "kind": "text",
+     "q": "我的房间很近教室，可以走路来上课。"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "宿舍里只有厕所，没有浴室，不能洗澡。",
+      "pinyin": "Sùshè lǐ zhǐ yǒu cèsuǒ, méiyǒu yùshì, bù néng xǐzǎo.",
+      "nghia": "Trong ký túc xá chỉ có nhà vệ sinh, không có phòng tắm, không thể tắm được.",
+      "giai": "Điều kiện khách quan không cho phép thực hiện hành động (vì không có phòng tắm) dùng '不能'; '不可以' dùng để cấm đoán/không cho phép về quy định."
+     },
+     "kind": "text",
+     "q": "宿舍里只有厕所，没有浴室，不可以洗澡。"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "我哥哥不想当医生，他喜欢旅行。",
+      "pinyin": "Wǒ gēge bù xiǎng dāng yīshēng, tā xǐhuan lǚxíng.",
+      "nghia": "Anh trai tôi không muốn làm bác sĩ, anh ấy thích du lịch.",
+      "giai": "Phủ định của ý muốn/nguyện vọng ('想' hoặc '要' với nghĩa muốn) là '不想'. '不要' mang nghĩa 'đừng / không cần' (câu cầu khiến/cấm đoán)."
+     },
+     "kind": "text",
+     "q": "我哥哥不要当医生，他喜欢旅行。"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "老师，您能不能再说一遍？",
+      "pinyin": "Lǎoshī, nín néng bu néng zài shuō yí biàn?",
+      "nghia": "Thưa thầy/cô, thầy/cô có thể nói lại một lần nữa không?",
+      "giai": "Câu hỏi chính phản lịch sự dùng '能不能 + 再 + Động từ + Số lượng từ'."
+     },
+     "kind": "text",
+     "q": "能     老师     再     不能     您     一遍     说"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "中午我不想去学生食堂吃饭，你呢？",
+      "pinyin": "Zhōngwǔ wǒ bù xiǎng qù xuéshēng shítáng chīfàn, nǐ ne?",
+      "nghia": "Buổi trưa tôi không muốn đi nhà ăn sinh viên ăn cơm, còn bạn thì sao?",
+      "giai": "Trạng ngữ thời gian '中午' + Chủ ngữ '我' + '不想去' + Địa điểm '学生食堂' + Động từ '吃饭', kết thúc bằng câu hỏi tỉnh lược '你呢？'."
+     },
+     "kind": "text",
+     "q": "不想     食堂     学生     去     中午     吃饭     我     呢     你"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我可以去你那儿看一下儿吗？",
+      "pinyin": "Wǒ kěyǐ qù nǐ nàr kàn yíxiàr ma?",
+      "nghia": "Tôi có thể đến chỗ bạn xem một chút không?",
+      "giai": "Cấu trúc xin phép lịch sự: '我可以 + 去 + Địa điểm (你那儿) + Động từ + 一下儿 + 吗？'."
+     },
+     "kind": "text",
+     "q": "可以     我     吗     你     那儿     一下儿     去     看"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "这么好的饭菜你怎么不吃呢？",
+      "pinyin": "Zhème hǎo de fàncài nǐ zěnme bù chī ne?",
+      "nghia": "Món ăn ngon thế này sao bạn lại không ăn thế?",
+      "giai": "Đảo tân ngữ '这么好的饭菜' lên đầu câu để nhấn mạnh, kết hợp đại từ nghi vấn '怎么' hỏi nguyên nhân."
+     },
+     "kind": "text",
+     "q": "饭菜     怎么     这么     呢     你     好     不吃     的"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "我现在在上课呢，不能去找你。",
+      "pinyin": "Wǒ xiànzài zài shàngkè ne, bù néng qù zhǎo nǐ.",
+      "nghia": "Bây giờ tôi đang lên lớp, không thể đi tìm bạn được.",
+      "giai": "Vế 1 dùng '在 + Động từ + 呢' chỉ hành động đang diễn ra; vế 2 dùng '不能 + Động từ' nêu lý do không thực hiện được."
+     },
+     "kind": "text",
+     "q": "上课     呢     去找     我     现在     不能     你     在"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "他要到那家银行去换钱。（Hoặc phương án siêu thị: 他要到那家超市去买东西。）",
+      "pinyin": "Tā yào dào nà jiā yínháng qù huànqián.",
+      "nghia": "Anh ấy muốn đến ngân hàng kia để đổi tiền. (Hoặc: Anh ấy muốn đến siêu thị kia để mua đồ.)",
+      "giai": "Câu liên động với động từ năng nguyện '要': 'Chủ ngữ + 要 + 到 + Địa điểm (那家银行) + 去 + Mục đích (换钱)'."
+     },
+     "kind": "text",
+     "q": "那家     要到     换钱     银行     去     他   （Hoặc: 那家   要到   买东西   超市   去   他）"
+    }
+   ]
+  },
+  {
+   "zh": "用“会”或“能”填空",
+   "vi": "Dùng \"会\" hoặc \"能\" điền trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "能 在他们国家，只有大人才【能】喝酒。",
+      "pinyin": "Zài tāmen guójiā, zhǐyǒu dàrén cái néng hējiǔ.",
+      "nghia": "Ở đất nước họ, chỉ có người lớn mới được uống rượu.",
+      "giai": "Biểu thị sự cho phép theo quy định/luật lệ xã hội -> dùng '能'."
+     },
+     "kind": "fill",
+     "q": "在他们国家，只有大人才{{}}喝酒。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0ivYPoIltb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "能 我明天有事，不【能】来参加你的生日晚会，对不起。",
+      "pinyin": "Wǒ míngtiān yǒushì, bù néng lái cānjiā nǐ de shēngrì wǎnhuì, duìbuqǐ.",
+      "nghia": "Ngày mai tôi có việc bận, không thể đến tham gia tiệc sinh nhật của bạn được, xin lỗi nhé.",
+      "giai": "Điều kiện khách quan (bận việc) không cho phép thực hiện hành động -> dùng '不能'."
+     },
+     "kind": "fill",
+     "q": "我明天有事，不{{}}来参加你的生日晚会，对不起。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0ivYPoIltb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "能 他病好了，今天又【能】开车了。",
+      "pinyin": "Tā bìng hǎo le, jīntiān yòu néng kāichē le.",
+      "nghia": "Anh ấy khỏi ốm rồi, hôm nay lại có thể lái xe được rồi.",
+      "giai": "Khôi phục lại năng lực/điều kiện thể chất sau khi ốm -> dùng '能'."
+     },
+     "kind": "fill",
+     "q": "他病好了，今天又{{}}开车了。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0ivYPoIltb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "会 他不【会】说汉语。",
+      "pinyin": "Tā bú huì shuō Hànyǔ.",
+      "nghia": "Anh ấy không biết nói tiếng Hán.",
+      "giai": "Kỹ năng ngôn ngữ phải thông qua học tập mới có được -> dùng '会'."
+     },
+     "kind": "fill",
+     "q": "他不{{}}说汉语。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0imrzkIltb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "能 这把椅子太脏，不【能】坐。",
+      "pinyin": "Zhè bǎ yǐzi tài zāng, bù néng zuò.",
+      "nghia": "Cái ghế này bẩn quá, không ngồi được.",
+      "giai": "Điều kiện khách quan (ghế bẩn) khiến hành động không thực hiện được -> dùng '不能'."
+     },
+     "kind": "fill",
+     "q": "这把椅子太脏，不{{}}坐。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0ivYPoIltb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "会 / 会 你【会】不【会】唱中文歌儿？",
+      "pinyin": "Nǐ huì bu huì chàng Zhōngwén gēr?",
+      "nghia": "Bạn có biết hát bài hát tiếng Trung không?",
+      "giai": "Hỏi về kỹ năng biết hát tiếng Trung -> dùng '会不会'."
+     },
+     "kind": "fill",
+     "q": "你{{}}不{{}}唱中文歌儿？",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0imrzkIlsgLF0imrzkIltb"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "会 真没想到，他不【会】骑自行车。",
+      "pinyin": "Zhēn méi xiǎngdào, tā bú huì qí zìxíngchē.",
+      "nghia": "Thật không ngờ anh ấy lại không biết đi xe đạp.",
+      "giai": "Kỹ năng điều khiển xe đạp thông qua luyện tập -> dùng '不会'."
+     },
+     "kind": "fill",
+     "q": "真没想到，他不{{}}骑自行车。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0imrzkIltb"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "能 这些面包是前天的，不【能】吃。",
+      "pinyin": "Zhèxiē miànbāo shì qiántiān de, bù néng chī.",
+      "nghia": "Những chiếc bánh mì này là của hôm kia rồi, không ăn được nữa.",
+      "giai": "Bánh để lâu hỏng, điều kiện không cho phép ăn -> dùng '不能'."
+     },
+     "kind": "fill",
+     "q": "这些面包是前天的，不{{}}吃。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0ivYPoIltb"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "会 / 能 他【会】喝酒，但是今天他身体不舒服，不【能】喝。",
+      "pinyin": "Tā huì hējiǔ, dànshì jīntiān tā shēntǐ bù shūfu, bù néng hē.",
+      "nghia": "Anh ấy biết uống rượu, nhưng hôm nay sức khỏe anh ấy không tốt nên không uống được.",
+      "giai": "Vế 1 chỉ khả năng/biết uống ('会'); vế 2 chỉ điều kiện sức khỏe hôm nay không cho phép uống ('不能')."
+     },
+     "kind": "fill",
+     "q": "他{{}}喝酒，但是今天他身体不舒服，不{{}}喝。",
+     "options": [
+      "会",
+      "能"
+     ],
+     "key": "XV0ivYPoIlsgLF0imrzkIltb"
+    }
+   ]
+  },
+  {
+   "zh": "把下列句子改成否定句",
+   "vi": "Chuyển các câu sau thành câu phủ định",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "我的腿还不好，不能自己走。（Hoặc: 我的腿还没好，不能自己走。）",
+      "pinyin": "Wǒ de tuǐ hái méi hǎo, bù néng zìjǐ zǒu.",
+      "nghia": "Chân tôi vẫn chưa khỏi, chưa thể tự đi được.",
+      "giai": "Phủ định của '能' là '不能'; đồng thời điều chỉnh vế nguyên nhân '已经好多了' -> '还没好' cho hợp logic câu và bỏ trợ từ '了' ở cuối."
+     },
+     "kind": "text",
+     "q": "我的腿已经好多了，能自己走了。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "剧场里不可以吸烟。（Hoặc: 剧场里不能吸烟。）",
+      "pinyin": "Jùchǎng lǐ bù kěyǐ xīyān.",
+      "nghia": "Trong rạp hát không được hút thuốc.",
+      "giai": "Phủ định của '可以' trong câu cấm đoán/quy định là '不可以' hoặc '不能'."
+     },
+     "kind": "text",
+     "q": "剧场里可以吸烟。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "吴明不会用英文写信。（Hoặc: 吴明不能用英文写信。）",
+      "pinyin": "Wú Míng bú huì yòng Yīngwén xiěxìn.",
+      "nghia": "Ngô Minh không biết viết thư bằng tiếng Anh.",
+      "giai": "Phủ định của '可以' khi chỉ năng lực/kỹ năng trong câu khẳng định thường chuyển thành '不会' hoặc '不能'."
+     },
+     "kind": "text",
+     "q": "吴明可以用英文写信。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我不想吃中国饭。",
+      "pinyin": "Wǒ bù xiǎng chī Zhōngguó fàn.",
+      "nghia": "Tôi không muốn ăn cơm Trung Quốc.",
+      "giai": "Động từ năng nguyện '要' mang nghĩa 'muốn' khi chuyển sang phủ định phải dùng '不想' (không dùng '不要' vì '不要' mang nghĩa 'đừng')."
+     },
+     "kind": "text",
+     "q": "我要吃中国饭。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "机票没买到，明天你不能走了。（Hoặc: ……明天你还不能走。）",
+      "pinyin": "Jīpiào méi mǎidào, míngtiān nǐ bù néng zǒu le.",
+      "nghia": "Vé máy bay chưa mua được, ngày mai bạn không thể đi được rồi.",
+      "giai": "Phủ định của kết quả hành động '买到了' là '没买到'; phủ định của '可以走' là '不能走'."
+     },
+     "kind": "text",
+     "q": "机票买到了，明天你可以走了。"
+    }
+   ]
+  },
+  {
+   "zh": "选择适当的句子或词组填空",
+   "vi": "Chọn đáp án phù hợp để hoàn thành hội thoại",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "fill",
+     "q": "玛丽：麦克，我有两张电影票，{{}}？\n麦克：想。什么时候的电影？\n玛丽：明天晚上七点。\n麦克：对不起，下个星期考试，我要复习，{{}}。\n玛丽：没关系。\n麦克：你问一下儿山本{{}}。\n玛丽：山本明天晚上有事，{{}}。\n麦克：安娜呢？\n玛丽：安娜不舒服，{{}}。\n麦克：大卫没事，{{}}。\n玛丽：好，我问一下大卫。",
+     "options": [
+      "她要去医院",
+      "他一定能去",
+      "你想不想去看",
+      "也不能去",
+      "能不能去",
+      "不能去"
+     ],
+     "key": "XV0iu47lvYPomq7lgLjklrvkIlsgLF0iopnpu4zlu47lgabouaXlIlsgLF0iu47lvYPojbjkn7nkIlsgLF0iu47lvYPojbjkvYPoIlsgLF0iu47lvYPojbjkIlsgLF0ii5znu47ls4Pmjbjks4PmoL3kIltb",
+     "ref": [
+      {
+       "ans": "你想不想去看",
+       "pinyin": "Nǐ xiǎng bu xiǎng qù kàn?",
+       "nghia": "Bạn có muốn đi xem không?",
+       "giai": "Câu trả lời của Mike là '想' -> câu hỏi chính phản tương ứng là '你想不想去看？'."
+      },
+      {
+       "ans": "不能去",
+       "pinyin": "bù néng qù",
+       "nghia": "không thể đi được",
+       "giai": "Mike bận ôn thi tuần sau nên từ chối lời mời -> '不能去'."
+      },
+      {
+       "ans": "能不能去",
+       "pinyin": "néng bu néng qù",
+       "nghia": "có thể đi được không",
+       "giai": "Mike gợi ý Mary hỏi xem Yamamoto có đi được không -> dùng câu hỏi chính phản '能不能去'."
+      },
+      {
+       "ans": "也不能去",
+       "pinyin": "yě bù néng qù",
+       "nghia": "cũng không thể đi được",
+       "giai": "Yamamoto tối mai cũng có việc bận giống Mike -> dùng phó từ '也' ('也不能去')."
+      },
+      {
+       "ans": "她要去医院",
+       "pinyin": "tā yào qù yīyuàn",
+       "nghia": "cô ấy phải đi bệnh viện",
+       "giai": "Anna bị ốm/không khỏe -> hành động hợp lý theo ngữ cảnh là '她要去医院'."
+      },
+      {
+       "ans": "他一定能去",
+       "pinyin": "tā yídìng néng qù",
+       "nghia": "cậu ấy nhất định có thể đi",
+       "giai": "David không có việc gì bận -> khẳng định chắc chắn '他一定能去'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "读后回答问题",
+   "vi": "Đọc và trả lời câu hỏi",
+   "intro": [
+    "我们要去爬山",
+    "明天是星期天，小明的老师要带同学们去爬山。小明对妈妈说：“明天我们要去爬山，老师让我们带午饭。”妈妈问小明：“你想带什么？想不想吃汉堡包？”小明说：“我不想吃汉堡包，我想吃炒饭。”妈妈说：“好的，我给你准备。别忘记带水壶。”"
+   ],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "明天小明的班要去爬山。他们在山上吃午饭。",
+      "pinyin": "Míngtiān Xiǎomíng de bān yào qù páshān. Tāmen zài shānshàng chī wǔfàn.",
+      "nghia": "Ngày mai lớp của Tiểu Minh sẽ đi leo núi. Họ ăn trưa ở trên núi.",
+      "giai": "Căn cứ câu đầu bài đọc: '明天是星期天，小明的老师要带同学们去爬山' và việc giáo viên dặn mang theo bữa trưa khi đi leo núi ('老师让我们带午饭' -> 他们在山上吃午饭)."
+     },
+     "kind": "text",
+     "q": "明天小明的班要做什么？他们在哪儿吃午饭？"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "明天的午饭小明想吃炒饭。",
+      "pinyin": "Míngtiān de wǔfàn Xiǎomíng xiǎng chī chǎofàn.",
+      "nghia": "Bữa trưa ngày mai Tiểu Minh muốn ăn cơm rang.",
+      "giai": "Căn cứ lời Tiểu Minh nói với mẹ: '我不想吃汉堡包，我想吃炒饭。'"
+     },
+     "kind": "text",
+     "q": "明天的午饭小明想吃什么？"
+    }
+   ]
+  }
+ ]
+}

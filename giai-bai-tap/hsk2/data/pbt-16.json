@@ -1,0 +1,401 @@
+{
+ "so": 16,
+ "topic": "你常去图书馆吗？ (Bạn có thường đi thư viện không?)",
+ "sections": [
+  {
+   "zh": "用“还是”或“或者”改写句子",
+   "vi": "Dùng “还是” hoặc “或者” viết lại các câu sau",
+   "intro": [],
+   "notes": [
+    "Ghi nhớ ngữ pháp: “还是” (hay là) dùng trong CÂU HỎI lựa chọn; còn “或者” (hoặc là) dùng trong CÂU TRẦN THUẬT (câu kể/khẳng định) để nêu ra các khả năng lựa chọn."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "晚上我复习课文或者预习生词。（Hoặc: 晚上我或者复习课文，或者预习生词。）",
+      "pinyin": "Wǎnshang wǒ fùxí kèwén huòzhě yùxí shēngcí.",
+      "nghia": "Buổi tối tôi ôn tập bài khóa hoặc xem trước từ mới.",
+      "giai": "Đây là câu trần thuật kể về thói quen buổi tối (lúc làm việc A, lúc làm việc B), không phải câu hỏi nên dùng “或者” để nối hai cụm động từ “复习课文” và “预习生词”."
+     },
+     "kind": "text",
+     "q": "晚上有时候我复习课文，有时候我预习生词。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我们有中文书和英文书，你要看中文书还是英文书？",
+      "pinyin": "Wǒmen yǒu Zhōngwén shū hé Yīngwén shū, nǐ yào kàn Zhōngwén shū háishi Yīngwén shū?",
+      "nghia": "Chúng tôi có sách tiếng Trung và sách tiếng Anh, bạn muốn đọc sách tiếng Trung hay sách tiếng Anh?",
+      "giai": "Đây là câu hỏi yêu cầu người nghe chọn 1 trong 2 phương án đã nêu ở vế trước (中文书 / 英文书), do đó thay từ để hỏi “什么书” bằng cấu trúc lựa chọn “A 还是 B”."
+     },
+     "kind": "text",
+     "q": "我们有中文书和英文书，你要看什么书？"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "你等张先生还是王先生？（Hoặc: 你等谁？张先生还是王先生？）",
+      "pinyin": "Nǐ děng Zhāng xiānsheng háishi Wáng xiānsheng?",
+      "nghia": "Bạn đợi ông Trương hay ông Vương?",
+      "giai": "Câu hỏi đưa ra 2 đối tượng lựa chọn cụ thể là “张先生” và “王先生”, dùng “还是” nối trực tiếp hai danh từ riêng."
+     },
+     "kind": "text",
+     "q": "你等谁？张先生？王先生？"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "- 你们家谁做饭？  - 我做或者我爱人做。（Hoặc: 我或者我爱人做饭。）",
+      "pinyin": "- Nǐmen jiā shéi zuòfàn?  - Wǒ zuò huòzhě wǒ àiren zuò.",
+      "nghia": "- Nhà các bạn ai nấu cơm? - Tôi nấu hoặc vợ/chồng tôi nấu.",
+      "giai": "Câu trả lời là câu trần thuật nêu 2 người thay phiên nhau nấu cơm, dùng “或者” để nối hai mệnh đề/chủ ngữ “我做” và “我爱人做”."
+     },
+     "kind": "text",
+     "q": "- 你们家谁做饭？    - 我做，有时候我爱人也做。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "这种手机三千块，那种五千块，你要这种还是那种？",
+      "pinyin": "Zhè zhǒng shǒujī sānqiān kuài, nà zhǒng wǔqiān kuài, nǐ yào zhè zhǒng háishi nà zhǒng?",
+      "nghia": "Loại điện thoại này 3.000 tệ, loại kia 5.000 tệ, bạn muốn lấy loại này hay loại kia?",
+      "giai": "Câu hỏi yêu cầu lựa chọn giữa “这种” (loại này) và “那种” (loại kia), dùng “还是” thay cho đại từ nghi vấn “哪种”."
+     },
+     "kind": "text",
+     "q": "这种手机三千块，那种五千块，你要哪种？"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [
+    "Trật tự câu tiếng Trung cơ bản: Chủ ngữ + [Thời gian] + [Phó từ tần suất/mức độ] + [Giới từ + Đối tượng] + Động từ + Tân ngữ."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "他晚上很少看电视。（Hoặc: 晚上他很少看电视。）",
+      "pinyin": "Tā wǎnshang hěn shǎo kàn diànshì.",
+      "nghia": "Buổi tối anh ấy rất ít khi xem tivi.",
+      "giai": "Từ chỉ thời gian “晚上” đứng trước hoặc sau chủ ngữ “他”; phó từ chỉ tần suất “很少” đứng ngay trước động từ “看”."
+     },
+     "kind": "text",
+     "q": "很少       电视       晚上       看       他"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我们学校中国留学生很少。",
+      "pinyin": "Wǒmen xuéxiào Zhōngguó liúxuéshēng hěn shǎo.",
+      "nghia": "Du học sinh Trung Quốc ở trường chúng tôi rất ít.",
+      "giai": "Câu vị ngữ tính từ: Cụm danh từ “我们学校中国留学生” làm chủ ngữ, “很少” làm vị ngữ (không dùng “是”)."
+     },
+     "kind": "text",
+     "q": "学校       留学生       很少       我们       中国"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "星期天我常常跟朋友去电影院看电影。（Hoặc: 我星期天常常跟朋友去电影院看电影。）",
+      "pinyin": "Xīngqītiān wǒ chángcháng gēn péngyou qù diànyǐngyuàn kàn diànyǐng.",
+      "nghia": "Chủ nhật tôi thường cùng bạn bè đi rạp chiếu phim xem phim.",
+      "giai": "Câu liên động: Phó từ “常常” đứng trước cụm giới từ “跟朋友”, sau đó đến động từ 1 chỉ hướng “去电影院” rồi mới đến động từ 2 chỉ mục đích “看电影”."
+     },
+     "kind": "text",
+     "q": "跟       电影       星期天       常常       朋友       电影院       看       我       去"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "你知道新学生的名字吗？",
+      "pinyin": "Nǐ zhīdào xīn xuésheng de míngzi ma?",
+      "nghia": "Bạn có biết tên của học sinh mới không?",
+      "giai": "Định ngữ “新学生” đứng trước trợ từ kết cấu “的” và trung tâm ngữ “名字”."
+     },
+     "kind": "text",
+     "q": "知道       学生       新       名字       你       吗       的？"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "最近我工作不太忙，可以跟你去。（Hoặc: 最近你工作不太忙，可以跟我去。）",
+      "pinyin": "Zuìjìn wǒ gōngzuò bú tài máng, kěyǐ gēn nǐ qù.",
+      "nghia": "Gần đây công việc của tôi không bận lắm, có thể đi cùng bạn.",
+      "giai": "Vế 1 nêu nguyên nhân (“最近我工作不太忙”), vế 2 dùng động từ năng nguyện “可以” + cụm giới từ “跟你” + động từ “去”."
+     },
+     "kind": "text",
+     "q": "工作       最近       跟       我       可以       不       忙       你       太       去"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "休息的时候她常跟同屋去超市买东西。（Hoặc: 她休息的时候常跟同屋去超市买东西。）",
+      "pinyin": "Xiūxi de shíhou tā cháng gēn tóngwū qù chāoshì mǎi dōngxi.",
+      "nghia": "Lúc nghỉ ngơi cô ấy thường cùng bạn cùng phòng đi siêu thị mua đồ.",
+      "giai": "Cụm chỉ thời gian “休息的时候” đặt đầu câu hoặc sau chủ ngữ; trật tự trạng ngữ: “常” (tần suất) + “跟同屋” (đối tượng) + “去超市买东西” (chuỗi hành động)."
+     },
+     "kind": "text",
+     "q": "超市       她       的       休息       跟       时候       去       常       同屋       买       东西"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "他不知道怎么发邮件。（Hoặc: 他不知道怎么发微信。）",
+      "pinyin": "Tā bù zhīdào zěnme fā yóujiàn / wēixìn.",
+      "nghia": "Anh ấy không biết gửi email / gửi WeChat như thế nào.",
+      "giai": "Đại từ nghi vấn “怎么” đứng trước động từ “发” để hỏi về phương thức thực hiện hành động; cả cụm “怎么发邮件” làm tân ngữ cho “不知道”."
+     },
+     "kind": "text",
+     "q": "发       知道       不       邮件       他       怎么"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "你觉得中国电视剧还是美国电影好？（Hoặc: 你觉得美国电影还是中国电视剧好？）",
+      "pinyin": "Nǐ juéde Zhōngguó diànshìjù háishi Měiguó diànyǐng hǎo?",
+      "nghia": "Bạn thấy phim truyền hình Trung Quốc hay phim điện ảnh Mỹ hay?",
+      "giai": "Động từ “觉得” mang tân ngữ là một câu hỏi lựa chọn sử dụng “还是”, tính từ vị ngữ “好” đặt ở cuối câu."
+     },
+     "kind": "text",
+     "q": "好       中国       觉得       还是       你       电视剧       电影       美国"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "图书馆里总是很安静。",
+      "pinyin": "Túshūguǎn lǐ zǒngshì hěn ānjìng.",
+      "nghia": "Trong thư viện lúc nào cũng rất yên tĩnh.",
+      "giai": "Phương vị từ “里” đứng sau danh từ “图书馆” tạo thành từ chỉ nơi chốn làm chủ ngữ; phó từ “总是” (luôn luôn) đứng trước “很安静”."
+     },
+     "kind": "text",
+     "q": "很       里       总是       图书馆       安静"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "晚上她很少跟朋友上网聊天儿。（Hoặc: 她晚上很少跟朋友上网聊天儿。）",
+      "pinyin": "Wǎnshang tā hěn shǎo gēn péngyou shàngwǎng liáotiānr.",
+      "nghia": "Buổi tối cô ấy rất ít khi lên mạng nói chuyện phiếm với bạn bè.",
+      "giai": "Phó từ “很少” đứng trước cụm giới từ “跟朋友”, theo sau là chuỗi động từ liên tiếp “上网” (lên mạng) + “聊天儿” (trò chuyện)."
+     },
+     "kind": "text",
+     "q": "上网       很少       她       聊天儿       朋友       晚上       跟"
+    }
+   ]
+  },
+  {
+   "zh": "给括号里的词语选择一个合适的位置",
+   "vi": "Chọn vị trí thích hợp cho từ trong ngoặc",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "A 她不常给爸爸和妈妈写信。",
+      "pinyin": "Tā bù cháng gěi bàba hé māma xiěxìn.",
+      "nghia": "Cô ấy không thường xuyên viết thư cho bố mẹ.",
+      "giai": "Phó từ phủ định tần suất “不常” phải đứng trước cụm giới từ “给爸爸和妈妈” (không đặt sau cụm giới từ hay sau động từ)."
+     },
+     "kind": "pick",
+     "q": "她 A 给爸爸和妈妈 B 写信 C 。 （不常）",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "letters": true,
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "B 我很少看电视，有时候我只看看天气预报。",
+      "pinyin": "Wǒ hěn shǎo kàn diànshì, yǒushíhou wǒ zhǐ kànkan tiānqì yùbào.",
+      "nghia": "Tôi rất ít khi xem tivi, thỉnh thoảng tôi chỉ xem qua dự báo thời tiết.",
+      "giai": "Phó từ phạm vi “只” (chỉ) đứng sau chủ ngữ “我” và ngay trước động từ “看看”."
+     },
+     "kind": "pick",
+     "q": "我 A 很少看电视，有时候我 B 看看 C 天气预报 D 。 （只）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTFb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "C 星期六和星期日我也常看足球比赛。",
+      "pinyin": "Xīngqīliù hé Xīngqīrì wǒ yě cháng kàn zúqiú bǐsài.",
+      "nghia": "Thứ Bảy và Chủ nhật tôi cũng thường xem thi đấu bóng đá.",
+      "giai": "Phó từ “也” (cũng) luôn đứng sau chủ ngữ “我” và đứng trước các phó từ khác như “常” (không bao giờ đứng trước chủ ngữ)."
+     },
+     "kind": "pick",
+     "q": "星期六 A 和星期日 B 我 C 常 D 看足球比赛。 （也）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTJb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "B 她非常喜欢看京剧。",
+      "pinyin": "Tā fēicháng xǐhuan kàn Jīngjù.",
+      "nghia": "Cô ấy vô cùng thích xem Kinh kịch.",
+      "giai": "Phó từ chỉ mức độ “非常” (rất, vô cùng) đứng sau chủ ngữ “她” và trực tiếp bổ nghĩa cho động từ tâm lý “喜欢”."
+     },
+     "kind": "pick",
+     "q": "A 她 B 喜欢 C 看 D 京剧。 （非常）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTFb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "B 周末我都跟家人去超市买东西。",
+      "pinyin": "Zhōumò wǒ dōu gēn jiārén qù chāoshì mǎi dōngxi.",
+      "nghia": "Cuối tuần nào tôi cũng đi siêu thị mua đồ cùng gia đình.",
+      "giai": "Phó từ tổng quát “都” (đều, toàn bộ các dịp cuối tuần) đứng sau chủ ngữ “我” và đứng trước cụm giới từ “跟家人”."
+     },
+     "kind": "pick",
+     "q": "周末 A 我 B 跟 C 家人去超市 D 买东西。 （都）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "每天我走路去学校。（Hoặc: 我每天走着去学校。）",
+      "pinyin": "Měitiān wǒ zǒulù qù xuéxiào.",
+      "nghia": "Hàng ngày tôi đi bộ đến trường.",
+      "giai": "Dùng câu liên động: Phương thức di chuyển “走路” (đi bộ) đặt trước động từ chỉ hướng “去学校”."
+     },
+     "kind": "text",
+     "q": "Hàng ngày tôi đi bộ đến trường."
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "早上我常吃面包，很少吃米饭。",
+      "pinyin": "Zǎoshang wǒ cháng chī miànbāo, hěn shǎo chī mǐfàn.",
+      "nghia": "Buổi sáng tôi thường ăn bánh mỳ, ít khi ăn cơm.",
+      "giai": "Lưu ý từ vựng: bánh mỳ là “面包”, cơm là “米饭”; phó từ “常” và “很少” đều đặt ngay trước động từ “吃”."
+     },
+     "kind": "text",
+     "q": "Buổi sáng tôi thường ăn bánh mỳ, ít khi ăn cơm."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "休息的时候，我常跟班里的同学用汉语聊天儿。（Hoặc: 休息的时候，我常跟同班同学说汉语。）",
+      "pinyin": "Xiūxi de shíhou, wǒ cháng gēn bān lǐ de tóngxué yòng Hànyǔ liáotiānr.",
+      "nghia": "Lúc nghỉ giải lao, tôi hay nói chuyện bằng tiếng Trung với các bạn trong lớp.",
+      "giai": "Cụm “lúc nghỉ giải lao” dịch là “休息的时候”; công cụ/ngôn ngữ “bằng tiếng Trung” dùng giới từ “用汉语” đặt trước động từ “聊天儿”."
+     },
+     "kind": "text",
+     "q": "Lúc nghỉ giải lao, tôi hay nói chuyện bằng tiếng Trung với các bạn trong lớp."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "- 王经理，您星期六还是星期日想去胡志明市？（Hoặc: 您想星期六去胡志明市还是星期日去？）- 星期六或者星期日都可以。（Hoặc: 星期六、星期日都行。）",
+      "pinyin": "- Wáng jīnglǐ, nín Xīngqīliù háishi Xīngqīrì xiǎng qù Húzhìmíng Shì?  - Xīngqīliù huòzhě Xīngqīrì dōu kěyǐ.",
+      "nghia": "- Thưa giám đốc Vương, ông muốn đi thành phố Hồ Chí Minh vào thứ 7 hay chủ nhật? - Thứ 7 hay chủ nhật đều được.",
+      "giai": "Chức danh đặt sau họ: “王经理”; xưng hô trang trọng dùng “您”. Câu hỏi dùng “还是”, câu trả lời khẳng định dùng “或者...都...”."
+     },
+     "kind": "text",
+     "q": "- Thưa giám đốc Vương, ông muốn đi thành phố Hồ Chí Minh vào thứ 7 hay chủ nhật?    - Thứ 7 hay chủ nhật đều được."
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "我不太常给朋友写信，我总是上网跟他们聊天儿。（Hoặc: 我不常给朋友写信，我都上网跟他们聊天儿。）",
+      "pinyin": "Wǒ bú tài cháng gěi péngyou xiěxìn, wǒ zǒngshì shàngwǎng gēn tāmen liáotiānr.",
+      "nghia": "Tôi không hay viết thư cho bạn bè lắm, tôi toàn lên mạng chat với họ.",
+      "giai": "Cấu trúc “viết thư cho ai”: “给 + người + 写信”; “toàn là / luôn luôn” dùng “总是” hoặc “都”."
+     },
+     "kind": "text",
+     "q": "Tôi không hay viết thư cho bạn bè lắm, tôi toàn lên mạng chat với họ."
+    }
+   ]
+  },
+  {
+   "zh": "用所给词语写一段话回答问题",
+   "vi": "Dùng các từ cho sẵn viết một đoạn văn ngắn trả lời câu hỏi",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "问题：周末你常做什么？  (Bạn thường làm gì vào cuối tuần?)\nTừ gợi ý:   常(常)       或者       有时候       这个周末       我要       不能",
+     "imgs": [],
+     "ref": [
+      {
+       "ans": "Đoạn văn mẫu: 周末我常常在宿舍休息，有时候去图书馆看书或者上网跟朋友聊天儿。但是这个周末我要去医院看朋友，不能跟你去超市买东西了。",
+       "pinyin": "Zhōumò wǒ chángcháng zài sùshè xiūxi, yǒushíhou qù túshūguǎn kànshū huòzhě shàngwǎng gēn péngyou liáotiānr. Dànshì zhège zhōumò wǒ yào qù yīyuàn kàn péngyou, bù néng gēn nǐ qù chāoshì mǎi dōngxi le.",
+       "nghia": "Cuối tuần tôi thường nghỉ ngơi ở ký túc xá, thỉnh thoảng đi thư viện đọc sách hoặc lên mạng trò chuyện với bạn bè. Nhưng cuối tuần này tôi phải đi bệnh viện thăm bạn, không thể đi siêu thị mua đồ cùng bạn được rồi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,540 @@
+{
+ "so": 23,
+ "topic": "学校里边有银行吗 — Phương vị từ, câu tồn hiện (有 / 是 / 在), 离 & Chỉ đường (往……拐)",
+ "sections": [
+  {
+   "zh": "选择与国家名称一致的图片",
+   "vi": "Khoanh tròn hình vẽ phù hợp với tên quốc gia",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "美国 (měiguó) — Đáp án: A Tượng Nữ thần Tự do (自由女神像)",
+      "pinyin": "Měiguó",
+      "nghia": "Nước Mỹ",
+      "giai": "Hình A là Tượng Nữ thần Tự do (biểu tượng nước Mỹ); hình B là trang phục Hoàng đế nhà Chu (周朝皇帝冕服 - Trung Quốc)."
+     },
+     "kind": "pickimg",
+     "q": "měiguó     美国",
+     "options": [
+      "img/23-image1.jpg",
+      "img/23-image2.jpg"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "中国 (zhōngguó) — Đáp án: A Vạn Lý Trường Thành (万里长城)",
+      "pinyin": "Zhōngguó",
+      "nghia": "Trung Quốc",
+      "giai": "Hình A là Vạn Lý Trường Thành (Trung Quốc); hình B là trang phục Pharaoh và Nữ hoàng Ai Cập cổ đại."
+     },
+     "kind": "pickimg",
+     "q": "zhōngguó     中国",
+     "options": [
+      "img/23-image3.jpg",
+      "img/23-image4.jpg"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "埃及 (āijí) — Đáp án: A Kim tự tháp Ai Cập (金字塔)",
+      "pinyin": "Āijí",
+      "nghia": "Ai Cập",
+      "giai": "Hình A là quần thể Kim tự tháp Giza (Ai Cập); hình B là cao bồi miền Tây nước Mỹ."
+     },
+     "kind": "pickimg",
+     "q": "āijí     埃及",
+     "options": [
+      "img/23-image5.jpg",
+      "img/23-image6.jpg"
+     ],
+     "key": "XTBb"
+    }
+   ]
+  },
+  {
+   "zh": "看图填空",
+   "vi": "Căn cứ vào hình vẽ điền từ vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "A. 我的房间\n这是我的（1） ____ ，这儿（2） ____ 一张床、一个书架、一个衣柜、一张（3） ____ 和两把椅子。我的电脑（4） ____ 桌子上边（柜子上边），足球在圆桌（5） ____ 。\nB. 学校前面是马路\n这是小华的学校。学校（1） ____ 是马路，（2） ____ 是公园。超市在学校的（3） ____ ，银行和博物馆（邮局）在学校（4） ____ 。学校对面（5） ____ 什么地方？是游乐场。游乐场的门口（6） ____ 一个车站。",
+     "imgs": [
+      "img/23-image7.jpg"
+     ],
+     "ref": [
+      {
+       "ans": "Đoạn A (我的房间): （1）房间 / 卧室   （2）有   （3）圆桌 / 桌子   （4）在   （5）下边 / 下面",
+       "pinyin": "Zhè shì wǒ de fángjiān, zhèr yǒu yì zhāng chuáng, yí ge shūjià, yí ge yīguì, yì zhāng yuánzhuō hé liǎng bǎ yǐzi. Wǒ de diànnǎo zài zhuōzi shàngbian, zúqiú zài yuánzhuō xiàbian.",
+       "nghia": "Đây là phòng của tôi, ở đây có một cái giường, một giá sách, một tủ quần áo, một cái bàn tròn và hai cái ghế. Máy tính của tôi ở trên bàn, bóng đá ở dưới bàn tròn.",
+       "giai": "Vị trí (2) dùng '有' biểu thị sự tồn tại; vị trí (4) dùng '在' xác định vị trí của vật xác định ('我的电脑'); vị trí (3) và (5) điền danh từ và phương vị từ tương ứng theo tranh."
+      },
+      {
+       "ans": "Đoạn B (学校前面是马路): （1）前边 / 前面   （2）后边 / 后面   （3）西边 / 左边   （4）东边 / 右边   （5）是   （6）有",
+       "pinyin": "Xuéxiào qiánbian shì mǎlù, hòubian shì gōngyuán. Chāoshì zài xuéxiào de xībian (zuǒbian), yínháng hé bówùguǎn zài xuéxiào dōngbian (yòubian). Xuéxiào duìmiàn shì shénme dìfang? Shì yóulèchǎng. Yóulèchǎng de ménkǒu yǒu yí ge chēzhàn.",
+       "nghia": "Phía trước trường học là đường cái, phía sau là công viên. Siêu thị ở bên trái (phía tây) trường học, ngân hàng và bảo tàng ở bên phải (phía đông) trường học. Đối diện trường học là nơi nào? Là khu vui chơi. Cổng khu vui chơi có một bến xe.",
+       "giai": "Theo quy ước bản đồ chuẩn (trên Bắc - dưới Nam - trái Tây - phải Đông) và góc nhìn trong tranh: cổng trường quay ra đường lớn phía trước (前边), sau lưng là công viên (后边), bên trái/tây là siêu thị (西边/左边), bên phải/đông là ngân hàng và bảo tàng (东边/右边). Ô (5) dùng '是' (câu phán đoán); ô (6) dùng '有' (câu tồn hiện)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "一直往前走就是公园。",
+      "pinyin": "Yìzhí wǎng qián zǒu jiù shì gōngyuán.",
+      "nghia": "Đi thẳng về phía trước chính là công viên.",
+      "giai": "Cấu trúc chỉ đường chuẩn: '一直 + 往 + Hướng + 走 + 就是 + Địa điểm'."
+     },
+     "kind": "text",
+     "q": "一直     就是     公园     走     往前"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我的宿舍离银行大概有200米。（Hoặc: 银行离我的宿舍大概有200米。）",
+      "pinyin": "Wǒ de sùshè lí yínháng dàgài yǒu èrbǎi mǐ.",
+      "nghia": "Ký túc xá của tôi cách ngân hàng khoảng 200 mét.",
+      "giai": "Mẫu câu biểu thị khoảng cách: 'A + 离 + B + 大概有 + Số lượng từ'."
+     },
+     "kind": "text",
+     "q": "离     有     银行     大概     我的宿舍     200米"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "小红从六岁开始学习唱京剧。",
+      "pinyin": "Xiǎohóng cóng liù suì kāishǐ xuéxí chàng Jīngjù.",
+      "nghia": "Tiểu Hồng bắt đầu học hát kinh kịch từ năm 6 tuổi.",
+      "giai": "Cấu trúc '从 + Mốc thời gian + 开始 + Động từ'."
+     },
+     "kind": "text",
+     "q": "唱     从     六岁     京剧     学习     小红     开始"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "这边儿的东西都是我们的。",
+      "pinyin": "Zhèbiānr de dōngxi dōu shì wǒmen de.",
+      "nghia": "Đồ đạc ở bên này đều là của chúng tôi.",
+      "giai": "Chủ ngữ '这边儿的东西' + Phó từ '都' + Vị ngữ '是我们的'."
+     },
+     "kind": "text",
+     "q": "是     我们     这边儿     的     都     东西     的"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "学校的食堂里有很多好吃的饭菜。（Hoặc: 学校食堂里有很多好吃的饭菜。）",
+      "pinyin": "Xuéxiào de shítáng lǐ yǒu hěn duō hǎochī de fàncài.",
+      "nghia": "Trong nhà ăn của trường học có rất nhiều món ăn ngon.",
+      "giai": "Câu tồn hiện: 'Nơi chốn (学校的食堂里) + 有 + Cụm danh từ (很多好吃的饭菜)'."
+     },
+     "kind": "text",
+     "q": "食堂里     好吃     有     的     饭菜     学校     很多     的"
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "我的学校离河内银行很近。",
+      "pinyin": "Wǒ de xuéxiào lí Hénèi yínháng hěn jìn.",
+      "nghia": "Trường học của tôi cách Ngân hàng Hà Nội rất gần.",
+      "giai": "Tính từ '近' (gần) và '远' (xa) KHÔNG được mang tân ngữ trực tiếp phía sau. Phải dùng giới từ '离': 'A + 离 + B + 很近/很远'."
+     },
+     "kind": "text",
+     "q": "我的学校很近河内银行。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "机场左边是我们宿舍。",
+      "pinyin": "Jīchǎng zuǒbian shì wǒmen sùshè.",
+      "nghia": "Bên trái sân bay là ký túc xá của chúng tôi.",
+      "giai": "Trật tự định ngữ tiếng Trung ngược với tiếng Việt: Danh từ trung tâm ('机场') đứng trước, phương vị từ ('左边') đứng sau."
+     },
+     "kind": "text",
+     "q": "左边机场是我们宿舍。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "他今年二十一岁，快二十二岁了。",
+      "pinyin": "Tā jīnnián èrshíyī suì, kuài èrshí'èr suì le.",
+      "nghia": "Năm nay anh ấy 21 tuổi, sắp 22 tuổi rồi.",
+      "giai": "Biểu thị sự việc sắp xảy ra dùng cấu trúc '快 + Số lượng/Động từ + 了'."
+     },
+     "kind": "text",
+     "q": "他今年二十一岁，二十二岁了。（Ghi chú: Câu gốc bị rớt từ chỉ sắp sửa）"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "从我家去火车站，坐汽车要半小时。",
+      "pinyin": "Cóng wǒ jiā qù huǒchēzhàn, zuò qìchē yào bàn xiǎoshí.",
+      "nghia": "Từ nhà tôi đi ga tàu hỏa, đi xe ô tô mất nửa tiếng.",
+      "giai": "Thiếu giới từ '从' (từ) mở đầu điểm xuất phát trong cấu trúc '从 A 去/到 B'."
+     },
+     "kind": "text",
+     "q": "我家去火车站，坐汽车要半小时。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "桌子上没有书。（Hoặc: 桌子上连一本书也没有。）",
+      "pinyin": "Zhuōzi shàng méiyǒu shū.",
+      "nghia": "Trên bàn không có sách.",
+      "giai": "Sau '没有' biểu thị sự không tồn tại nói chung thì KHÔNG dùng số từ '一' và lượng từ '本' trước danh từ."
+     },
+     "kind": "text",
+     "q": "桌子上没有一本书。"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "这是书店，东边的那座楼是银行。（Hoặc: ……那座楼里有银行。）",
+      "pinyin": "Zhè shì shūdiàn, dōngbian de nà zuò lóu shì yínháng.",
+      "nghia": "Đây là hiệu sách, tòa nhà phía đông kia là ngân hàng.",
+      "giai": "Nếu chủ ngữ chỉ tòa nhà/vật thể ('那座楼') không có phương vị từ '里' đi kèm thì dùng '是' (là); muốn dùng '有' phải thêm '里' thành '那座楼里有银行'."
+     },
+     "kind": "text",
+     "q": "这是书店，东边的那座楼有银行。"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "河内有很多所大学。",
+      "pinyin": "Hénèi yǒu hěn duō suǒ dàxué.",
+      "nghia": "Hà Nội có rất nhiều trường đại học.",
+      "giai": "Tên địa danh hành chính lớn như tên nước, thành phố ('河内', '北京', '中国') KHÔNG thêm phương vị từ '里' phía sau."
+     },
+     "kind": "text",
+     "q": "河内里有很多所大学。"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "他们在操场上正在比赛，咱们去看看吧。",
+      "pinyin": "Tāmen zài cāochǎng shàng zhèngzài bǐsài, zánmen qù kànkan ba.",
+      "nghia": "Bọn họ đang thi đấu trên sân vận động, chúng ta ra xem đi.",
+      "giai": "Chủ ngữ ('他们') phải đặt lên đầu câu trước cụm giới từ chỉ địa điểm ('在操场上')."
+     },
+     "kind": "text",
+     "q": "在操场上他们正在比赛，咱们去看看吧。"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "请问，这是不是到河内火车站的车？",
+      "pinyin": "Qǐngwèn, zhè shì bu shì dào Hénèi huǒchēzhàn de chē?",
+      "nghia": "Xin hỏi, đây có phải là xe đi ga Hà Nội không?",
+      "giai": "Khi hỏi danh tính sự vật (xe cộ, đồ vật), dùng đại từ chỉ thị '这' (đây), không dùng đại từ chỉ nơi chốn '这儿' (ở đây)."
+     },
+     "kind": "text",
+     "q": "请问，这儿是不是到河内火车站的车？"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "书包里有几本书。",
+      "pinyin": "Shūbāo lǐ yǒu jǐ běn shū.",
+      "nghia": "Trong cặp sách có mấy quyển sách.",
+      "giai": "Câu tồn hiện mở đầu trực tiếp bằng từ chỉ nơi chốn ('书包里'), KHÔNG thêm giới từ '在' ở đầu câu."
+     },
+     "kind": "text",
+     "q": "在书包里有几本书。"
+    }
+   ]
+  },
+  {
+   "zh": "选择正确答案",
+   "vi": "Chọn đáp án điền trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "D (给) 我常【给】爸爸妈妈打电话，不常写信。",
+      "pinyin": "Wǒ cháng gěi bàba māma dǎ diànhuà, bù cháng xiěxìn.",
+      "nghia": "Tôi thường gọi điện thoại cho bố mẹ, không thường viết thư.",
+      "giai": "Mẫu câu cố định: '给 + Người + 打电话' (gọi điện thoại cho ai)."
+     },
+     "kind": "pick",
+     "q": "我常 ____ 爸爸妈妈打电话，不常写信。",
+     "options": [
+      "跟",
+      "往",
+      "从",
+      "给"
+     ],
+     "key": "XTNb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "B (十四五天) 他来河内【十四五天】了。",
+      "pinyin": "Tā lái Hénèi shísì wǔ tiān le.",
+      "nghia": "Anh ấy đến Hà Nội 14, 15 ngày rồi.",
+      "giai": "Cách biểu thị số ước lượng trong tiếng Trung: dùng hai số tự nhiên liên tiếp nhau ('十四五天' = 14–15 ngày)."
+     },
+     "kind": "pick",
+     "q": "他来河内 ____ 了。",
+     "options": [
+      "十四几天",
+      "十四五天",
+      "十四十五天",
+      "十五四天"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "B (在) 我们学校就【在】公园东边儿。",
+      "pinyin": "Wǒmen xuéxiào jiù zài gōngyuán dōngbiānr.",
+      "nghia": "Trường học của chúng tôi ở ngay phía đông công viên.",
+      "giai": "Xác định vị trí của đối tượng đã biết ('我们学校') dùng động từ '在'."
+     },
+     "kind": "pick",
+     "q": "我们学校就 ____ 公园东边儿。",
+     "options": [
+      "是",
+      "在",
+      "有",
+      "从"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "C (从) 【从】这儿一直往前走，到十字路口往右拐。",
+      "pinyin": "Cóng zhèr yìzhí wǎng qián zǒu, dào shízì lùkǒu wǎng yòu guǎi.",
+      "nghia": "Từ đây đi thẳng về phía trước, đến ngã tư rẽ phải.",
+      "giai": "Giới từ '从' chỉ điểm khởi đầu của hành trình/hướng đi."
+     },
+     "kind": "pick",
+     "q": " ____ 这儿一直往前走，到十字路口往右拐。",
+     "options": [
+      "在",
+      "离",
+      "从",
+      "到"
+     ],
+     "key": "XTJb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "B (多) 你们学校离国家电影院有【多】远？",
+      "pinyin": "Nǐmen xuéxiào lí Guójiā Diànyǐngyuàn yǒu duō yuǎn?",
+      "nghia": "Trường các bạn cách Rạp chiếu phim Quốc gia bao xa?",
+      "giai": "Hỏi mức độ khoảng cách dùng '多 + Tính từ (远/近/高/大)' -> '有多远？'."
+     },
+     "kind": "pick",
+     "q": "你们学校离国家电影院有 ____ 远？",
+     "options": [
+      "怎么",
+      "多",
+      "多少",
+      "几"
+     ],
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "用括号里的词或结构完成以下对话",
+   "vi": "Dùng từ gợi ý hoàn thành các đoạn hội thoại sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "A：你们怎么去博物馆（公园/超市）？",
+      "pinyin": "Nǐmen zěnme qù bówùguǎn?",
+      "nghia": "Các bạn đi bảo tàng bằng phương tiện gì? — B: Chúng tôi đạp xe đi.",
+      "giai": "Dùng đại từ nghi vấn '怎么 + Động từ' để hỏi phương thức/phương tiện đi lại."
+     },
+     "kind": "text",
+     "q": "A： ____ ？（怎么）\nB：我们骑自行车去。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "A：从这儿到银行有多远？（Hoặc: 你们学校离银行有多远？）",
+      "pinyin": "Cóng zhèr dào yínháng yǒu duō yuǎn?",
+      "nghia": "Từ đây đến ngân hàng bao xa? — B: Khoảng 5–6 cây số.",
+      "giai": "Câu trả lời nêu khoảng cách ('五六公里') -> câu hỏi dùng '有多远？'."
+     },
+     "kind": "text",
+     "q": "A： ____ ？（多）\nB：有五六公里。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "B：你从这儿一直往前走，到十字路口往左（右）拐就到了。",
+      "pinyin": "Nǐ cóng zhèr yìzhí wǎng qián zǒu, dào shízì lùkǒu wǎng zuǒ guǎi jiù dào le.",
+      "nghia": "Bạn từ đây đi thẳng về phía trước, đến ngã tư rẽ trái là tới.",
+      "giai": "Sử dụng giới từ '往 + Phương hướng (前/左/右) + Động từ (走/拐)'."
+     },
+     "kind": "text",
+     "q": "A：去纸桥银行（超市）怎么走？\nB： ____ 。（往）"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "A：河内离胡志明市有多远？（Hoặc: 河内离胡志明市多少公里？）",
+      "pinyin": "Hénèi lí Húzhìmíng Shì yǒu duō yuǎn?",
+      "nghia": "Hà Nội cách Thành phố Hồ Chí Minh bao xa? — B: Hà Nội cách TP.HCM 1700 km.",
+      "giai": "Kết hợp giới từ '离' và nghi vấn từ '多远' ('A 离 B 有多远？')."
+     },
+     "kind": "text",
+     "q": "A： ____ ？（离、多）\nB：河内离胡志明市1700公里。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "B：我们从早上七点半（八点）开始上课。",
+      "pinyin": "Wǒmen cóng zǎoshang qī diǎn bàn kāishǐ shàngkè.",
+      "nghia": "Chúng tôi bắt đầu lên lớp từ 7 giờ rưỡi sáng.",
+      "giai": "Dùng cấu trúc '从 + Thời gian + 开始 + Động từ'."
+     },
+     "kind": "text",
+     "q": "A：你们今天什么时候开始上课？\nB： ____ 。（从）"
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "国家图书馆离我家不远，我常常上午去那儿借书。",
+      "pinyin": "Guójiā Túshūguǎn lí wǒ jiā bù yuǎn, wǒ chángcháng shàngwǔ qù nàr jièshū.",
+      "nghia": "Thư viện Quốc gia cách nhà tôi không xa, tôi thường đến đó mượn sách vào buổi sáng.",
+      "giai": "Cấu trúc 'A 离 B 不远'; trạng ngữ thời gian '上午' đặt trước cụm động từ liên động '去那儿借书'."
+     },
+     "kind": "text",
+     "q": "Thư viện Quốc gia cách nhà tôi không xa, tôi thường đến đó mượn sách vào buổi sáng."
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "你一直走到红绿灯那儿，马路东边的那座黄色的楼就是城市银行。",
+      "pinyin": "Nǐ yìzhí zǒu dào hónglǜdēng nàr, mǎlù dōngbian de nà zuò huángsè de lóu jiù shì chéngshì yínháng.",
+      "nghia": "Anh cứ đi đến chỗ đèn xanh đèn đỏ, tòa nhà màu vàng ở phía đông đường cái chính là ngân hàng thành phố.",
+      "giai": "'Đèn xanh đèn đỏ' là '红绿灯'; 'chỗ đèn xanh đèn đỏ' thêm '那儿'; 'tòa nhà màu vàng ở phía đông đường cái' dịch theo trật tự định ngữ '马路东边的那座黄色的楼'."
+     },
+     "kind": "text",
+     "q": "Anh cứ đi đến chỗ đèn xanh đèn đỏ, tòa nhà màu vàng ở phía đông đường cái chính là ngân hàng thành phố."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我们宿舍（的）东边是一家很大的上海贸易公司。",
+      "pinyin": "Wǒmen sùshè de dōngbian shì yì jiā hěn dà de Shànghǎi màoyì gōngsī.",
+      "nghia": "Phía đông kí túc xá chúng tôi ở là một công ty thương mại lớn của Thượng Hải.",
+      "giai": "Lượng từ của công ty ('公司') dùng '家'; cụm định ngữ 'một công ty thương mại lớn của Thượng Hải' dịch là '一家很大的上海贸易公司'."
+     },
+     "kind": "text",
+     "q": "Phía đông kí túc xá chúng tôi ở là một công ty thương mại lớn của Thượng Hải."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "请问，从这儿到麦德龙超市有多远？",
+      "pinyin": "Qǐngwèn, cóng zhèr dào Màidélóng chāoshì yǒu duō yuǎn?",
+      "nghia": "Xin hỏi từ đây đến siêu thị Metro bao xa?",
+      "giai": "Sử dụng mẫu câu hỏi khoảng cách '从 A 到 B 有多远？'."
+     },
+     "kind": "text",
+     "q": "Xin hỏi từ đây đến siêu thị Metro bao xa? (mài麦dé德lóng龙 : Metro)"
+    }
+   ]
+  },
+  {
+   "zh": "读一读，找一找安妮的宿舍",
+   "vi": "Đọc đoạn văn rồi tìm vị trí kí túc xá của Anna",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "A：喂，安妮，我在你们学校南门。去你的宿舍怎么走？\nB：我的宿舍在西边。你从南门往前走大概二十米，到第一个路口往左拐，然后一直往前走，到十字路口往右拐。马路西边有两座宿舍楼，我的宿舍楼在南边的那座楼里。\n=> 安妮的宿舍是（        ）号楼。",
+     "imgs": [
+      "img/23-image9.jpg"
+     ],
+     "ref": [
+      {
+       "ans": "Đáp án chính xác: Khu nhà số 6 (6号楼) 安妮的宿舍是（ 6 ）号楼。",
+       "pinyin": "Ānnī de sùshè shì liù hào lóu.",
+       "nghia": "Ký túc xá của Anna là tòa nhà số 6.",
+       "giai": "Phân tích lộ trình từ cổng Nam (南门) ở phía dưới bản đồ:1. Từ cổng Nam đi thẳng lên phía Bắc khoảng 20m ('从南门往前走大概二十米') -> gặp ngã rẽ đầu tiên nằm ngang phía trên khu 1–2 và khu 3–4–5.2. Rẽ trái đi về phía Tây ('到第一个路口往左拐') -> đi thẳng đến ngã tư ('一直往前走，到十字路口') ở góc dưới bên trái.3. Rẽ phải đi lên phía Bắc ('往右拐') -> bên phía Tây của con đường này ('马路西边') có 2 tòa ký túc xá là tòa số 6 (ở phía Nam/dưới) và tòa số 7 (ở phía Bắc/trên).4. Ký túc xá của Anna ở tòa phía Nam ('在南边的那座楼里') -> Chính là tòa số 6!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

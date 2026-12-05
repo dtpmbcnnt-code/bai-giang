@@ -1,0 +1,699 @@
+{
+ "so": 22,
+ "topic": "我打算请老师教我唱京剧 — Câu kiêm ngữ (请 / 叫 / 让), 对……感兴趣 & 以前 / 以后",
+ "sections": [
+  {
+   "zh": "选择与图片内容一致的句子",
+   "vi": "Khoanh tròn câu có nội dung phù hợp với hình vẽ",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/22-image1.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 李老师教小华写汉字。",
+      "pinyin": "Lǐ lǎoshī jiāo Xiǎohuá xiě Hànzì.",
+      "nghia": "Cô giáo Lý dạy Tiểu Hoa viết chữ Hán.",
+      "giai": "Tranh vẽ cô giáo đang cúi xuống chỉ bài cho học viên viết vào vở -> chọn A."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "李老师教小华写汉字。",
+      "姐姐教我唱歌。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/22-image2.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 小玲请小华吃水果。",
+      "pinyin": "Xiǎolíng qǐng Xiǎohuá chī shuǐguǒ.",
+      "nghia": "Tiểu Linh mời Tiểu Hoa ăn hoa quả.",
+      "giai": "Tranh vẽ bạn gái lớn đưa quả táo đỏ cho em nhỏ -> chọn A."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "小玲请小华吃水果。",
+      "姑姑请我们看杂技。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/22-image3.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 老师让我回答问题。",
+      "pinyin": "Lǎoshī ràng wǒ huídá wèntí.",
+      "nghia": "Cô giáo bảo tôi trả lời câu hỏi.",
+      "giai": "Tranh vẽ cô giáo đứng trên bục giảng, học sinh giơ tay trả lời -> chọn B."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "妈妈让我洗袜子。",
+      "老师让我回答问题。"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 4,
+     "imgs": [
+      "img/22-image4.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 上课以前，我们预习功课。",
+      "pinyin": "Shàngkè yǐqián, wǒmen yùxí gōngkè.",
+      "nghia": "Trước khi lên lớp, chúng tôi chuẩn bị bài trước.",
+      "giai": "Tranh vẽ lớp học với chồng sách vở trên bàn (không liên quan đến rửa tay trước khi ăn ở câu B) -> chọn A."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "上课以前，我们预习功课。",
+      "吃饭以前，我们洗手。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 5,
+     "imgs": [
+      "img/22-image5.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 下课以后，我去操场打篮球。",
+      "pinyin": "Xiàkè yǐhòu, wǒ qù cāochǎng dǎ lánqiú.",
+      "nghia": "Sau khi tan học, tôi ra sân vận động chơi bóng rổ.",
+      "giai": "Tranh vẽ các bạn học sinh đang tập bóng rổ trên sân -> chọn B."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "长大以后，我打算去中国学习汉语。",
+      "下课以后，我去操场打篮球。"
+     ],
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "我对中国书法非常感兴趣。",
+      "pinyin": "Wǒ duì Zhōngguó shūfǎ fēicháng gǎn xìngqù.",
+      "nghia": "Tôi rất có hứng thú với thư pháp Trung Quốc.",
+      "giai": "'感兴趣' là cụm động-tân nên KHÔNG thể mang tân ngữ trực tiếp phía sau. Phải dùng giới từ '对' đưa đối tượng lên trước: '对 + Đối tượng + 感兴趣'."
+     },
+     "kind": "text",
+     "q": "我非常感兴趣中国书法。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "马教授让我请您去吃饭。",
+      "pinyin": "Mǎ jiàoshòu ràng wǒ qǐng nín qù chīfàn.",
+      "nghia": "Giáo sư Mã bảo tôi mời Ngài đi ăn cơm.",
+      "giai": "Dùng ngược sắc thái giữa '请' và '叫/让': Giáo sư Mã sai/bảo tôi (người dưới) -> dùng '让' hoặc '叫'; tôi mời Ngài (người bề trên, dùng '您') -> phải dùng kính ngữ '请'."
+     },
+     "kind": "text",
+     "q": "马教授请我叫您去吃饭。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "阿里让我告诉你那件事。（Hoặc mở rộng: 阿里让我把那件事告诉你。）",
+      "pinyin": "Ālǐ ràng wǒ gàosu nǐ nà jiàn shì.",
+      "nghia": "Ali bảo tôi nói cho bạn biết việc đó.",
+      "giai": "Động từ '告诉' mang hai tân ngữ trực tiếp phía sau ('告诉你那件事' - bảo bạn việc đó). Không đặt tân ngữ '那件事' trước '告诉' nếu chưa dùng giới từ '把'."
+     },
+     "kind": "text",
+     "q": "阿里让我那件事告诉你。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "玛丽让我在操场别等她。（Hoặc: 玛丽让我在操场不要等她。）",
+      "pinyin": "Mǎlì ràng wǒ zài cāochǎng bié děng tā.",
+      "nghia": "Mary bảo tôi ở sân vận động đừng đợi cô ấy.",
+      "giai": "Trong câu kiêm ngữ cầu khiến dùng '让 / 叫', biểu thị sự ngăn cản/khuyên nhủ 'đừng làm gì' phải dùng phó từ '别' hoặc '不要', không dùng '不'. (Đồng thời sửa lỗi OCR '报场' -> '操场')."
+     },
+     "kind": "text",
+     "q": "玛丽让我在操场不等她。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "感到心情不愉快的时候，我喜欢一个人在房间里玩电脑（玩儿电脑游戏）。",
+      "pinyin": "Gǎndào xīnqíng bù yúkuài de shíhou, wǒ xǐhuan yí ge rén zài fángjiān lǐ wán diànnǎo (wánr diànnǎo yóuxì).",
+      "nghia": "Lúc cảm thấy tâm trạng không vui, tôi thích ở một mình trong phòng chơi máy tính (chơi trò chơi điện tử).",
+      "giai": "Phó từ phủ định '不' phải đặt trực tiếp trước tính từ '愉快' ('心情不愉快' - tâm trạng không vui), không đặt trước động từ tri giác '感到'. (Có thể giữ '玩电脑' hoặc mở rộng thành '玩儿电脑游戏' cho sát với từ mới '游戏' ở bản mới)."
+     },
+     "kind": "text",
+     "q": "不感到心情愉快的时候，我喜欢一个人在房间里玩电脑（玩儿电脑游戏）。"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "老师上新课以前常常检查一下儿旧课。",
+      "pinyin": "Lǎoshī shàng xīnkè yǐqián chángcháng jiǎnchá yíxiàr jiùkè.",
+      "nghia": "Thầy giáo trước khi dạy bài mới thường kiểm tra một chút bài cũ.",
+      "giai": "Cụm thời gian '上新课以前' + Phó từ '常常' + Động từ '检查' + Bổ ngữ động lượng '一下儿' + Tân ngữ '旧课'."
+     },
+     "kind": "text",
+     "q": "一下儿     老师     以前     上     新     课     检查     旧课     常常"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我朋友来中国以前是公司职员。（Hoặc: 来中国以前，我朋友是公司职员。）",
+      "pinyin": "Wǒ péngyou lái Zhōngguó yǐqián shì gōngsī zhíyuán.",
+      "nghia": "Bạn tôi trước khi đến Trung Quốc là nhân viên công ty.",
+      "giai": "Mệnh đề chỉ thời gian '来中国以前' đặt sau chủ ngữ hoặc đầu câu."
+     },
+     "kind": "text",
+     "q": "以前     来     我     朋友     是     职员     中国     公司"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "吃午饭以后，我常常去朋友那儿玩儿。（Hoặc: 我吃午饭以后常常去朋友那儿玩儿。）",
+      "pinyin": "Chī wǔfàn yǐhòu, wǒ chángcháng qù péngyou nàr wánr.",
+      "nghia": "Sau khi ăn cơm trưa, tôi thường đến chỗ bạn chơi.",
+      "giai": "Câu liên động '去朋友那儿' (đến chỗ bạn) + '玩儿' (chơi)."
+     },
+     "kind": "text",
+     "q": "以后     午饭     常常     朋友     玩儿     那儿     我     去     吃"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "今年九月公司派我来中国学习。（Hoặc: 公司今年九月派我来中国学习。）",
+      "pinyin": "Jīnnián jiǔyuè gōngsī pài wǒ lái Zhōngguó xuéxí.",
+      "nghia": "Tháng 9 năm nay công ty cử tôi đến Trung Quốc học tập.",
+      "giai": "Câu kiêm ngữ với động từ '派' (cử, phái): '公司派我来中国学习'."
+     },
+     "kind": "text",
+     "q": "派我     九月     公司     来中国     学习     今年"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "我爸爸吃饭以前常常喝一杯酒。",
+      "pinyin": "Wǒ bàba chīfàn yǐqián chángcháng hē yì bēi jiǔ.",
+      "nghia": "Bố tôi trước khi ăn cơm thường uống một ly rượu.",
+      "giai": "Chủ ngữ ('我爸爸') + Thời gian ('吃饭以前') + Phó từ ('常常') + Động từ + Tân ngữ ('喝一杯酒')."
+     },
+     "kind": "text",
+     "q": "以前     喝     我     爸爸     酒     吃饭     常常     一杯"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "他让我们下午都去办公室。（Hoặc: 下午他让我们都去办公室。）",
+      "pinyin": "Tā ràng wǒmen xiàwǔ dōu qù bàngōngshì.",
+      "nghia": "Anh ấy bảo chúng tôi buổi chiều đều đến văn phòng.",
+      "giai": "Câu kiêm ngữ với '让': '他让我们' + Thời gian '下午' + Phó từ '都' + '去办公室'."
+     },
+     "kind": "text",
+     "q": "让     都     我们     去     他     下午     办公室"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "请你来给我们介绍一下儿这儿的情况吧。",
+      "pinyin": "Qǐng nǐ lái gěi wǒmen jièshào yíxiàr zhèr de qíngkuàng ba.",
+      "nghia": "Mời bạn đến giới thiệu một chút tình hình ở đây cho chúng tôi nhé.",
+      "giai": "Cấu trúc '请你来 + 给 + Đối tượng + 介绍一下儿 + Tân ngữ + 吧'."
+     },
+     "kind": "text",
+     "q": "我们     请你     来     介绍     给     一下     吧     的情况     这儿"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "你家人知道这件事吗？（Hoặc: 你家有人知道这件事吗？）",
+      "pinyin": "Nǐ jiārén zhīdào zhè jiàn shì ma?",
+      "nghia": "Người nhà bạn biết chuyện này không? (Hoặc: Nhà bạn có ai biết chuyện này không?)",
+      "giai": "Cả hai cách ghép đều chuẩn ngữ pháp: dùng '你家人' (người nhà bạn) hoặc câu tồn hiện '你家有人' (nhà bạn có người)."
+     },
+     "kind": "text",
+     "q": "你家     有     知道     人     事     这件     吗"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "老师请我们来北京参加婚礼。（Hoặc: 我们请老师来北京参加婚礼。）",
+      "pinyin": "Lǎoshī qǐng wǒmen lái Běijīng cānjiā hūnlǐ.",
+      "nghia": "Thầy giáo mời chúng tôi đến Bắc Kinh tham dự lễ cưới.",
+      "giai": "Câu kiêm ngữ kết hợp liên động: '请 + Kiêm ngữ + 来北京 + 参加婚礼'."
+     },
+     "kind": "text",
+     "q": "婚礼     我们     参加     来北京     请     老师"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "我刚参加工作，有很多东西要学习。",
+      "pinyin": "Wǒ gāng cānjiā gōngzuò, yǒu hěn duō dōngxi yào xuéxí.",
+      "nghia": "Tôi mới đi làm, có rất nhiều thứ cần phải học.",
+      "giai": "Hai phân câu: '刚参加工作' (mới tham gia công tác/mới đi làm) và câu tồn hiện '有很多东西要学习'."
+     },
+     "kind": "text",
+     "q": "我     很多     工作     刚     有     要学习     参加     东西"
+    }
+   ]
+  },
+  {
+   "zh": "给括号里的词语选择一个合适的位置",
+   "vi": "Chọn vị trí thích hợp cho từ trong ngoặc",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "A 我【让】妹妹告诉他五点钟来学校集合上车。",
+      "pinyin": "Wǒ ràng mèimei gàosu tā wǔ diǎnzhōng lái xuéxiào jíhé shàngchē.",
+      "nghia": "Tôi bảo em gái nói với anh ấy 5 giờ đến trường tập trung lên xe.",
+      "giai": "Câu kiêm ngữ '我让妹妹告诉他……' (tôi bảo em gái báo cho anh ấy...)."
+     },
+     "kind": "pick",
+     "q": "我 A 妹妹告诉 B 他五点钟来学校 C 集合 D 上车。（让）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "D 我们先看书，下午骑车去【公园】玩儿。",
+      "pinyin": "Wǒmen xiān kànshū, xiàwǔ qíchē qù gōngyuán wánr.",
+      "nghia": "Chúng tôi đọc sách trước, buổi chiều đạp xe đi công viên chơi.",
+      "giai": "Danh từ chỉ nơi chốn '公园' đặt ngay sau động từ '去' ('去公园玩儿' - đi công viên chơi)."
+     },
+     "kind": "pick",
+     "q": "我们 A 先 B 看书 C ，下午骑车去 D 玩儿。（公园）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTNb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "B 我刚才【让】你帮我拿一些报纸，你拿了吗？",
+      "pinyin": "Wǒ gāngcái ràng nǐ bāng wǒ ná yìxiē bàozhǐ, nǐ ná le ma?",
+      "nghia": "Lúc nãy tôi bảo bạn lấy giúp tôi ít báo, bạn đã lấy chưa?",
+      "giai": "Trạng ngữ chỉ thời gian '刚才' (vừa nãy) đứng trước động từ '让'."
+     },
+     "kind": "pick",
+     "q": "我 A 刚才 B 你帮我 C 拿一些报纸，D 你拿了吗？（让）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTFb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "C 明天你到图书馆借几本小说【给】我看，行吗？",
+      "pinyin": "Míngtiān nǐ dào túshūguǎn jiè jǐ běn xiǎoshuō gěi wǒ kàn, xíng ma?",
+      "nghia": "Ngày mai bạn đến thư viện mượn mấy cuốn tiểu thuyết cho tôi xem, được không?",
+      "giai": "Mẫu câu mục đích: '借 + Tân ngữ + 给 + Người + 看' (mượn cái gì cho ai xem)."
+     },
+     "kind": "pick",
+     "q": "明天你到图书馆 A 借 B 几本小说 C 我 D 看，行吗？（给）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTJb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "B 老师【让】我下课以后到办公室找他。",
+      "pinyin": "Lǎoshī ràng wǒ xiàkè yǐhòu dào bàngōngshì zhǎo tā.",
+      "nghia": "Thầy giáo bảo tôi sau khi tan học đến văn phòng tìm thầy.",
+      "giai": "Chủ ngữ '老师' + Động từ '让' + Kiêm ngữ '我'."
+     },
+     "kind": "pick",
+     "q": "A 老师 B 我 C 下课以后到办公室 D 找他。（让）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "完成对话",
+   "vi": "Dùng từ gợi ý trong ngoặc hoàn thành hội thoại",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "A： ____ ？\nB：是啊。我喜欢音乐。\nA： ____ ？\nB：我喜欢听古典音乐。\nA： ____ ，也喜欢运动。（对……感兴趣）\nB： ____ ？\nA：我喜欢打网球，也喜欢游泳。\nB：我只喜欢游泳。 ____ 。（对……不感兴趣）\nA： ____ ？\nB：喜欢。你呢？\nA： ____ ，但是有时候也去参加舞会。",
+     "imgs": [],
+     "ref": [
+      {
+       "ans": "Hội thoại hoàn chỉnh (gợi ý chuẩn theo Bài 22): A：你喜欢音乐吗？（Hoặc: 你是不是很喜欢音乐？）B：是啊。我喜欢音乐。A：你喜欢听什么音乐？B：我喜欢听古典音乐。A：我对音乐很感兴趣，也喜欢运动。B：你喜欢什么运动？A：我喜欢打网球，也喜欢游泳。B：我只喜欢游泳。我对打网球不感兴趣。A：你喜欢跳舞吗？（Hoặc: 你喜欢参加舞会吗？）B：喜欢。你呢？A：我不太喜欢跳舞，但是有时候也去参加舞会。",
+       "pinyin": "Nǐ xǐhuan yīnyuè ma? — Shì a. Wǒ xǐhuan yīnyuè. — Nǐ xǐhuan tīng shénme yīnyuè? — Wǒ xǐhuan tīng gǔdiǎn yīnyuè. — Wǒ duì yīnyuè hěn gǎn xìngqù, yě xǐhuan yùndòng...",
+       "nghia": "A và B trò chuyện về sở thích âm nhạc, thể thao và khiêu vũ/vũ hội.",
+       "giai": "Lượt 1–2 hỏi về sở thích âm nhạc dựa theo câu trả lời của B ('古典音乐'); Lượt 3 sử dụng mẫu '对……感兴趣' nêu sở thích nhạc và thể thao của A; Lượt 4 hỏi môn thể thao A thích; Lượt 5 sử dụng '对……不感兴趣' phủ định môn quần vợt A vừa nhắc tới; Lượt 6–7 hỏi về sở thích khiêu vũ ('跳舞') để khớp với vế đối lập '但是有时候也去参加舞会' ở cuối."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "以前我对外国足球比赛很感兴趣。",
+      "pinyin": "Yǐqián wǒ duì wàiguó zúqiú bǐsài hěn gǎn xìngqù.",
+      "nghia": "Trước kia tôi rất hứng thú với các trận bóng đá nước ngoài.",
+      "giai": "Sử dụng cấu trúc '对 + Đối tượng + 很感兴趣'; 'trận bóng đá' dịch là '足球比赛'."
+     },
+     "kind": "text",
+     "q": "Trước kia tôi rất hứng thú với các trận bóng đá nước ngoài."
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "妈妈让我每天早上起床以后帮她给花儿浇水。",
+      "pinyin": "Māma ràng wǒ měitiān zǎoshang qǐchuáng yǐhòu bāng tā gěi huār jiāoshuǐ.",
+      "nghia": "Mẹ dặn tôi giúp mẹ tưới nước cho hoa vào mỗi buổi sáng sau khi ngủ dậy.",
+      "giai": "Câu kiêm ngữ '妈妈让我……' + Trạng ngữ thời gian '每天早上起床以后' + '帮她给花儿浇水' (giúp mẹ tưới hoa)."
+     },
+     "kind": "text",
+     "q": "Mẹ dặn tôi giúp mẹ tưới nước cho hoa vào mỗi buổi sáng sau khi ngủ dậy."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "有空儿的时候（空闲的时候），我常常去老师那儿学画画儿。",
+      "pinyin": "Yǒukòngr de shíhou, wǒ chángcháng qù lǎoshī nàr xué huàhuàr.",
+      "nghia": "Thời gian rảnh rỗi, tôi thường đến chỗ thầy giáo để học vẽ.",
+      "giai": "'Chỗ thầy giáo' dùng '老师那儿'; 'học vẽ' là '学画画儿'."
+     },
+     "kind": "text",
+     "q": "Thời gian rảnh rỗi, tôi thường đến chỗ thầy giáo để học vẽ."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "两个月以前，公司派小王（王先生）来中国学习汉语。",
+      "pinyin": "Liǎng ge yuè yǐqián, gōngsī pài Xiǎo Wáng lái Zhōngguó xuéxí Hànyǔ.",
+      "nghia": "2 tháng trước, công ty cử anh Vương đến Trung Quốc học tiếng Hán.",
+      "giai": "'2 tháng trước' dịch là '两个月以前'; động từ 'cử/phái' dùng '派'."
+     },
+     "kind": "text",
+     "q": "2 tháng trước, công ty cử anh Vương đến Trung Quốc học tiếng Hán."
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "我打算请一位京剧演员来教我唱京剧。",
+      "pinyin": "Wǒ dǎsuan qǐng yí wèi Jīngjù yǎnyuán lái jiāo wǒ chàng Jīngjù.",
+      "nghia": "Tôi dự định mời một diễn viên kinh kịch đến để dạy tôi hát kinh kịch.",
+      "giai": "Lượng từ lịch sự chỉ diễn viên dùng '位' ('一位京剧演员'); câu kiêm ngữ 2 tầng '请……来教我唱京剧'."
+     },
+     "kind": "text",
+     "q": "Tôi dự định mời một diễn viên kinh kịch đến để dạy tôi hát kinh kịch."
+    }
+   ]
+  },
+  {
+   "zh": "读后判断正误",
+   "vi": "Căn cứ vào nội dung đoạn văn phán đoán đúng / sai",
+   "intro": [
+    "我来北京一个月了，现在已经习惯了北京的生活，我也很喜欢上汉语课。可是我觉得生活不太有意思。下课以后，我听听音乐、洗洗衣服、逛逛商店、做做作业……一个人玩儿，一个人学习。我的同屋喜欢睡懒觉，我喜欢早睡早起，所以我们不能一起玩儿。上个星期，我去老师家了，我们一起包饺子，饺子味道很好，我很高兴。和中国人在一起，也是学习汉语的一种重要方法。如果我能认识很多中国朋友的话，那多好啊！"
+   ],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "错 (×) 我现在还不习惯北京的生活。",
+      "pinyin": "Wǒ xiànzài hái bù xíguàn Běijīng de shēnghuó.",
+      "nghia": "Bây giờ tôi vẫn chưa quen với cuộc sống ở Bắc Kinh.",
+      "giai": "Sai. Câu đầu tiên trong bài nêu rõ: '现在已经习惯了北京的生活' (Bây giờ đã quen với cuộc sống ở Bắc Kinh rồi)."
+     },
+     "kind": "pick",
+     "q": "我现在还不习惯北京的生活。",
+     "options": [
+      "对 (đúng)",
+      "错 (sai)"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "错 (×) 我觉得在北京生活很有意思。",
+      "pinyin": "Wǒ juéde zài Běijīng shēnghuó hěn yǒu yìsi.",
+      "nghia": "Tôi cảm thấy sống ở Bắc Kinh rất thú vị.",
+      "giai": "Sai. Câu thứ hai nêu: '可是我觉得生活不太有意思' (Nhưng tôi cảm thấy cuộc sống không thú vị lắm)."
+     },
+     "kind": "pick",
+     "q": "我觉得在北京生活很有意思。",
+     "options": [
+      "对 (đúng)",
+      "错 (sai)"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "错 (×) 我喜欢一个人玩儿。",
+      "pinyin": "Wǒ xǐhuan yí ge rén wánr.",
+      "nghia": "Tôi thích chơi một mình.",
+      "giai": "Sai. Nhân vật 'tôi' phải chơi một mình do bạn cùng phòng thích ngủ nướng ('所以我们不能一起玩儿'), chứ không phải bản thân thích chơi một mình."
+     },
+     "kind": "pick",
+     "q": "我喜欢一个人玩儿。",
+     "options": [
+      "对 (đúng)",
+      "错 (sai)"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "对 (√) 我的同屋不喜欢早睡早起。",
+      "pinyin": "Wǒ de tóngwū bù xǐhuan zǎo shuì zǎo qǐ.",
+      "nghia": "Bạn cùng phòng của tôi không thích ngủ sớm dậy sớm.",
+      "giai": "Đúng. Bài viết nêu: '我的同屋喜欢睡懒觉，我喜欢早睡早起' (Bạn cùng phòng thích ngủ nướng, còn tôi thích ngủ sớm dậy sớm)."
+     },
+     "kind": "pick",
+     "q": "我的同屋不喜欢早睡早起。",
+     "options": [
+      "对 (đúng)",
+      "错 (sai)"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "错 (×) 我这个星期要去老师家。",
+      "pinyin": "Wǒ zhè ge xīngqī yào qù lǎoshī jiā.",
+      "nghia": "Tuần này tôi sẽ đến nhà thầy giáo.",
+      "giai": "Sai. Bài viết dùng thì quá khứ: '上个星期，我去老师家了' (Tuần trước tôi đã đến nhà thầy giáo rồi)."
+     },
+     "kind": "pick",
+     "q": "我这个星期要去老师家。",
+     "options": [
+      "对 (đúng)",
+      "错 (sai)"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "对 (√) 我希望有很多中国朋友。",
+      "pinyin": "Wǒ xīwàng yǒu hěn duō Zhōngguó péngyou.",
+      "nghia": "Tôi hy vọng có nhiều bạn Trung Quốc.",
+      "giai": "Đúng. Câu cuối bài thể hiện mong ước: '如果我能认识很多中国朋友的话，那多好啊！'"
+     },
+     "kind": "pick",
+     "q": "我希望有很多中国朋友。",
+     "options": [
+      "对 (đúng)",
+      "错 (sai)"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "错 (×) 和同屋一起玩儿是学习汉语的好方法。",
+      "pinyin": "Gēn tóngwū yìqǐ wánr shì xuéxí Hànyǔ de hǎo fāngfǎ.",
+      "nghia": "Chơi cùng bạn cùng phòng là phương pháp tốt để học tiếng Hán.",
+      "giai": "Sai. Bài viết nêu: '和中国人在一起，也是学习汉语的一种重要方法' (Ở cùng người Trung Quốc mới là phương pháp quan trọng để học tiếng Hán)."
+     },
+     "kind": "pick",
+     "q": "和同屋一起玩儿是学习汉语的好方法。",
+     "options": [
+      "对 (đúng)",
+      "错 (sai)"
+     ],
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "根据图片查查词典然后完成句子",
+   "vi": "Căn cứ vào hình vẽ hoàn thành các câu",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/22-image6.jpg",
+      "img/22-image7.jpg"
+     ],
+     "ref": {
+      "ans": "猴子喜欢吃【香蕉】。",
+      "pinyin": "Hóuzi xǐhuan chī xiāngjiāo.",
+      "nghia": "Khỉ thích ăn chuối.",
+      "giai": "Hình bên trái là con khỉ (猴子), hình bên phải là nải chuối (香蕉 - xiāngjiāo)."
+     },
+     "kind": "text",
+     "q": "猴子喜欢吃 ____ 。"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/22-image8.jpg",
+      "img/22-image9.jpg"
+     ],
+     "ref": {
+      "ans": "熊猫喜欢吃【竹子】。",
+      "pinyin": "Xióngmāo xǐhuan chī zhúzi.",
+      "nghia": "Gấu trúc thích ăn tre/trúc.",
+      "giai": "Hình bên trái là gấu trúc (熊猫), hình bên phải là cây tre/trúc (竹子 - zhúzi)."
+     },
+     "kind": "text",
+     "q": "熊猫喜欢吃 ____ 。"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/22-image10.jpg",
+      "img/22-image11.jpg"
+     ],
+     "ref": {
+      "ans": "狗喜欢吃【骨头】。",
+      "pinyin": "Gǒu xǐhuan chī gǔtou.",
+      "nghia": "Chó thích ăn xương.",
+      "giai": "Hình bên trái là con chó (狗), hình bên phải là khúc xương (骨头 - gǔtou)."
+     },
+     "kind": "text",
+     "q": "狗喜欢吃 ____ 。"
+    },
+    {
+     "n": 4,
+     "imgs": [
+      "img/22-image12.jpg",
+      "img/22-image13.jpg"
+     ],
+     "ref": {
+      "ans": "鸟喜欢吃【虫子】。",
+      "pinyin": "Niǎo xǐhuan chī chóngzi.",
+      "nghia": "Chim thích ăn sâu.",
+      "giai": "Hình bên trái là con chim (鸟), hình bên phải là con sâu (虫子 - chóngzi)."
+     },
+     "kind": "text",
+     "q": "鸟喜欢吃 ____ 。"
+    }
+   ]
+  }
+ ]
+}

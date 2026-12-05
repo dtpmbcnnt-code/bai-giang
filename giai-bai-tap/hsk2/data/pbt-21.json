@@ -1,0 +1,628 @@
+{
+ "so": 21,
+ "topic": "我们明天七点一刻出发 (Ngày mai chúng ta xuất phát lúc 7 giờ 15) — Cách nói giờ giấc & trạng ngữ chỉ thời gian",
+ "sections": [
+  {
+   "zh": "选择与图片内容一致的句子",
+   "vi": "Khoanh tròn câu có nội dung phù hợp với hình vẽ",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/21-image1.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 现在八点。",
+      "pinyin": "Xiànzài bā diǎn.",
+      "nghia": "Bây giờ là 8 giờ.",
+      "giai": "Đồng hồ chỉ kim ngắn số 8, kim dài số 12 -> 8 giờ đúng ('八点')."
+     },
+     "kind": "pick",
+     "q": "现在几点？",
+     "options": [
+      "现在八点。",
+      "现在十一点零五分。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/21-image2.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 现在十一点一刻。",
+      "pinyin": "Xiànzài shíyī diǎn yí kè.",
+      "nghia": "Bây giờ là 11 giờ 15 phút.",
+      "giai": "Đồng hồ chỉ kim ngắn số 11, kim dài số 3 (15 phút = 一刻) -> 11 giờ 15 phút ('十一点一刻' hoặc '十一点十五分')."
+     },
+     "kind": "pick",
+     "q": "现在几点？",
+     "options": [
+      "现在差十分十二点。",
+      "现在十一点一刻。"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/21-image3.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 我早上七点十分洗澡。",
+      "pinyin": "Wǒ zǎoshang qī diǎn shí fēn xǐzǎo.",
+      "nghia": "Tôi tắm lúc 7 giờ 10 phút sáng.",
+      "giai": "Đồng hồ chỉ 7 giờ 10 phút ('七点十分'), khớp với nội dung câu A."
+     },
+     "kind": "pick",
+     "q": "你几点洗澡？",
+     "options": [
+      "我早上七点十分洗澡。",
+      "我晚上八点四十睡觉。"
+     ],
+     "key": "XTBb"
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "我们常常七点差一刻吃早饭。",
+      "pinyin": "Wǒmen chángcháng qī diǎn chà yí kè chī zǎofàn.",
+      "nghia": "Chúng tôi thường ăn sáng lúc 7 giờ kém 15.",
+      "giai": "Từ chỉ thời gian làm trạng ngữ trong tiếng Hán phải đặt TRƯỚC động từ ('七点差一刻' đứng trước '吃早饭'), không đặt cuối câu như tiếng Việt."
+     },
+     "kind": "text",
+     "q": "我们常常吃早饭七点差一刻。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "他每天都去老师那儿问问题。",
+      "pinyin": "Tā měitiān dōu qù lǎoshī nàr wèn wèntí.",
+      "nghia": "Ngày nào anh ấy cũng đến chỗ thầy giáo hỏi bài.",
+      "giai": "Sau động từ '去' (đi đến) phải là danh từ chỉ địa điểm. '老师' là danh từ chỉ người, cần thêm đại từ chỉ thị '那儿' hoặc '这儿' ('老师那儿' - chỗ thầy giáo) để biến thành từ chỉ nơi chốn."
+     },
+     "kind": "text",
+     "q": "他每天都去老师问问题。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我现在很忙，请你三天以后再来找我吧。",
+      "pinyin": "Wǒ xiànzài hěn máng, qǐng nǐ sān tiān yǐhòu zài lái zhǎo wǒ ba.",
+      "nghia": "Bây giờ tôi rất bận, mời bạn ba ngày sau hãy đến tìm tôi nhé.",
+      "giai": "Cấu trúc 'Khoảng thời gian + 以后' (sau bao lâu: '三天以后' - ba ngày sau). Còn '以后' đứng trước mệnh đề mới có nghĩa là 'sau này'."
+     },
+     "kind": "text",
+     "q": "我现在很忙，请你以后三天再来找我吧。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "他今天上午从八点到九点上课。",
+      "pinyin": "Tā jīntiān shàngwǔ cóng bā diǎn dào jiǔ diǎn shàngkè.",
+      "nghia": "Sáng nay anh ấy lên lớp từ 8 giờ đến 9 giờ.",
+      "giai": "Cụm giới từ chỉ thời gian '从八点到九点' làm trạng ngữ phải đứng TRƯỚC động từ '上课'."
+     },
+     "kind": "text",
+     "q": "他今天上午上课从八点到九点。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "妹妹的同学让妹妹明天上午三点去他家见面。（Hoặc: 妹妹的同学让妹妹明天上午九点去他家见面。）",
+      "pinyin": "Mèimei de tóngxué ràng mèimei míngtiān shàngwǔ sān diǎn qù tā jiā jiànmiàn.",
+      "nghia": "Bạn học của em gái bảo em gái 3 giờ sáng mai đến nhà cậu ấy gặp mặt.",
+      "giai": "Trạng ngữ chỉ thời gian ('明天上午三点') thường đặt trước trạng ngữ chỉ địa điểm ('去他家'). (Lưu ý: về logic thực tế 3 giờ sáng ít khi hẹn gặp, có thể đề gốc gõ nhầm '九点' thành '三点')."
+     },
+     "kind": "text",
+     "q": "妹妹的同学让妹妹去他家明天上午三点见面。"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "吃饭以后我常常喝咖啡。",
+      "pinyin": "Chīfàn yǐhòu wǒ chángcháng hē kāfēi.",
+      "nghia": "Sau khi ăn cơm tôi thường uống cà phê.",
+      "giai": "Cấu trúc 'Sự việc / Động tác + 以后' (sau khi làm gì: '吃饭以后' - sau khi ăn cơm)."
+     },
+     "kind": "text",
+     "q": "以后吃饭我常常喝咖啡。"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "去上海的火车六点一刻开车。",
+      "pinyin": "Qù Shànghǎi de huǒchē liù diǎn yí kè kāichē.",
+      "nghia": "Chuyến tàu đi Thượng Hải khởi hành lúc 6 giờ 15.",
+      "giai": "'刻' (khắc = 15 phút) là lượng từ thời gian, bắt buộc phải có số từ đi kèm phía trước ('一刻' = 15 phút, '三刻' = 45 phút), không nói '六点刻'."
+     },
+     "kind": "text",
+     "q": "去上海的火车六点刻开车。"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "我们的老师都是中国人。",
+      "pinyin": "Wǒmen de lǎoshī dōu shì Zhōngguórén.",
+      "nghia": "Các thầy cô giáo của chúng tôi đều là người Trung Quốc.",
+      "giai": "Trong câu đã có phó từ '都' (đều) biểu thị số nhiều nên không cần thêm hậu tố '们' sau '老师'."
+     },
+     "kind": "text",
+     "q": "我们的老师们都是中国人。"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "学校的外国留学生很多。",
+      "pinyin": "Xuéxiào de wàiguó liúxuéshēng hěn duō.",
+      "nghia": "Lưu học sinh nước ngoài của trường rất đông.",
+      "giai": "Khi danh từ có định ngữ chỉ số lượng hoặc vị ngữ là tính từ chỉ số lượng ('很多' - rất nhiều), KHÔNG được thêm '们' vào sau danh từ chỉ người."
+     },
+     "kind": "text",
+     "q": "学校的外国留学生们很多。"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "代表们七点一刻到会场。",
+      "pinyin": "Dàibiǎomen qī diǎn yí kè dào huìchǎng.",
+      "nghia": "Các đại biểu đến hội trường lúc 7 giờ 15.",
+      "giai": "Chữ '钟' chỉ dùng khi nói giờ chẵn ('七点钟' = 7 giờ đúng). Khi phía sau giờ có kèm phút hoặc khắc ('一刻') thì BẮT BUỘC lược bỏ '钟'."
+     },
+     "kind": "text",
+     "q": "代表们七点钟一刻到会场。"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "明天早上我们七点差一刻准时出发。（Hoặc: 我们明天早上七点差一刻准时出发。）",
+      "pinyin": "Míngtiān zǎoshang wǒmen qī diǎn chà yí kè zhǔnshí chūfā.",
+      "nghia": "Sáng mai chúng ta đúng 7 giờ kém 15 xuất phát.",
+      "giai": "Trạng ngữ thời gian lớn ('明天早上') + Chủ ngữ ('我们') + Thời gian cụ thể ('七点差一刻') + Trạng ngữ cách thức ('准时') + Động từ ('出发')."
+     },
+     "kind": "text",
+     "q": "早上     七点     准时     我们     明天     差     出发     一刻"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "在北京的时候我也常常去那儿。",
+      "pinyin": "Zài Běijīng de shíhou wǒ yě chángcháng qù nàr.",
+      "nghia": "Hồi ở Bắc Kinh tôi cũng thường xuyên đến đó.",
+      "giai": "Cụm chỉ thời gian '在北京的时候' + Chủ ngữ '我' + Phó từ '也' + '常常' + Động từ '去那儿'."
+     },
+     "kind": "text",
+     "q": "常常     在北京     去     也     的     我     时候     那儿"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我打算先学习汉语，然后去那家公司找工作。",
+      "pinyin": "Wǒ dǎsuan xiān xuéxí Hànyǔ, ránhòu qù nà jiā gōngsī zhǎo gōngzuò.",
+      "nghia": "Tôi dự định học tiếng Hán trước, sau đó đến công ty kia tìm việc làm.",
+      "giai": "Cấu trúc nối tiếp hành động '先……，然后……' (trước tiên..., sau đó...)."
+     },
+     "kind": "text",
+     "q": "打算     工作     先     然后     公司     我     那家     学习     汉语     找     去"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "今天晚上的电影很好。",
+      "pinyin": "Jīntiān wǎnshang de diànyǐng hěn hǎo.",
+      "nghia": "Bộ phim tối nay rất hay.",
+      "giai": "Cụm danh từ định ngữ '今天晚上的电影' làm chủ ngữ + Vị ngữ tính từ '很好'."
+     },
+     "kind": "text",
+     "q": "好     今天     的     很     晚上     电影"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "今天晚上十点我们在宿舍看书。（Hoặc: 我们今天晚上十点在宿舍看书。）",
+      "pinyin": "Jīntiān wǎnshang shí diǎn wǒmen zài sùshè kànshū.",
+      "nghia": "10 giờ tối nay chúng tôi đọc sách ở ký túc xá.",
+      "giai": "Trật tự chuẩn: Thời gian ('今天晚上十点') + Chủ ngữ ('我们') + Địa điểm ('在宿舍') + Hành động ('看书')."
+     },
+     "kind": "text",
+     "q": "十     晚上     在     宿舍     书     我们     今天     看     点"
+    }
+   ]
+  },
+  {
+   "zh": "看下表，说出表中世界各地的时间",
+   "vi": "Căn cứ vào thông tin trong bảng viết câu theo mẫu",
+   "intro": [],
+   "notes": [
+    "Lưu ý múi giờ trong bảng: So với Hà Nội (8:08 sáng), Bắc Kinh (9:08), Tokyo và Seoul (10:08) đều là buổi sáng (上午); London (2:08), Paris (3:08), Moscow (4:08) là rạng sáng (凌晨 hoặc 早上); riêng New York ghi ngày 20/7 lúc 9:08 là 9 giờ 08 phút tối hôm trước (晚上)."
+   ],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Hanoi\nHÉNÈI\n河内\n7月21日 8:08\n现在河内是上午八点零八分。\nPeking\nBĚIJĪNG\n北京\n7月21日 9:08\nLondon\nLÚNDŪN\n伦敦\n7月21日 2:08\nMoscow\nMÒSĪKĒ\n莫斯科\n7月21日 4:08\nNew York\nNIǓYUĒ\n纽约\n7月20日 9:08\nTokyo\nDŌNGJĪNG\n东京\n7月21日 10:08\nSeoul\nSHǑUĚR\n首尔\n7月21日 10:08\nBangkok\nMÀNGǓ\n曼谷\n7月21日 8:08\nParis\nBĀLÍ\n巴黎\n7月21日 3:08",
+     "imgs": [],
+     "ref": [
+      {
+       "ans": "Peking (北京 - 7月21日 9:08): 现在北京是上午九点零八分。",
+       "pinyin": "Xiànzài Běijīng shì shàngwǔ jiǔ diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở Bắc Kinh là 9 giờ 08 phút sáng.",
+       "giai": "Số phút dưới 10 (08) đọc thêm '零' ở giữa: 九点零八分."
+      },
+      {
+       "ans": "London (伦敦 - 7月21日 2:08): 现在伦敦是凌晨（早上）两点零八分。",
+       "pinyin": "Xiànzài Lúndūn shì língchén (zǎoshang) liǎng diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở London là 2 giờ 08 phút sáng (rạng sáng).",
+       "giai": "2 giờ đọc là '两点' (không đọc 二点)."
+      },
+      {
+       "ans": "Moscow (莫斯科 - 7月21日 4:08): 现在莫斯科是凌晨（早上）四点零八分。",
+       "pinyin": "Xiànzài Mòsīkē shì língchén (zǎoshang) sì diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở Moscow là 4 giờ 08 phút sáng (rạng sáng).",
+       "giai": "4 giờ 08 phút sáng: 四点零八分."
+      },
+      {
+       "ans": "New York (纽约 - 7月20日 9:08): 现在纽约是昨天晚上九点零八分。",
+       "pinyin": "Xiànzài Niǔyuē shì zuótiān wǎnshang jiǔ diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở New York là 9 giờ 08 phút tối hôm qua.",
+       "giai": "Vì Hà Nội là 8:08 sáng 21/7 (múi giờ +7), New York (múi giờ -4/-5) chậm hơn 11–12 tiếng nên 9:08 ngày 20/7 chính là buổi tối hôm qua ('昨天晚上')."
+      },
+      {
+       "ans": "Tokyo (东京 - 7月21日 10:08): 现在东京是上午十点零八分。",
+       "pinyin": "Xiànzài Dōngjīng shì shàngwǔ shí diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở Tokyo là 10 giờ 08 phút sáng.",
+       "giai": "10 giờ 08 phút sáng: 上午十点零八分."
+      },
+      {
+       "ans": "Seoul (首尔 - 7月21日 10:08): 现在首尔是上午十点零八分。",
+       "pinyin": "Xiànzài Shǒu'ěr shì shàngwǔ shí diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở Seoul là 10 giờ 08 phút sáng.",
+       "giai": "Cùng múi giờ với Tokyo: 上午十点零八分."
+      },
+      {
+       "ans": "Bangkok (曼谷 - 7月21日 8:08): 现在曼谷是上午八点零八分。",
+       "pinyin": "Xiànzài Màngǔ shì shàngwǔ bā diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở Bangkok là 8 giờ 08 phút sáng.",
+       "giai": "Cùng múi giờ với Hà Nội: 上午八点零八分."
+      },
+      {
+       "ans": "Paris (巴黎 - 7月21日 3:08): 现在巴黎是凌晨（早上）三点零八分。",
+       "pinyin": "Xiànzài Bālí shì língchén (zǎoshang) sān diǎn líng bā fēn.",
+       "nghia": "Bây giờ ở Paris là 3 giờ 08 phút sáng (rạng sáng).",
+       "giai": "3 giờ 08 phút sáng: 凌晨（早上）三点零八分."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "选字填空",
+   "vi": "Chọn chữ Hán phù hợp điền vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "看 我每天下午在图书馆【看】书。",
+      "pinyin": "Wǒ měitiān xiàwǔ zài túshūguǎn kànshū.",
+      "nghia": "Chiều nào tôi cũng đọc sách ở thư viện.",
+      "giai": "'看书' (đọc sách); '差' nghĩa là kém/thiếu."
+     },
+     "kind": "fill",
+     "q": "我每天下午在图书馆{{}}书。",
+     "options": [
+      "差",
+      "看"
+     ],
+     "key": "XV0ii5znIltb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "写 我不常给妈妈【写】信。",
+      "pinyin": "Wǒ bù cháng gěi māma xiě xìn.",
+      "nghia": "Tôi không thường viết thư cho mẹ.",
+      "giai": "'写信' (viết thư); '买' nghĩa là mua."
+     },
+     "kind": "fill",
+     "q": "我不常给妈妈{{}}信。",
+     "options": [
+      "写",
+      "买"
+     ],
+     "key": "XV0imYblIltb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "聊 我常跟中国朋友【聊】天儿。",
+      "pinyin": "Wǒ cháng gēn Zhōngguó péngyou liáotiānr.",
+      "nghia": "Tôi thường trò chuyện với bạn Trung Quốc.",
+      "giai": "'聊天儿' (nói chuyện phiếm); '迎' trong 欢迎 (hoan nghênh)."
+     },
+     "kind": "fill",
+     "q": "我常跟中国朋友{{}}天儿。",
+     "options": [
+      "迎",
+      "聊"
+     ],
+     "key": "XV0iioHoIltb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "视 我的宿舍里没有电【视】。",
+      "pinyin": "Wǒ de sùshè lǐ méi yǒu diànshì.",
+      "nghia": "Trong ký túc xá của tôi không có tivi.",
+      "giai": "'电视' (tivi); '室' trong 教室 (phòng học)."
+     },
+     "kind": "fill",
+     "q": "我的宿舍里没有电{{}}。",
+     "options": [
+      "室",
+      "视"
+     ],
+     "key": "XV0ihqfoIltb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "室 大卫每天骑自行车来教【室】。",
+      "pinyin": "Dàwèi měitiān qí zìxíngchē lái jiàoshì.",
+      "nghia": "Ngày nào David cũng đạp xe đến phòng học.",
+      "giai": "'教室' (phòng học); '到' nghĩa là đến."
+     },
+     "kind": "fill",
+     "q": "大卫每天骑自行车来教{{}}。",
+     "options": [
+      "室",
+      "到"
+     ],
+     "key": "XV0ipK7lIltb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "者 下午我常在房间里听音乐或【者】去超市买东西。",
+      "pinyin": "Xiàwǔ wǒ cháng zài fángjiān lǐ tīng yīnyuè huòzhě qù chāoshì mǎi dōngxi.",
+      "nghia": "Buổi chiều tôi thường nghe nhạc ở phòng hoặc đi siêu thị mua đồ.",
+      "giai": "'或者' (hoặc là) dùng trong câu trần thuật."
+     },
+     "kind": "fill",
+     "q": "下午我常在房间里听音乐或{{}}去超市买东西。",
+     "options": [
+      "者",
+      "都"
+     ],
+     "key": "XV0ihYDoIltb"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "准 我也不知道他们能不能【准】时到。",
+      "pinyin": "Wǒ yě bù zhīdào tāmen néng bu néng zhǔnshí dào.",
+      "nghia": "Tôi cũng không biết họ có thể đến đúng giờ hay không.",
+      "giai": "'准时' (đúng giờ); '谁' nghĩa là ai."
+     },
+     "kind": "fill",
+     "q": "我也不知道他们能不能{{}}时到。",
+     "options": [
+      "谁",
+      "准"
+     ],
+     "key": "XV0ihoflIltb"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "该 应【该】办的事我都会去办的。",
+      "pinyin": "Yīnggāi bàn de shì wǒ dōu huì qù bàn de.",
+      "nghia": "Việc nên làm tôi đều sẽ đi làm.",
+      "giai": "'应该' (nên); '刻' nghĩa là khắc (15 phút)."
+     },
+     "kind": "fill",
+     "q": "应{{}}办的事我都会去办的。",
+     "options": [
+      "刻",
+      "该"
+     ],
+     "key": "XV0ipa/oIltb"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "澡 她总是用冷水洗【澡】。",
+      "pinyin": "Tā zǒngshì yòng lěngshuǐ xǐzǎo.",
+      "nghia": "Cô ấy luôn tắm bằng nước lạnh.",
+      "giai": "'洗澡' (tắm rửa, bộ thủy 氵); '操' trong 操场 (sân vận động, bộ tài gảy 扌)."
+     },
+     "kind": "fill",
+     "q": "她总是用冷水洗{{}}。",
+     "options": [
+      "澡",
+      "操"
+     ],
+     "key": "XV0iob7mIltb"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "加 你的生日晚会，我当然要来参【加】了。",
+      "pinyin": "Nǐ de shēngri wǎnhuì, wǒ dāngrán yào lái cānjiā le.",
+      "nghia": "Tiệc sinh nhật của bạn, đương nhiên tôi phải đến tham gia rồi.",
+      "giai": "'参加' (tham gia); '咖' trong 咖啡 (cà phê)."
+     },
+     "kind": "fill",
+     "q": "你的生日晚会，我当然要来参{{}}了。",
+     "options": [
+      "咖",
+      "加"
+     ],
+     "key": "XV0ioIrlIltb"
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "你常常六点半还是七点起床？",
+      "pinyin": "Nǐ chángcháng liù diǎn bàn háishi qī diǎn qǐchuáng?",
+      "nghia": "Bạn thường ngủ dậy vào lúc 6 rưỡi hay 7 giờ?",
+      "giai": "Câu hỏi lựa chọn dùng liên từ '还是' (hay là); giờ giấc đặt trước động từ '起床'."
+     },
+     "kind": "text",
+     "q": "Bạn thường ngủ dậy vào lúc 6 rưỡi hay 7 giờ?"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我很喜欢看晚上七点一刻的电影。（Hoặc: ...晚上七点十五分的电影。）",
+      "pinyin": "Wǒ hěn xǐhuan kàn wǎnshang qī diǎn yí kè de diànyǐng.",
+      "nghia": "Tôi rất thích xem bộ phim chiếu vào lúc 7 giờ 15 phút tối.",
+      "giai": "Cụm thời gian '晚上七点一刻' + '的' làm định ngữ bổ nghĩa cho danh từ '电影'."
+     },
+     "kind": "text",
+     "q": "Tôi rất thích xem bộ phim chiếu vào lúc 7 giờ 15 phút tối."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "下午我有时候做练习（做作业），有时候去朋友那儿玩儿。",
+      "pinyin": "Xiàwǔ wǒ yǒushíhou zuò liànxí (zuò zuòyè), yǒushíhou qù péngyou nàr wánr.",
+      "nghia": "Buổi chiều có khi thì tôi làm bài tập, khi thì tôi đến chỗ bạn tôi chơi.",
+      "giai": "Cấu trúc '有时候……，有时候……' (có lúc..., có lúc...); 'chỗ bạn tôi' dịch là '朋友那儿'."
+     },
+     "kind": "text",
+     "q": "Buổi chiều có khi thì tôi làm bài tập, khi thì tôi đến chỗ bạn tôi chơi."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "明天我们八点差一刻出发。（Hoặc: 明天我们差一刻八点出发。）",
+      "pinyin": "Míngtiān wǒmen bā diǎn chà yí kè chūfā.",
+      "nghia": "Ngày mai chúng ta sẽ xuất phát lúc 8 giờ kém 15.",
+      "giai": "Giờ kém có 2 cách nói tương đương: '八点差一刻' hoặc '差一刻八点'."
+     },
+     "kind": "text",
+     "q": "Ngày mai chúng ta sẽ xuất phát lúc 8 giờ kém 15."
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "每天我都常去宿舍跟我的朋友练习口语。",
+      "pinyin": "Měitiān wǒ dōu cháng qù sùshè gēn wǒ de péngyou liànxí kǒuyǔ.",
+      "nghia": "Hàng ngày tôi thường đến kí túc xá luyện khẩu ngữ với bạn tôi.",
+      "giai": "Cấu trúc '每天……都……' + câu liên động '去宿舍' (đến KTX) + '跟……练习口语' (luyện khẩu ngữ với ai)."
+     },
+     "kind": "text",
+     "q": "Hàng ngày tôi thường đến kí túc xá luyện khẩu ngữ với bạn tôi."
+    }
+   ]
+  },
+  {
+   "zh": "完成对话",
+   "vi": "Hoàn thành hội thoại",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "A： ____ ？\nB：今天星期天，晚上没事儿。\nA：晚上七点半有一个中国电影。 ____ ？\nB：好啊。是新电影吗？\nA：是。\nB： ____ ？\nA：现在几点？\nB： ____ 。\nA：我们七点钟在电影院门口儿见，好吗？\nB： ____ ，七点一刻吧。\nA：好吧。我现在去买票。\nB：一会儿见。\nA： ____ 。",
+     "imgs": [],
+     "ref": [
+      {
+       "ans": "Hội thoại hoàn chỉnh (gợi ý chuẩn theo Bài 21): A：今天晚上你有事儿吗？（Hoặc: 你今天晚上忙不忙？）B：今天星期天，晚上没事儿。A：晚上七点半有一个中国电影。你去不去？（Hoặc: 你去看吗？/ 我们一起去看，好吗？）B：好啊。是新电影吗？A：是。B：现在几点了？（Hoặc: 电影几点开演？）A：现在几点？B：现在六点半。（Hoặc: 差十分七点 / 六点四十。）A：我们七点钟在电影院门口儿见，好吗？B：七点太早了（七点可能来不及），七点一刻吧。A：好吧。我现在去买票。B：一会儿见。A：一会儿见。",
+       "pinyin": "Jīntiān wǎnshang nǐ yǒu shìr ma? — Jīntiān Xīngqītiān, wǎnshang méi shìr. — Wǎnshang qī diǎn bàn yǒu yí ge Zhōngguó diànyǐng. Nǐ qù bu qù?...",
+       "nghia": "A rủ B tối Chủ nhật đi xem phim Trung Quốc lúc 7:30 và hẹn gặp ở cổng rạp lúc 7:15.",
+       "giai": "Dựa vào câu trả lời của B ('今天星期天，晚上没事儿'), câu 1 hỏi tối nay B có bận/có việc gì không; câu 2 đưa ra lời rủ đi xem phim; câu 3–4 hỏi và báo giờ hiện tại (khoảng 6:30–6:50 để hợp lý với mốc hẹn 7:00 và 7:15); câu 5 từ chối nhẹ mốc 7:00 vì hơi sớm/không kịp để đề xuất 7:15; câu 6 đáp lại lời chào tạm biệt '一会儿见'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "连线然后说说小南的一天",
+   "vi": "Nối các thông tin liên quan cho phù hợp, kể lại các hoạt động trong ngày của bạn Nam",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "",
+     "imgs": [
+      "img/21-image4.jpg"
+     ],
+     "ref": [
+      {
+       "ans": "Đáp án nối 7 đồng hồ với hoạt động tương ứng: • Đồng hồ 1 (7:00 - 早上七点)  ↔  起床 (qǐchuáng - ngủ dậy)• Đồng hồ 2 (12:00 - 中午十二点)  ↔  吃饭 (chīfàn - ăn cơm)• Đồng hồ 3 (4:30 - 下午四点半)  ↔  放学 (fàngxué - tan học)• Đồng hồ 4 (6:30 - 晚上六点半)  ↔  洗澡 (xǐzǎo - tắm rửa)• Đồng hồ 5 (7:50 - 晚上七点五十 / 差十分八点)  ↔  看电视 (kàn diànshì - xem tivi)• Đồng hồ 6 (9:00 - 晚上九点)  ↔  学习 (xuéxí - học bài)• Đồng hồ 7 (10:00 - 晚上十点)  ↔  睡觉 (shuìjiào - đi ngủ)",
+       "pinyin": "Zǎoshang qī diǎn qǐchuáng, zhōngwǔ shí'èr diǎn chīfàn, xiàwǔ sì diǎn bàn fàngxué, wǎnshang liù diǎn bàn xǐzǎo, qī diǎn wǔshí kàn diànshì, jiǔ diǎn xuéxí, shí diǎn shuìjiào.",
+       "nghia": "Sáng 7 giờ dậy, trưa 12 giờ ăn cơm, chiều 4 rưỡi tan học, tối 6 rưỡi tắm, 7 giờ 50 xem tivi, 9 giờ học bài, 10 giờ đi ngủ.",
+       "giai": "Sắp xếp theo trình tự thời gian từ sáng đến tối trong một ngày sinh hoạt của học sinh."
+      },
+      {
+       "ans": "Đoạn văn mẫu kể về một ngày của Tiểu Nam (小南的一天): 小南每天早上七点起床。中午十二点他在学校吃饭。下午四点半他放学回家。晚上六点半他洗澡。七点五十（差十分八点）他看一会儿电视。晚上九点他开始学习、做练习。晚上十点他睡觉。小南的一天过得很规律。",
+       "pinyin": "Xiǎo Nán měitiān zǎoshang qī diǎn qǐchuáng. Zhōngwǔ shí'èr diǎn tā zài xuéxiào chīfàn. Xiàwǔ sì diǎn bàn tā fàngxué huí jiā. Wǎnshang liù diǎn bàn tā xǐzǎo. Qī diǎn wǔshí (chà shí fēn bā diǎn) tā kàn yíhuìr diànshì. Wǎnshang jiǔ diǎn tā kāishǐ xuéxí, zuò liànxí. Wǎnshang shí diǎn tā shuìjiào. Xiǎo Nán de yì tiān guò de hěn guīlǜ.",
+       "nghia": "Hàng ngày Tiểu Nam ngủ dậy lúc 7 giờ sáng. 12 giờ trưa bạn ấy ăn cơm ở trường. 4 giờ rưỡi chiều bạn ấy tan học về nhà. 6 giờ rưỡi tối bạn ấy đi tắm. 7 giờ 50 (8 giờ kém 10) bạn ấy xem tivi một lát. 9 giờ tối bạn ấy bắt đầu học bài, làm bài tập. 10 giờ tối bạn ấy đi ngủ. Một ngày của Tiểu Nam trôi qua rất điều độ.",
+       "giai": "Áp dụng quy tắc 'Chủ ngữ + Thời gian + Động từ' để nối các mốc hoạt động thành đoạn văn hoàn chỉnh, tự nhiên."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

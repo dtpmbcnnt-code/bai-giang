@@ -1,0 +1,735 @@
+{
+ "so": 25,
+ "topic": "她学得很好 — Bổ ngữ trình độ (V + 得 + Adj) & Phân biệt 刚 / 刚才",
+ "sections": [
+  {
+   "zh": "选择适当的词语填空",
+   "vi": "Điền từ thích hợp vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "B (很胖) 那个孩子长得【很胖】。",
+      "pinyin": "Nàge háizi zhǎng de hěn pàng.",
+      "nghia": "Đứa bé đó lớn lên trông rất mũm mĩm (béo).",
+      "giai": "Động từ '长' (lớn lên, trông) kết hợp với hình dung từ chỉ ngoại hình '很胖'."
+     },
+     "kind": "fill",
+     "q": "那个孩子长得{{}}。",
+     "options": [
+      "很认真",
+      "很胖",
+      "很准时",
+      "非常工整",
+      "比较流利",
+      "非常远"
+     ],
+     "key": "XV0iloPoiL7lIltb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "E (比较流利) 她说汉语说得【比较流利】。",
+      "pinyin": "Tā shuō Hànyǔ shuō de bǐjiào liúlì.",
+      "nghia": "Cô ấy nói tiếng Hán khá lưu loát.",
+      "giai": "Đánh giá kỹ năng nói ngoại ngữ ('说汉语') dùng '比较流利'."
+     },
+     "kind": "fill",
+     "q": "她说汉语说得{{}}。",
+     "options": [
+      "很认真",
+      "很胖",
+      "很准时",
+      "非常工整",
+      "比较流利",
+      "非常远"
+     ],
+     "key": "XV0iqYjlgbXmg77olK/mIltb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "F (非常远) 小鸟飞得【非常远】。",
+      "pinyin": "Xiǎoniǎo fēi de fēicháng yuǎn.",
+      "nghia": "Chim nhỏ bay rất xa.",
+      "giai": "Động từ '飞' (bay) đi với bổ ngữ chỉ khoảng cách/mức độ '非常远'."
+     },
+     "kind": "fill",
+     "q": "小鸟飞得{{}}。",
+     "options": [
+      "很认真",
+      "很胖",
+      "很准时",
+      "非常工整",
+      "比较流利",
+      "非常远"
+     ],
+     "key": "XV0inL/ouLjlnp3pIltb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "C (很准时) 每天早晨同学们都来得【很准时】。",
+      "pinyin": "Měitiān zǎochen tóngxuémen dōu lái de hěn zhǔnshí.",
+      "nghia": "Mỗi sáng các bạn học sinh đều đến rất đúng giờ.",
+      "giai": "Đánh giá thời gian đến lớp ('来') dùng '很准时' (rất đúng giờ)."
+     },
+     "kind": "fill",
+     "q": "每天早晨同学们都来得{{}}。",
+     "options": [
+      "很认真",
+      "很胖",
+      "很准时",
+      "非常工整",
+      "比较流利",
+      "非常远"
+     ],
+     "key": "XV0itpfmhofliL7lIltb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "D (非常工整) 她汉字写得【非常工整】。",
+      "pinyin": "Tā Hànzì xiě de fēicháng gōngzhěng.",
+      "nghia": "Cô ấy viết chữ Hán rất ngay ngắn, chỉn chu.",
+      "giai": "Đánh giá nét chữ Hán ('写汉字') dùng '非常工整'."
+     },
+     "kind": "fill",
+     "q": "她汉字写得{{}}。",
+     "options": [
+      "很认真",
+      "很胖",
+      "很准时",
+      "非常工整",
+      "比较流利",
+      "非常远"
+     ],
+     "key": "XV0itJXmpbfluLjlnp3pIltb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "A (很认真) 他看书看得【很认真】。",
+      "pinyin": "Tā kànshū kàn de hěn rènzhēn.",
+      "nghia": "Anh ấy đọc sách rất chăm chú, nghiêm túc.",
+      "giai": "Đánh giá thái độ học tập/đọc sách ('看书') dùng '很认真'."
+     },
+     "kind": "fill",
+     "q": "他看书看得{{}}。",
+     "options": [
+      "很认真",
+      "很胖",
+      "很准时",
+      "非常工整",
+      "比较流利",
+      "非常远"
+     ],
+     "key": "XV0in5znpK7oiL7lIltb"
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "昨晚他睡觉睡得很晚。（Hoặc: 昨晚他睡得很晚。）",
+      "pinyin": "Zuówǎn tā shuìjiào shuì de hěn wǎn.",
+      "nghia": "Tối qua anh ấy đi ngủ rất muộn.",
+      "giai": "'睡觉' là động từ ly hợp ('睡' là động từ, '觉' là tân ngữ). Khi dùng bổ ngữ trình độ, bắt buộc phải lặp lại động từ '睡' trước '得' (hoặc lược bỏ tân ngữ '觉')."
+     },
+     "kind": "text",
+     "q": "昨晚他睡觉得很晚。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我们班老师上课开头开得很有意思。（Hoặc: 我们班老师上课的开头很有意思。）",
+      "pinyin": "Wǒmen bān lǎoshī shàngkè kāitóu kāi de hěn yǒuyìsi.",
+      "nghia": "Thầy/cô giáo lớp chúng tôi mở đầu tiết học rất thú vị.",
+      "giai": "'开头' (mở đầu) có kết cấu động-tân ('开' là động từ, '头' là tân ngữ), phải lặp lại động từ '开' trước '得'."
+     },
+     "kind": "text",
+     "q": "我们班老师上课开头得很有意思。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "他学习很努力，英语说得很好。",
+      "pinyin": "Tā xuéxí hěn nǔlì, Yīngyǔ shuō de hěn hǎo.",
+      "nghia": "Anh ấy học tập rất chăm chỉ, tiếng Anh nói rất tốt.",
+      "giai": "Thiếu trợ từ kết cấu '得' giữa động từ '说' và bổ ngữ trình độ '很好'."
+     },
+     "kind": "text",
+     "q": "他学习很努力，英语说很好。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我学习很忙。（Hoặc: 我最近很忙。）",
+      "pinyin": "Wǒ xuéxí hěn máng.",
+      "nghia": "Tôi học tập rất bận rộn.",
+      "giai": "'忙' (bận) biểu thị trạng thái của con người, không dùng làm bổ ngữ trình độ để đánh giá kết quả động tác '学'."
+     },
+     "kind": "text",
+     "q": "我学得很忙。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "孩子们玩儿得很高兴。",
+      "pinyin": "Háizimen wánr de hěn gāoxìng.",
+      "nghia": "Bọn trẻ chơi đùa rất vui vẻ.",
+      "giai": "Thiếu trợ từ kết cấu '得' nối giữa động từ '玩儿' và bổ ngữ trình độ '很高兴'."
+     },
+     "kind": "text",
+     "q": "孩子们玩儿很高兴。"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "麦克汉字写得快不快？（Hoặc: 麦克汉字写得快吗？）",
+      "pinyin": "Màikè Hànzì xiě de kuài bu kuài?",
+      "nghia": "Mike viết chữ Hán có nhanh không?",
+      "giai": "Câu hỏi chính phản ('快不快') KHÔNG được dùng kèm trợ từ nghi vấn '吗' ở cuối câu."
+     },
+     "kind": "text",
+     "q": "麦克汉字写得快不快吗？"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "他刚来中国，但说汉语说得又清楚又流利。（Hoặc: ……但汉语说得又清楚又流利。）",
+      "pinyin": "Tā gāng lái Zhōngguó, dàn shuō Hànyǔ shuō de yòu qīngchu yòu liúlì.",
+      "nghia": "Anh ấy mới đến Trung Quốc, nhưng nói tiếng Hán vừa rõ ràng vừa lưu loát.",
+      "giai": "Khi động từ mang tân ngữ ('说汉语'), muốn nối với bổ ngữ trình độ phải lặp lại động từ '说' trước '得', hoặc đảo tân ngữ '汉语' lên trước động từ."
+     },
+     "kind": "text",
+     "q": "他刚来中国，但说汉语得又清楚又流利。"
+    }
+   ]
+  },
+  {
+   "zh": "用“刚”或“刚才”填空",
+   "vi": "Dùng \"刚\" hoặc \"刚才\" điền trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "刚才 【刚才】谁给我打电话？",
+      "pinyin": "Gāngcái shéi gěi wǒ dǎ diànhuà?",
+      "nghia": "Lúc nãy ai gọi điện thoại cho tôi thế?",
+      "giai": "Đứng đầu câu trước chủ ngữ '谁' chỉ thời điểm vừa xảy ra ngay trước lúc nói -> dùng danh từ thời gian '刚才' ('刚' là phó từ nên không đứng trước chủ ngữ)."
+     },
+     "kind": "fill",
+     "q": "{{}}谁给我打电话？",
+     "options": [
+      "刚",
+      "刚才"
+     ],
+     "key": "XV0ijYnmmojlIltb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "刚 (Hoặc: 刚才) 他不是【刚】走，他早就走了。",
+      "pinyin": "Tā bú shì gāng zǒu, tā zǎo jiù zǒu le.",
+      "nghia": "Anh ấy không phải mới đi đâu, anh ấy đi từ sớm rồi.",
+      "giai": "'刚' nhấn mạnh hành động diễn ra cách đây chưa lâu, đối lập trực tiếp với '早就' (đã từ lâu rồi)."
+     },
+     "kind": "fill",
+     "q": "他不是{{}}走，他早就走了。",
+     "options": [
+      "刚",
+      "刚才"
+     ],
+     "key": "XV0ijYnmmojlIiAsIpqI5SJbWw=="
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "刚 你的身体【刚】好，还是要注意休息。",
+      "pinyin": "Nǐ de shēntǐ gāng hǎo, háishì yào zhùyì xiūxi.",
+      "nghia": "Sức khỏe của bạn vừa mới khỏi, vẫn phải chú ý nghỉ ngơi.",
+      "giai": "Đứng trực tiếp trước hình dung từ '好' ('刚好' = vừa mới khỏe lại) -> chỉ có phó từ '刚' đứng được trước hình dung từ."
+     },
+     "kind": "fill",
+     "q": "你的身体{{}}好，还是要注意休息。",
+     "options": [
+      "刚",
+      "刚才"
+     ],
+     "key": "XV0imojlIltb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "刚才 【刚才】的那个电影太好了。",
+      "pinyin": "Gāngcái de nàge diànyǐng tài hǎo le.",
+      "nghia": "Bộ phim lúc nãy hay quá.",
+      "giai": "Danh từ thời gian '刚才' có thể kết hợp với '的' làm định ngữ cho danh từ ('刚才的那个电影'); phó từ '刚' không thể đứng trước '的'."
+     },
+     "kind": "fill",
+     "q": "{{}}的那个电影太好了。",
+     "options": [
+      "刚",
+      "刚才"
+     ],
+     "key": "XV0ijYnmmojlIltb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "刚 我【刚】来上海的时候觉得不太习惯。",
+      "pinyin": "Wǒ gāng lái Shànghǎi de shíhou juéde bú tài xíguàn.",
+      "nghia": "Lúc mới đến Thượng Hải tôi cảm thấy chưa quen lắm.",
+      "giai": "Chỉ sự việc xảy ra cách đây không lâu tính từ một mốc thời gian trong quá khứ ('来上海的时候') -> bắt buộc dùng '刚' ('刚才' chỉ tính từ hiện tại lúc nói)."
+     },
+     "kind": "fill",
+     "q": "我{{}}来上海的时候觉得不太习惯。",
+     "options": [
+      "刚",
+      "刚才"
+     ],
+     "key": "XV0imojlIltb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "刚才 【刚才】跟你谈话的人是留学生吗？",
+      "pinyin": "Gāngcái gēn nǐ tánhuà de rén shì liúxuéshēng ma?",
+      "nghia": "Người nói chuyện với bạn lúc nãy là lưu học sinh phải không?",
+      "giai": "Làm định ngữ chỉ thời gian cho cụm danh từ '跟你谈话的人' -> dùng '刚才'."
+     },
+     "kind": "fill",
+     "q": "{{}}跟你谈话的人是留学生吗？",
+     "options": [
+      "刚",
+      "刚才"
+     ],
+     "key": "XV0ijYnmmojlIltb"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "刚才 【刚才】医生来检查了一下，说小玲还不能出院。",
+      "pinyin": "Gāngcái yīshēng lái jiǎnchá le yíxià, shuō Xiǎolíng hái bù néng chūyuàn.",
+      "nghia": "Lúc nãy bác sĩ đến kiểm tra một chút, nói Tiểu Linh vẫn chưa thể xuất viện.",
+      "giai": "Đứng ở đầu câu trước chủ ngữ '医生' -> bắt buộc dùng '刚才' (nếu dùng '刚' phải đặt sau chủ ngữ: '医生刚来……')."
+     },
+     "kind": "fill",
+     "q": "{{}}医生来检查了一下，说小玲还不能出院。",
+     "options": [
+      "刚",
+      "刚才"
+     ],
+     "key": "XV0ijYnmmojlIltb"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "昨天的考试你考得怎么样？（Hoặc: 你昨天的考试考得怎么样？）",
+      "pinyin": "Zuótiān de kǎoshì nǐ kǎo de zěnmeyàng?",
+      "nghia": "Bài thi hôm qua bạn làm bài thế nào?",
+      "giai": "Đưa chủ đề '昨天的考试' lên đầu câu + Chủ ngữ '你' + '考得怎么样？'."
+     },
+     "kind": "text",
+     "q": "的     你     考     考试     怎么样     昨天     得"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我们听得很高兴。",
+      "pinyin": "Wǒmen tīng de hěn gāoxìng.",
+      "nghia": "Chúng tôi nghe rất vui.",
+      "giai": "Cấu trúc bổ ngữ trình độ cơ bản: 'Chủ ngữ + Động từ + 得 + 很 + Hình dung từ'."
+     },
+     "kind": "text",
+     "q": "得     很     我们     高兴     听"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我篮球打得不好。",
+      "pinyin": "Wǒ lánqiú dǎ de bù hǎo.",
+      "nghia": "Tôi chơi bóng rổ không giỏi.",
+      "giai": "Đưa tân ngữ '篮球' lên trước động từ '打' để nối trực tiếp với bổ ngữ trình độ phủ định '得不好'."
+     },
+     "kind": "text",
+     "q": "好     我     打     不     篮球     得"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我们都知道你做得怎么样。",
+      "pinyin": "Wǒmen dōu zhīdào nǐ zuò de zěnmeyàng.",
+      "nghia": "Chúng tôi đều biết bạn làm thế nào.",
+      "giai": "Mệnh đề '你做得怎么样' làm tân ngữ cho động từ '知道'."
+     },
+     "kind": "text",
+     "q": "我们     怎么样     你     得     知道     做     都"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "为打太极拳，她每天都起得很早。（Hoặc: 她为打太极拳每天都起得很早。）",
+      "pinyin": "Wèi dǎ tàijíquán, tā měitiān dōu qǐ de hěn zǎo.",
+      "nghia": "Để tập thái cực quyền, ngày nào cô ấy cũng dậy rất sớm.",
+      "giai": "Cụm giới từ chỉ mục đích '为打太极拳' + Chủ ngữ '她' + '每天都' + Bổ ngữ trình độ '起得很早'."
+     },
+     "kind": "text",
+     "q": "起     为     每天     很     打     她     太极拳     都     得     早"
+    }
+   ]
+  },
+  {
+   "zh": "给括号里的词语选择一个合适的位置",
+   "vi": "Chọn vị trí thích hợp cho từ trong ngoặc",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "B 同学们【都】写汉字写得很好。",
+      "pinyin": "Tóngxuémen dōu xiě Hànzì xiě de hěn hǎo.",
+      "nghia": "Các bạn học sinh đều viết chữ Hán rất đẹp.",
+      "giai": "Phó từ '都' luôn đứng sau chủ ngữ ('同学们') và trước cụm vị ngữ động từ."
+     },
+     "kind": "pick",
+     "q": "A 同学们  B 写汉字  C 写得  D 很好。（都）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTFb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "B 你觉得【谁】是你们班汉语说得最流利的人？",
+      "pinyin": "Nǐ juéde shéi shì nǐmen bān Hànyǔ shuō de zuì liúlì de rén?",
+      "nghia": "Bạn cảm thấy ai là người nói tiếng Hán lưu loát nhất lớp các bạn?",
+      "giai": "Đại từ nghi vấn '谁' làm chủ ngữ của mệnh đề tân ngữ đứng ngay sau động từ '觉得'."
+     },
+     "kind": "pick",
+     "q": "A 你觉得  B 是你们班  C 汉语说得最  D 流利的人？（谁）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTFb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "D 那本小说你翻译【得】怎么样了？",
+      "pinyin": "Nà běn xiǎoshuō nǐ fānyì de zěnmeyàng le?",
+      "nghia": "Cuốn tiểu thuyết đó bạn dịch thế nào rồi?",
+      "giai": "Trợ từ kết cấu '得' đứng ngay sau động từ '翻译' để dẫn ra bổ ngữ nghi vấn '怎么样'."
+     },
+     "kind": "pick",
+     "q": "A 那本小说  B 你  C 翻译  D 怎么样了？（得）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTNb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "D 那本书我看过，写【得】很好。",
+      "pinyin": "Nà běn shū wǒ kànguo, xiě de hěn hǎo.",
+      "nghia": "Cuốn sách đó tôi đọc qua rồi, viết rất hay.",
+      "giai": "Trợ từ kết cấu '得' đứng ngay sau động từ '写' để dẫn ra bổ ngữ trình độ '很好'."
+     },
+     "kind": "pick",
+     "q": "那本书  A 我  B 看  C 过，写  D 很好。（得）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTNb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "C 这件衣服买得【太】大了。",
+      "pinyin": "Zhè jiàn yīfu mǎi de tài dà le.",
+      "nghia": "Chiếc áo này mua rộng quá rồi.",
+      "giai": "Phó từ chỉ mức độ '太' đứng ngay trước hình dung từ '大' trong mẫu câu 'V + 得 + 太 + Adj + 了'."
+     },
+     "kind": "pick",
+     "q": "这件衣服  A 买  B 得  C 大  D 了。（太）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTJb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "D 这儿的饭挺好吃的，价钱也【还】可以。",
+      "pinyin": "Zhèr de fàn tǐng hǎochī de, jiàqian yě hái kěyǐ.",
+      "nghia": "Cơm ở đây khá ngon, giá cả cũng tạm được.",
+      "giai": "Phó từ '还' (mang nghĩa tạm được, khá ổn) đứng sau phó từ '也' và trước hình dung từ '可以'."
+     },
+     "kind": "pick",
+     "q": "A 这儿的饭  B 挺好吃的，C 价钱也  D 可以。（还）",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "key": "XTNb"
+    }
+   ]
+  },
+  {
+   "zh": "选择正确答案",
+   "vi": "Chọn đáp án điền trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "D (还不太好) 他觉得很不好意思，说：“我学得【还不太好】。”",
+      "pinyin": "Tā juéde hěn bù hǎoyìsi, shuō: “Wǒ xué de hái bú tài hǎo.”",
+      "nghia": "Anh ấy cảm thấy rất ngại ngùng, nói: 'Tôi học vẫn chưa được tốt lắm.'",
+      "giai": "Phủ định nhẹ nhàng của bổ ngữ trình độ dùng '还不太 + Adj' (vẫn chưa được ... lắm). Không dùng '还没不太好'."
+     },
+     "kind": "pick",
+     "q": "他觉得很不好意思，说：“我学得 ____ 。”",
+     "options": [
+      "还没好",
+      "还好",
+      "还没不太好",
+      "还不太好"
+     ],
+     "key": "XTNb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "A (又快又好) 他写汉字写得【又快又好】。",
+      "pinyin": "Tā xiě Hànzì xiě de yòu kuài yòu hǎo.",
+      "nghia": "Anh ấy viết chữ Hán vừa nhanh vừa đẹp.",
+      "giai": "Kết cấu cố định biểu thị hai tính chất cùng tồn tại: '又 + Adj1 + 又 + Adj2'."
+     },
+     "kind": "pick",
+     "q": "他写汉字写得 ____ 。",
+     "options": [
+      "又快又好",
+      "快好",
+      "很好快",
+      "太快也好"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "A (聊得那么高兴) 他们【聊得那么高兴】，就让他们聊吧。",
+      "pinyin": "Tāmen liáo de nàme gāoxìng, jiù ràng tāmen liáo ba.",
+      "nghia": "Bọn họ nói chuyện vui vẻ thế kia, cứ để họ nói chuyện đi.",
+      "giai": "Trật tự chuẩn của bổ ngữ trình độ có phó từ chỉ mức độ: 'Động từ (聊) + 得 + Phó từ mức độ (那么) + Hình dung từ (高兴)'."
+     },
+     "kind": "pick",
+     "q": "他们 ____ ，就让他们聊吧。",
+     "options": [
+      "聊得那么高兴",
+      "那么高兴聊得",
+      "那么聊得高兴",
+      "高兴那么聊得"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "C (说得不好) 我的英语【说得不好】。",
+      "pinyin": "Wǒ de Yīngyǔ shuō de bù hǎo.",
+      "nghia": "Tiếng Anh của tôi nói không tốt.",
+      "giai": "Dạng phủ định của bổ ngữ trình độ đặt phó từ phủ định '不' vào TRƯỚC hình dung từ: 'V + 得 + 不 + Adj' (không dùng '不说得好' hay '没说得好')."
+     },
+     "kind": "pick",
+     "q": "我的英语 ____ 。",
+     "options": [
+      "不说得好",
+      "没说得好",
+      "说得不好",
+      "说得没好"
+     ],
+     "key": "XTJb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "D (演员演得不怎么样) 那个演员演得怎么样？我觉得【演员演得不怎么样】。",
+      "pinyin": "Nàge yǎnyuán yǎn de zěnmeyàng? Wǒ juéde yǎnyuán yǎn de bù zěnmeyàng.",
+      "nghia": "Diễn viên đó diễn thế nào? Tôi thấy diễn viên diễn không ra làm sao (bình thường).",
+      "giai": "'不怎么样' là cụm từ cố định dùng làm bổ ngữ trình độ mang nghĩa đánh giá thấp ('không ra làm sao / bình thường')."
+     },
+     "kind": "pick",
+     "q": "那个演员演得怎么样？我觉得 ____ 。",
+     "options": [
+      "演员怎么样不演得",
+      "演员得不怎么样",
+      "不演员演得怎么样",
+      "演员演得不怎么样"
+     ],
+     "key": "XTNb"
+    }
+   ]
+  },
+  {
+   "zh": "阅读对话后复述对话的内容",
+   "vi": "Đọc đoạn hội thoại sau rồi kể lại nội dung dưới dạng trần thuật",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "A：你喜欢打乒乓球吗？\nB：我不会打，我想学。\nA：你的中国朋友会不会？\nB：他会。他打得很好，他要教我。\nA：你喜欢打篮球和排球吗？\nB：我不会打。我只会踢足球，我很喜欢踢足球。\nA：你的中国朋友踢足球踢得怎么样？\nB：他踢得不太好，我要教他踢足球。\nA：他教你乒乓球，你教他足球。\nB：对。",
+     "imgs": [],
+     "ref": [
+      {
+       "ans": "Bài trần thuật mẫu (Ngôi thứ ba): B（大卫）不喜欢打乒乓球，因为他还不会打，但是他很想学。他的中国朋友会打乒乓球，而且打得很好，所以他的中国朋友要教他打乒乓球。B也不喜欢打篮球和排球，他不会打，他只会踢足球，而且很喜欢踢足球。他的中国朋友踢足球踢得不太好，所以B要教他的中国朋友踢足球。这样，他的中国朋友教他打乒乓球，他教他的中国朋友踢足球，两个人互相学习。",
+       "pinyin": "B (Dàwèi) bù xǐhuan dǎ pīngpāngqiú, yīnwèi tā hái bú huì dǎ, dànshì tā hěn xiǎng xué. Tā de Zhōngguó péngyou huì dǎ pīngpāngqiú, érqiě dǎ de hěn hǎo, suǒyǐ tā de Zhōngguó péngyou yào jiāo tā dǎ pīngpāngqiú. B yě bù xǐhuan dǎ lánqiú hé páiqiú, tā bú huì dǎ, tā zhǐ huì tī zúqiú, érqiě hěn xǐhuan tī zúqiú. Tā de Zhōngguó péngyou tī zúqiú tī de bú tài hǎo, suǒyǐ B yào jiāo tā de Zhōngguó péngyou tī zúqiú. Zhèyàng, tā de Zhōngguó péngyou jiāo tā dǎ pīngpāngqiú, tā jiāo tā de Zhōngguó péngyou tī zúqiú, liǎng ge rén hùxiāng xuéxí.",
+       "nghia": "B (David) không thích chơi bóng bàn vì cậu ấy vẫn chưa biết chơi, nhưng cậu ấy rất muốn học. Người bạn Trung Quốc của cậu ấy biết chơi bóng bàn, hơn nữa chơi rất giỏi, vì vậy người bạn Trung Quốc sẽ dạy cậu ấy chơi bóng bàn. B cũng không thích chơi bóng rổ và bóng chuyền, cậu ấy không biết chơi, cậu ấy chỉ biết đá bóng và rất thích đá bóng. Người bạn Trung Quốc của cậu ấy đá bóng không giỏi lắm, nên B sẽ dạy người bạn Trung Quốc đá bóng. Như vậy, người bạn Trung Quốc dạy cậu ấy chơi bóng bàn, còn cậu ấy dạy bạn Trung Quốc đá bóng, hai người cùng học hỏi lẫn nhau.",
+       "giai": "Khi chuyển từ hội thoại (A–B) sang văn trần thuật: (1) Đổi đại từ nhân xưng '我' -> '他 / B', '你的中国朋友' -> '他的中国朋友'; (2) Dùng các liên từ '因为……所以……', '但是', '而且' để liên kết các câu ngắn thành đoạn văn mạch lạc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "小梅每天都起得很早锻炼身体。（Hoặc: 阿梅每天都起得很早去锻炼身体。）",
+      "pinyin": "Xiǎoméi měitiān dōu qǐ de hěn zǎo duànliàn shēntǐ.",
+      "nghia": "Ngày nào Mai cũng dậy rất sớm để tập thể dục.",
+      "giai": "Cấu trúc '每天都 + V + 得 + 很 + Adj' ('起得很早' = dậy rất sớm) kết hợp câu liên động chỉ mục đích '锻炼身体' (tập thể dục)."
+     },
+     "kind": "text",
+     "q": "Ngày nào Mai cũng dậy rất sớm để tập thể dục."
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "梅香汉语学得很好，进步得很快，汉语水平提高了很多。",
+      "pinyin": "Méixiāng Hànyǔ xué de hěn hǎo, jìnbù de hěn kuài, Hànyǔ shuǐpíng tígāo le hěn duō.",
+      "nghia": "Mai Hương học tiếng Hán rất giỏi, tiến bộ rất nhanh, trình độ tiếng Hán nâng cao rất nhiều.",
+      "giai": "Ba vế sử dụng liên tiếp bổ ngữ trình độ ('学得很好', '进步得很快') và bổ ngữ kết quả/số lượng ('提高了很多')."
+     },
+     "kind": "text",
+     "q": "Mai Hương học tiếng Hán rất giỏi, tiến bộ rất nhanh, trình độ tiếng Hán nâng cao rất nhiều."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "他的爱好是写作，他写得很好。",
+      "pinyin": "Tā de àihào shì xiězuò, tā xiě de hěn hǎo.",
+      "nghia": "Sở thích của bạn ấy là viết văn, bạn ấy viết rất hay.",
+      "giai": "'Sở thích' là '爱好'; 'viết văn / sáng tác' là '写作'; 'viết rất hay' dùng bổ ngữ trình độ '写得很好'."
+     },
+     "kind": "text",
+     "q": "Sở thích của bạn ấy là viết văn, bạn ấy viết rất hay."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "王兰对秘书工作很感兴趣，她希望以后能到大使馆工作。",
+      "pinyin": "Wáng Lán duì mìshū gōngzuò hěn gǎn xìngqù, tā xīwàng yǐhòu néng dào dàshǐguǎn gōngzuò.",
+      "nghia": "Vương Lan rất hứng thú với nghề thư kí, cô ấy hy vọng sau này sẽ được đến làm việc tại đại sứ quán.",
+      "giai": "Cấu trúc cố định '对 + Đối tượng + 很感兴趣' (rất có hứng thú với...); 'đại sứ quán' là '大使馆'; trạng ngữ địa điểm '到大使馆' đặt trước động từ '工作'."
+     },
+     "kind": "text",
+     "q": "Vương Lan rất hứng thú với nghề thư kí, cô ấy hy vọng sau này sẽ được đến làm việc tại đại sứ quán."
+    }
+   ]
+  }
+ ]
+}

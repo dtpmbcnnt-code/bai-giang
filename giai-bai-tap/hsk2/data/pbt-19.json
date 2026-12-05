@@ -1,0 +1,725 @@
+{
+ "so": 19,
+ "topic": "可以试试吗？ (Có thể thử một chút không?) — Động từ lặp lại, 有点儿/一点儿, 又…又…",
+ "sections": [
+  {
+   "zh": "选择与图片内容一致的句子",
+   "vi": "Khoanh tròn câu có nội dung phù hợp với hình vẽ",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/19-image1.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 你读读这一段课文。",
+      "pinyin": "Nǐ dúdu zhè yí duàn kèwén.",
+      "nghia": "Bạn đọc đoạn bài khóa này đi.",
+      "giai": "Tranh chụp các bạn học sinh cầm sách đọc bài to trên lớp. Động từ lặp lại '读读' (đọc một chút) làm ngữ khí câu cầu khiến nhẹ nhàng, tự nhiên."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "你读读这一段课文。",
+      "你讲讲这个故事。",
+      "你听听音乐吧。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/19-image2.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 这件衣服很漂亮，你试一试。",
+      "pinyin": "Zhè jiàn yīfu hěn piàoliang, nǐ shì yi shì.",
+      "nghia": "Bộ quần áo này rất đẹp, bạn thử một chút đi.",
+      "giai": "Tranh chụp hai cô gái đang xem và ướm thử quần áo trong cửa hàng thời trang. Động từ lặp lại '试一试' (thử xem sao)."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "这段课文很有意思，你读一读。",
+      "这件衣服很漂亮，你试一试。",
+      "这本漫画很好看，你看一看。"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/19-image3.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 我用一下电话。",
+      "pinyin": "Wǒ yòng yíxià diànhuà.",
+      "nghia": "Mình dùng điện thoại một chút.",
+      "giai": "Tranh chụp bé gái đang cầm điện thoại sử dụng trên ghế sofa. Cấu trúc 'V + 一下' biểu thị hành động diễn ra trong thời gian ngắn, nhẹ nhàng."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "你洗一下手。",
+      "我用一下电话。",
+      "你问一下老师。"
+     ],
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "汉语怎么说？",
+   "vi": "Viết cách đọc số tiền bằng chữ Hán",
+   "intro": [],
+   "notes": [
+    "Quy tắc đọc tiền: Đơn vị chuẩn trong khẩu ngữ là 块 (đồng/tệ), 毛 (hào = 0.1 tệ), 分 (xu = 0.01 tệ). Văn viết dùng 元, 角, 分. Chữ số 0 ở giữa đọc là 零; nếu hàng hào là 0 và hàng xu khác 0 thì đọc 零X分; nếu hàng xu là 0 thì có thể lược bỏ chữ 分 ở cuối."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "205.02 元: 二百零五块零二分（Văn viết: 二百零五元零二分）",
+      "pinyin": "Èrbǎi líng wǔ kuài líng èr fēn.",
+      "nghia": "205 đồng 2 xu.",
+      "giai": "Hàng chục là 0 đọc 零; hàng hào là 0 và hàng xu là 2 nên đọc 零二分."
+     },
+     "kind": "text",
+     "q": "205.02 元"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "0.07 元: 七分（Hoặc: 零块零七分）",
+      "pinyin": "Qī fēn.",
+      "nghia": "7 xu.",
+      "giai": "Phần đồng và phần hào đều bằng 0 nên chỉ cần đọc trực tiếp phần xu là 七分."
+     },
+     "kind": "text",
+     "q": "0.07 元"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "14.06 元: 十四块零六分（Văn viết: 十四元零六分）",
+      "pinyin": "Shísì kuài líng liù fēn.",
+      "nghia": "14 đồng 6 xu.",
+      "giai": "14 đọc 十四 (không đọc 一十四); hàng hào bằng 0 nên thêm 零 trước 六分."
+     },
+     "kind": "text",
+     "q": "14.06 元"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "2052.59 元: 两千零五十二块五毛九（分）（Văn viết: 两千零五十二元五角九分）",
+      "pinyin": "Liǎngqiān líng wǔshí'èr kuài wǔ máo jiǔ (fēn).",
+      "nghia": "2.052 đồng 5 hào 9 xu.",
+      "giai": "Số 2 đứng đầu hàng nghìn đọc 两 (两千); hàng trăm bằng 0 đọc 零; chữ 分 cuối cùng có thể lược bỏ trong khẩu ngữ."
+     },
+     "kind": "text",
+     "q": "2052.59 元"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "7918.75 元: 七千九百一十八块七毛五（分）（Văn viết: 七千九百一十八元七角五分）",
+      "pinyin": "Qīqiān jiǔbǎi yīshíbā kuài qī máo wǔ (fēn).",
+      "nghia": "7.918 đồng 7 hào 5 xu.",
+      "giai": "Lưu ý số 1 ở hàng chục đứng sau hàng trăm phải đọc đầy đủ là 一十 (九百一十八)."
+     },
+     "kind": "text",
+     "q": "7918.75 元"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "1179206.00 元: 一百一十七万九千二百零六块（Văn viết: 一百一十七万九千二百零六元）",
+      "pinyin": "Yìbǎi yīshíqī wàn jiǔqiān èrbǎi líng liù kuài.",
+      "nghia": "1.179.206 đồng.",
+      "giai": "Tách 4 chữ số từ phải sang trái để xác định hàng 万: 117 | 9206 -> 一百一十七万 + 九千二百零六. Phần lẻ .00 không đọc."
+     },
+     "kind": "text",
+     "q": "1179206.00 元"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "620003.21 元: 六十二万零三块两毛一（分）（Văn viết: 六十二万零三元二角一分）",
+      "pinyin": "Liùshí'èr wàn líng sān kuài liǎng máo yī (fēn).",
+      "nghia": "620.003 đồng 2 hào 1 xu.",
+      "giai": "Tách 4 chữ số: 62 | 0003 -> 六十二万 + 零三 (nhiều số 0 liên tiếp chỉ đọc một chữ 零). Hàng hào có 2 đọc 两毛 hoặc 二毛."
+     },
+     "kind": "text",
+     "q": "620003.21 元"
+    }
+   ]
+  },
+  {
+   "zh": "用“有点儿”或“一点儿”填空",
+   "vi": "Dùng “有点儿” hoặc “一点儿” điền vào chỗ trống",
+   "intro": [],
+   "notes": [
+    "Quy tắc cốt lõi: “有点儿 + Tính từ / Động từ tâm lý” (thường mang nghĩa không như ý muốn). “Động từ + 一点儿 + Danh từ” hoặc “Tính từ + 一点儿” (biểu thị mức độ/so sánh)."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "他今天【有点儿】不舒服。",
+      "pinyin": "Tā jīntiān yǒudiǎnr bù shūfu.",
+      "nghia": "Hôm nay anh ấy hơi không được khỏe.",
+      "giai": "Đứng trước cụm tính từ '不舒服' (mang sắc thái không mong muốn) -> dùng 有点儿."
+     },
+     "kind": "fill",
+     "q": "他今天{{}}不舒服。",
+     "options": [
+      "有点儿",
+      "一点儿"
+     ],
+     "key": "XV0iv4TluYLniZzmIltb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我感冒了，头【有点儿】疼。",
+      "pinyin": "Wǒ gǎnmào le, tóu yǒudiǎnr téng.",
+      "nghia": "Tôi bị cảm rồi, đầu hơi đau.",
+      "giai": "Đứng trước tính từ '疼' (đau, cảm giác khó chịu) -> dùng 有点儿."
+     },
+     "kind": "fill",
+     "q": "我感冒了，头{{}}疼。",
+     "options": [
+      "有点儿",
+      "一点儿"
+     ],
+     "key": "XV0iv4TluYLniZzmIltb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "这个商店卖得很便宜，可是他只买了【一点儿】东西。",
+      "pinyin": "Zhège shāngdiàn mài de hěn piányi, kěshì tā zhǐ mǎi le yìdiǎnr dōngxi.",
+      "nghia": "Cửa hàng này bán rất rẻ, nhưng anh ấy chỉ mua một ít đồ.",
+      "giai": "Đứng sau động từ '买了' và bổ nghĩa cho danh từ '东西' -> dùng 一点儿."
+     },
+     "kind": "fill",
+     "q": "这个商店卖得很便宜，可是他只买了{{}}东西。",
+     "options": [
+      "有点儿",
+      "一点儿"
+     ],
+     "key": "XV0iv4TluYLngLjkIltb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "锻炼了一上午，他【有点儿】累了。",
+      "pinyin": "Duànliàn le yí shàngwǔ, tā yǒudiǎnr lèi le.",
+      "nghia": "Tập luyện cả một buổi sáng, anh ấy hơi mệt rồi.",
+      "giai": "Đứng trước tính từ '累' (mệt) -> dùng 有点儿."
+     },
+     "kind": "fill",
+     "q": "锻炼了一上午，他{{}}累了。",
+     "options": [
+      "有点儿",
+      "一点儿"
+     ],
+     "key": "XV0iv4TluYLniZzmIltb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "来看我时，他送给我【一点儿】礼物。",
+      "pinyin": "Lái kàn wǒ shí, tā sòng gěi wǒ yìdiǎnr lǐwù.",
+      "nghia": "Lúc đến thăm tôi, anh ấy tặng tôi một chút quà.",
+      "giai": "Đứng sau động từ '送给我' và trước danh từ '礼物' -> dùng 一点儿."
+     },
+     "kind": "fill",
+     "q": "来看我时，他送给我{{}}礼物。",
+     "options": [
+      "有点儿",
+      "一点儿"
+     ],
+     "key": "XV0iv4TluYLngLjkIltb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "这本书【有点儿】难，请给我拿容易【一点儿】的。",
+      "pinyin": "Zhè běn shū yǒudiǎnr nán, qǐng gěi wǒ ná róngyì yìdiǎnr de.",
+      "nghia": "Cuốn sách này hơi khó, xin lấy giúp tôi cuốn dễ hơn một chút.",
+      "giai": "Vế 1: '有点儿 + 难' (chê hơi khó). Vế 2: '容易 + 一点儿' (so sánh muốn cuốn dễ hơn một chút)."
+     },
+     "kind": "fill",
+     "q": "这本书{{}}难，请给我拿容易{{}}的。",
+     "options": [
+      "有点儿",
+      "一点儿"
+     ],
+     "key": "XV0iv4TluYLngLjkIlsgLF0iv4TluYLniZzmIltb"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "老师让我再想想这个问题。",
+      "pinyin": "Lǎoshī ràng wǒ zài xiǎngxiang zhège wèntí.",
+      "nghia": "Thầy giáo bảo tôi suy nghĩ thêm về vấn đề này.",
+      "giai": "Câu kiêm ngữ với '让' (bảo/yêu cầu ai làm gì): 老师 + 让 + 我 + 再想想 + 这个问题."
+     },
+     "kind": "text",
+     "q": "问题     老师     让     这     想     想     再     我     个"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我们的外语大学又大又漂亮。",
+      "pinyin": "Wǒmen de wàiyǔ dàxué yòu dà yòu piàoliang.",
+      "nghia": "Trường đại học ngoại ngữ của chúng tôi vừa rộng vừa đẹp.",
+      "giai": "Cấu trúc '又 + Tính từ 1 + 又 + Tính từ 2' biểu thị hai đặc điểm cùng tồn tại."
+     },
+     "kind": "text",
+     "q": "又     外语大学     大     漂亮     的     又     我们"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "他房间里没有人听见了。（Hoặc: 房间里没有人听见他了。）",
+      "pinyin": "Tā fángjiān lǐ méi yǒu rén tīngjiàn le.",
+      "nghia": "Trong phòng anh ấy không có ai nghe thấy rồi.",
+      "giai": "Chủ ngữ chỉ nơi chốn '他房间里' + phủ định tồn tại '没有人' + động từ bổ ngữ kết quả '听见了'."
+     },
+     "kind": "text",
+     "q": "了     听     他     房间     没     人     见     有     里"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "每天早上我都在学校的操场练练太极拳。（Hoặc: 我每天早上都在学校的操场练练太极拳。）",
+      "pinyin": "Měitiān zǎoshang wǒ dōu zài xuéxiào de cāochǎng liànlian tàijíquán.",
+      "nghia": "Sáng nào tôi cũng tập thái cực quyền một chút ở sân vận động của trường.",
+      "giai": "Cấu trúc '每天...都...' + địa điểm '在学校的操场' + động từ lặp lại '练练太极拳'."
+     },
+     "kind": "text",
+     "q": "练     练     我     早上     每天     在     都     学校     操场     太极拳     的"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "苹果是一种很好的水果。",
+      "pinyin": "Píngguǒ shì yì zhǒng hěn hǎo de shuǐguǒ.",
+      "nghia": "Táo là một loại hoa quả rất ngon.",
+      "giai": "Cụm danh từ định ngữ: '一种' (số lượng từ) + '很好的' (tính từ định ngữ) + '水果' (trung tâm ngữ)."
+     },
+     "kind": "text",
+     "q": "很     苹果     是     好     水果     的     一种"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "那是一间又干净又安静的客厅。",
+      "pinyin": "Nà shì yì jiān yòu gānjìng yòu ānjìng de kètīng.",
+      "nghia": "Đó là một phòng khách vừa sạch sẽ vừa yên tĩnh.",
+      "giai": "Cụm '又干净又安静' làm định ngữ bổ nghĩa cho danh từ '客厅', có trợ từ '的' ở giữa."
+     },
+     "kind": "text",
+     "q": "干净     那     客厅     又     又     一间     安静     的     是"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "在学校可以认识很多新朋友。",
+      "pinyin": "Zài xuéxiào kěyǐ rènshi hěn duō xīn péngyou.",
+      "nghia": "Ở trường có thể quen biết rất nhiều bạn mới.",
+      "giai": "Câu không chủ ngữ nêu khả năng chung: địa điểm '在学校' + động từ năng nguyện '可以' + '认识很多新朋友'."
+     },
+     "kind": "text",
+     "q": "新朋友     学校     认识     在     很多     可以"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "你看看我的手机有没有什么问题。（Hoặc: 你看了看我的手机，没有什么问题。）",
+      "pinyin": "Nǐ kànkan wǒ de shǒujī yǒu méi yǒu shénme wèntí.",
+      "nghia": "Cậu xem giúp điện thoại của tớ có vấn đề gì không.",
+      "giai": "Động từ lặp lại '看看' + cụm chủ vị '我的手机有没有什么问题' làm tân ngữ."
+     },
+     "kind": "text",
+     "q": "问题     看     了     手机     你     我     看     的     没     什么     有"
+    }
+   ]
+  },
+  {
+   "zh": "用VV、V一V或V一下完成句子",
+   "vi": "Dùng “VV”, “V一V” hoặc “V一下” hoàn thành câu",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "这是我做的菜，请你【尝尝 / 尝一尝 / 尝一下】。",
+      "pinyin": "Zhè shì wǒ zuò de cài, qǐng nǐ chángchang / cháng yi cháng / cháng yíxià.",
+      "nghia": "Đây là món tôi nấu, mời bạn nếm thử một chút.",
+      "giai": "Động từ đơn âm tiết '尝' có thể lặp lại cả 3 hình thức: VV, V一V, V一下."
+     },
+     "kind": "text",
+     "q": "这是我做的菜，请你 ____ 。（尝）"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "太累了，我们【休息休息 / 休息一下】吧。",
+      "pinyin": "Tài lèi le, wǒmen xiūxi xiūxi / xiūxi yíxià ba.",
+      "nghia": "Mệt quá rồi, chúng ta nghỉ ngơi một chút đi.",
+      "giai": "Động từ song âm tiết '休息' lặp lại theo dạng ABAB (休息休息) hoặc V一下 (休息一下), KHÔNG dùng V一V."
+     },
+     "kind": "text",
+     "q": "太累了，我们 ____ 吧。（休息）"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我住院的时候每天在医院里【看看书】，【听听音乐】，【睡睡觉】，【做做梦】，挺无聊的。",
+      "pinyin": "Wǒ zhùyuàn de shíhou měitiān zài yīyuàn lǐ kànkan shū, tīngting yīnyuè, shuìshui jiào, zuòzuo mèng, tǐng wúliáo de.",
+      "nghia": "Lúc nằm viện ngày nào tôi cũng đọc sách, nghe nhạc, ngủ, nằm mơ ở bệnh viện, chán lắm.",
+      "giai": "Lưu ý quan trọng: Các từ '看书', '听音乐', '睡觉', '做梦' là động từ ly hợp (Động từ + Tân ngữ), khi lặp lại CHỈ lặp lại thành phần động từ đứng trước (AAB): 看看书, 听听音乐, 睡睡觉, 做做梦."
+     },
+     "kind": "text",
+     "q": "我住院的时候每天在医院里 ____ （看书）， ____ （听音乐）， ____ （睡觉）， ____ （做梦），挺无聊的。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "刚才我【查了一下词典 / 查了查词典】，这个字念“fěn”。",
+      "pinyin": "Gāngcái wǒ chá le yíxià cídiǎn / chá le chá cídiǎn, zhège zì niàn “fěn”.",
+      "nghia": "Vừa nãy tôi tra thử từ điển rồi, chữ này đọc là 'fěn'.",
+      "giai": "Trạng từ '刚才' (vừa nãy) chỉ hành động đã xảy ra trong quá khứ -> thêm trợ từ động thái '了' vào giữa: V了V hoặc V了一下."
+     },
+     "kind": "text",
+     "q": "刚才我 ____ （查词典），这个字念“fěn”。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "请给我们【开一下】车门，我们要下车。",
+      "pinyin": "Qǐng gěi wǒmen kāi yíxià chēmén, wǒmen yào xiàchē.",
+      "nghia": "Xin mở giúp chúng tôi cửa xe một chút, chúng tôi muốn xuống xe.",
+      "giai": "Trong câu cầu khiến nhờ mở cửa ngắn gọn, dùng '开一下' tự nhiên và lịch sự nhất."
+     },
+     "kind": "text",
+     "q": "请给我们 ____ （开）车门，我们要下车。"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "刚才老师到我们的宿舍【问了问 / 问了一下】我们的学习情况。",
+      "pinyin": "Gāngcái lǎoshī dào wǒmen de sùshè wèn le wèn / wèn le yíxià wǒmen de xuéxí qíngkuàng.",
+      "nghia": "Vừa nãy thầy giáo đến ký túc xá của chúng tôi hỏi thăm tình hình học tập của chúng tôi.",
+      "giai": "Hành động đã xảy ra ('刚才') -> dùng '问了问' hoặc '问了一下'."
+     },
+     "kind": "text",
+     "q": "刚才老师到我们的宿舍 ____ （问）我们的学习情况。"
+    }
+   ]
+  },
+  {
+   "zh": "选择正确答案",
+   "vi": "Chọn đáp án đúng điền vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "B 上个星期我打扫了打扫房间，这个星期天我想休息休息。",
+      "pinyin": "Shàng ge xīngqī wǒ dǎsǎo le dǎsǎo fángjiān, zhège Xīngqītiān wǒ xiǎng xiūxi xiūxi.",
+      "nghia": "Tuần trước tôi đã dọn dẹp phòng một chút, Chủ nhật tuần này tôi muốn nghỉ ngơi một chút.",
+      "giai": "Vế 1 có '上个星期' (quá khứ) nên dùng '打扫了打扫'; vế 2 là dự định tương lai ('想') nên dùng '休息休息' (không có 了)."
+     },
+     "kind": "pick",
+     "q": "上个星期我 ____ 房间，这个星期天我想 ____ 。",
+     "options": [
+      "打扫打扫 - 休息休息",
+      "打扫了打扫 - 休息休息",
+      "打扫了打扫 - 休息了休息",
+      "打扫一打扫 - 休息一休息"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "A 你读一读这篇文章吧。",
+      "pinyin": "Nǐ dú yi dú zhè piān wénzhāng ba.",
+      "nghia": "Bạn đọc qua bài văn này đi.",
+      "giai": "Hình thức lặp lại chuẩn của động từ đơn âm tiết trong câu cầu khiến là '读一读' (không dùng 读又读 hay 读读了)."
+     },
+     "kind": "pick",
+     "q": "你 ____ 这篇文章吧。",
+     "options": [
+      "读一读",
+      "读又读",
+      "读了读",
+      "读读了"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "C 今天下午我想到游泳馆游游泳。",
+      "pinyin": "Jīntiān xiàwǔ wǒ xiǎng dào yóuyǒngguǎn yóuyou yǒng.",
+      "nghia": "Chiều nay tôi muốn đến bể bơi bơi một chút.",
+      "giai": "'游泳' là động từ ly hợp (游 là động từ, 泳 là tân ngữ), khi lặp lại chỉ lặp chữ đầu thành '游游泳' (AAB)."
+     },
+     "kind": "pick",
+     "q": "今天下午我想到游泳馆 ____ 。",
+     "options": [
+      "游游泳泳",
+      "游泳一游泳",
+      "游游泳",
+      "游泳游泳"
+     ],
+     "key": "XTJb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "A 他试了试这件衣服，觉得很合适。",
+      "pinyin": "Tā shì le shì zhè jiàn yīfu, juéde hěn héshì.",
+      "nghia": "Anh ấy thử qua bộ quần áo này, cảm thấy rất vừa.",
+      "giai": "Hành động đã thử xong rồi mới có cảm nhận '觉得很合适' -> dùng dạng quá khứ '试了试'."
+     },
+     "kind": "pick",
+     "q": "他 ____ 这件衣服，觉得很合适。",
+     "options": [
+      "试了试",
+      "试试了",
+      "试又试",
+      "试一试"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "B 明天考试了，你要准备准备啦。",
+      "pinyin": "Míngtiān kǎoshì le, nǐ yào zhǔnbei zhǔnbei la.",
+      "nghia": "Ngày mai thi rồi, cậu phải chuẩn bị đi nhé.",
+      "giai": "Động từ song âm tiết '准备' lặp lại theo dạng ABAB là '准备准备' (không chen 一 hay 一下)."
+     },
+     "kind": "pick",
+     "q": "明天考试了，你要 ____ 啦。",
+     "options": [
+      "准备一准备",
+      "准备准备",
+      "准备准备一下",
+      "准备准备一会"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "C 早上这个孩子喝了一点儿不好的酸奶，中午开始拉肚子了。",
+      "pinyin": "Zǎoshang zhège háizi hē le yìdiǎnr bù hǎo de suānnǎi, zhōngwǔ kāishǐ lādùzi le.",
+      "nghia": "Sáng nay đứa bé này uống một ít sữa chua hỏng, buổi trưa bắt đầu bị đau bụng đi ngoài.",
+      "giai": "Đứng sau động từ '喝了' và bổ nghĩa cho danh từ '酸奶' -> dùng số lượng từ '一点儿'."
+     },
+     "kind": "pick",
+     "q": "早上这个孩子喝了 ____ 不好的酸奶，中午开始拉肚子了。",
+     "options": [
+      "一下儿",
+      "有点儿",
+      "一点儿",
+      "一会儿"
+     ],
+     "key": "XTJb"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "B 这家饭店的饭菜不错，就是有点儿远。",
+      "pinyin": "Zhè jiā fàndiàn de fàncài búcuò, jiùshì yǒudiǎnr yuǎn.",
+      "nghia": "Món ăn của nhà hàng này khá ngon, chỉ là hơi xa một chút.",
+      "giai": "Đứng trước tính từ '远' (xa - điểm chưa hài lòng) -> dùng phó từ '有点儿'."
+     },
+     "kind": "pick",
+     "q": "这家饭店的饭菜不错，就是 ____ 远。",
+     "options": [
+      "一下儿",
+      "有点儿",
+      "一点儿",
+      "一会儿"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "A 课间休息的时候，同学们又说又笑，很开心。",
+      "pinyin": "Kèjiān xiūxi de shíhou, tóngxuémen yòu shuō yòu xiào, hěn kāixīn.",
+      "nghia": "Lúc nghỉ giải lao, các bạn học vừa nói vừa cười, rất vui vẻ.",
+      "giai": "Cặp liên từ cố định '又……又……' biểu thị hai động tác diễn ra đồng thời ('又说又笑')."
+     },
+     "kind": "pick",
+     "q": "课间休息的时候，同学们 ……… 说 ……… 笑，很开心。",
+     "options": [
+      "又……又",
+      "又……也",
+      "都……又",
+      "还……又"
+     ],
+     "key": "XTBb"
+    }
+   ]
+  },
+  {
+   "zh": "将下列句子排成一段短文",
+   "vi": "Sắp xếp các câu sau thành một đoạn văn",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "order",
+     "sents": [
+      "① 丽丽，你喜欢什么样的衣服？",
+      "② 你看，合适不合适？",
+      "③ 好啊。你喜欢什么颜色的？",
+      "④ 有点儿肥，换一件瘦一点儿的。",
+      "⑤ 这件怎么样？颜色、样子都不错。你试试吧。",
+      "⑥ 你太客气了！",
+      "⑦ 这件瘦一点儿，怎么样？",
+      "⑧ 我喜欢中式的。你帮我挑一件，好吗？",
+      "⑨ 我也觉得非常好。太谢谢你了！",
+      "⑩ 这件大小很合适。你觉得呢？",
+      "⑪ 红色的。"
+     ],
+     "key": "XSI2IDkgMDEgNyA0IDIgNSAxMSAzIDggMSJb",
+     "ref": [
+      {
+       "ans": "Thứ tự đúng: ① → ⑧ → ③ → ⑪ → ⑤ → ② → ④ → ⑦ → ⑩ → ⑨ → ⑥ A：丽丽，你喜欢什么样的衣服？(①)B：我喜欢中式的。你帮我挑一件，好吗？(⑧)A：好啊。你喜欢什么颜色的？(③)B：红色的。(⑪)A：这件怎么样？颜色、样子都不错。你试试吧。(⑤)B：你看，合适不合适？(②)A：有点儿肥，换一件瘦一点儿的。(④)A：这件瘦一点儿，怎么样？(⑦)B：这件大小很合适。你觉得呢？(⑩)A：我也觉得非常好。太谢谢你了！(⑨) （Lưu ý: Câu ⑨ là lời B cảm ơn A, và câu ⑥ '你太客气了！' là lời A đáp lại）",
+       "pinyin": "Lìli, nǐ xǐhuan shénmeyàng de yīfu? — Wǒ xǐhuan Zhōngshì de. Nǐ bāng wǒ tiāo yí jiàn, hǎo ma? — Hǎo a. Nǐ xǐhuan shénme yánsè de? — Hóngsè de...",
+       "nghia": "Hội thoại đi chọn mua quần áo kiểu Trung Quốc màu đỏ, thử chiếc đầu hơi rộng nên đổi sang chiếc ôm hơn và cảm ơn.",
+       "giai": "Mạch hội thoại theo trình tự hỏi đáp tự nhiên: Hỏi kiểu dáng (①-⑧) -> Hỏi màu sắc (③-⑪) -> Chọn và mời thử chiếc 1 (⑤) -> Hỏi độ vừa vặn và nhận xét hơi rộng (②-④) -> Đưa chiếc ôm hơn và khen vừa vặn (⑦-⑩) -> Cảm ơn và đáp lễ (⑨-⑥)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "这双鞋有点儿大，有没有小一点儿的？",
+      "pinyin": "Zhè shuāng xié yǒudiǎnr dà, yǒu méi yǒu xiǎo yìdiǎnr de?",
+      "nghia": "Đôi giày này hơi to, có đôi nào nhỏ hơn một chút không?",
+      "giai": "Lượng từ của giày là '双'; 'hơi to' dùng '有点儿大'; 'nhỏ hơn một chút' dùng '小一点儿(的)'."
+     },
+     "kind": "text",
+     "q": "Đôi giày này hơi to, có đôi nào nhỏ hơn một chút không?"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "这条牛仔裤我出八十五块，行吗？（Hoặc: ...八十五块，怎么样？）",
+      "pinyin": "Zhè tiáo niúzǎikù wǒ chū bāshíwǔ kuài, xíng ma?",
+      "nghia": "Cái quần bò này tôi trả 85 đồng, được không?",
+      "giai": "Lượng từ của quần là '条'; trả giá trong mua bán dùng động từ '出' (出八十五块) hoặc nói trực tiếp '八十五块，行吗？'."
+     },
+     "kind": "text",
+     "q": "Cái quần bò này tôi trả 85 đồng, được không?"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "这套衣服不长不短，很合适，又很漂亮，我们商店正在打折，你买吧。",
+      "pinyin": "Zhè tào yīfu bù cháng bù duǎn, hěn héshì, yòu hěn piàoliang, wǒmen shāngdiàn zhèngzài dǎzhé, nǐ mǎi ba.",
+      "nghia": "Bộ quần áo này không dài không ngắn, rất vừa, lại rất đẹp, cửa hàng chúng tôi đang giảm giá, bạn mua đi.",
+      "giai": "Lượng từ của bộ quần áo là '套'; cấu trúc '不A不B' (不长不短); từ vựng chuyên đề mua sắm: '合适' (vừa vặn), '打折' (giảm giá)."
+     },
+     "kind": "text",
+     "q": "Bộ quần áo này không dài không ngắn, rất vừa, lại rất đẹp, cửa hàng chúng tôi đang giảm giá, bạn mua đi."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "她又聪明又漂亮。",
+      "pinyin": "Tā yòu cōngming yòu piàoliang.",
+      "nghia": "Bạn ấy vừa thông minh vừa xinh đẹp.",
+      "giai": "Cấu trúc '又 + Tính từ 1 + 又 + Tính từ 2' diễn đạt hai ưu điểm cùng tồn tại."
+     },
+     "kind": "text",
+     "q": "Bạn ấy vừa thông minh vừa xinh đẹp."
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "你听听（听一听 / 听一下）这句话是什么意思。",
+      "pinyin": "Nǐ tīngting (tīng yi tīng / tīng yíxià) zhè jù huà shì shénme yìsi.",
+      "nghia": "Bạn thử nghe xem câu này có nghĩa là gì.",
+      "giai": "Động từ lặp lại '听听' / '听一听' mang ngữ khí thử nghiệm nhẹ nhàng; 'có nghĩa là gì' dịch là '是什么意思'."
+     },
+     "kind": "text",
+     "q": "Bạn thử nghe xem câu này có nghĩa là gì."
+    }
+   ]
+  }
+ ]
+}

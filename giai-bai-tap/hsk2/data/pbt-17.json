@@ -1,0 +1,317 @@
+{
+ "so": 17,
+ "topic": "他在做什么呢？ (Anh ấy đang làm gì thế?)",
+ "sections": [
+  {
+   "zh": "选择与图片内容一致的句子",
+   "vi": "Khoanh tròn câu có nội dung phù hợp với hình vẽ",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/17-image1.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 爸爸给妈妈一件礼物。",
+      "pinyin": "Bàba gěi māma yí jiàn lǐwù.",
+      "nghia": "Bố tặng mẹ một món quà.",
+      "giai": "Tranh vẽ người chồng/bố đang tặng hộp quà cho vợ/mẹ (lượng từ của 礼物 là 件). Câu A là 'tặng cô giáo một bó hoa tươi' (一束鲜花), không khớp tranh."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "我们给老师一束鲜花。",
+      "爸爸给妈妈一件礼物。"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/17-image2.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 我问老师一个问题。",
+      "pinyin": "Wǒ wèn lǎoshī yí ge wèntí.",
+      "nghia": "Em hỏi cô giáo một câu hỏi.",
+      "giai": "Tranh vẽ cô giáo đang cầm sách hướng dẫn bé gái học bài trên bàn. Động từ 问 mang hai tân ngữ: người được hỏi (老师) + nội dung hỏi (一个问题)."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "我问老师一个问题。",
+      "他问我今天星期几。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/17-image3.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 姑姑告诉我一件事情。",
+      "pinyin": "Gūgu gàosu wǒ yí jiàn shìqing.",
+      "nghia": "Cô kể cho tôi nghe một chuyện.",
+      "giai": "Tranh vẽ hai cô cháu (hai người phụ nữ chênh lệch tuổi tác) đang ngồi uống nước trò chuyện. Động từ 告诉 mang hai tân ngữ: người nghe (我) + sự việc (一件事情)."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "他告诉我一个秘密。",
+      "姑姑告诉我一件事情。"
+     ],
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "将下列句子排成一段短文",
+   "vi": "Sắp xếp các câu sau thành một đoạn văn",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "order",
+     "sents": [
+      "① 她问我怎么去，我说，骑车去。",
+      "② 我去找玛丽。",
+      "③ 我问她要不要跟我去书店买词典。",
+      "④ 今天星期六，我们不用上课。",
+      "⑤ 她说：“行，我们一起去吧。”",
+      "⑥ 我到她宿舍的时候，她正在听音乐呢。"
+     ],
+     "key": "XSIxIDUgMyA2IDIgNCIgLCI1IDEgMyA2IDIgNCJb",
+     "ref": [
+      {
+       "ans": "Thứ tự đúng: ④ → ② → ⑥ → ③ → ① → ⑤ 今天星期六，我们不用上课。我去找玛丽。我到她宿舍的时候，她正在听音乐呢。我问她要不要跟我去书店买词典。她说：“行，我们一起去吧。”她问我怎么去，我说，骑车去。（Hoặc kết thúc bằng ⑤: 她问我怎么去，我说，骑车去。她说：“行，我们一起去吧。”）",
+       "pinyin": "Jīntiān Xīngqīliù, wǒmen bú yòng shàngkè. Wǒ qù zhǎo Mǎlì. Wǒ dào tā sùshè de shíhou, tā zhèngzài tīng yīnyuè ne. Wǒ wèn tā yào bu yào gēn wǒ qù shūdiàn mǎi cídiǎn. Tā shuō: “Xíng, wǒmen yìqǐ qù ba.” Tā wèn wǒ zěnme qù, wǒ shuō, qíchē qù.",
+       "nghia": "Hôm nay thứ Bảy, chúng tôi không phải lên lớp. Tôi đi tìm Mary. Lúc tôi đến ký túc xá của cô ấy, cô ấy đang nghe nhạc. Tôi hỏi cô ấy có muốn đi hiệu sách mua từ điển cùng tôi không. Cô ấy nói: 'Được, chúng ta cùng đi nhé.' Cô ấy hỏi tôi đi bằng gì, tôi nói đi xe đạp.",
+       "giai": "Mạch diễn biến theo trình tự thời gian tự nhiên: Bối cảnh thời gian (④ thứ Bảy được nghỉ) -> Mục đích hành động (② đi tìm Mary) -> Cảnh tượng khi tới nơi (⑥ đến ký túc xá thấy đang nghe nhạc) -> Đề nghị (③ rủ đi hiệu sách) -> Hỏi cách đi & đồng ý (① - ⑤ hoặc ⑤ - ① đều hợp lý tự nhiên)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "改病句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "昨天晚上七点的时候，我没有看电视。（Hoặc: 昨天晚上七点的时候，我没在看电视。）",
+      "pinyin": "Zuótiān wǎnshang qī diǎn de shíhou, wǒ méi(yǒu) zài kàn diànshì.",
+      "nghia": "Lúc 7 giờ tối hôm qua, tôi không (đang) xem tivi.",
+      "giai": "Lỗi sai: Dùng sai phó từ phủ định '不'. Khi phủ định một hành động xảy ra hoặc đang diễn ra tại một thời điểm xác định trong quá khứ (昨天晚上七点), phải dùng '没(有)' hoặc '没(有)在'."
+     },
+     "kind": "text",
+     "q": "昨天晚上七点的时候，我不看电视。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "路很远，咱们骑自行车去吧。",
+      "pinyin": "Lù hěn yuǎn, zánmen qí zìxíngchē qù ba.",
+      "nghia": "Đường xa lắm, chúng ta đạp xe đạp đi nhé.",
+      "giai": "Lỗi sai: Dùng sai động từ kết hợp với phương tiện giao thông. Với xe đạp (自行车), xe máy (摩托车), ngựa (马) phải dùng động từ '骑' (cưỡi/đạp), chỉ dùng '坐' khi ngồi bên trong phương tiện như ô tô, tàu hỏa, máy bay."
+     },
+     "kind": "text",
+     "q": "路很远，咱们坐自行车去吧。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "林老师教我们听力。",
+      "pinyin": "Lín lǎoshī jiāo wǒmen tīnglì.",
+      "nghia": "Thầy Lâm dạy chúng tôi môn Nghe.",
+      "giai": "Lỗi sai: Thừa giới từ '给'. Động từ '教' (dạy) là động từ mang hai tân ngữ trực tiếp: Chủ ngữ + 教 + Người (tân ngữ 1) + Môn học/Nội dung (tân ngữ 2)."
+     },
+     "kind": "text",
+     "q": "林老师给我们教听力。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "星期天坐车的人很多，咱们骑车去吧！",
+      "pinyin": "Xīngqītiān zuòchē de rén hěn duō, zánmen qíchē qù ba!",
+      "nghia": "Chủ nhật người đi xe (buýt) rất đông, chúng ta đạp xe đi nhé!",
+      "giai": "Lỗi sai: Cụm động từ làm định ngữ bổ nghĩa cho danh từ '人' bắt buộc phải có trợ từ kết cấu '的' ở giữa ('坐车的人' - người đi xe). Đồng thời bỏ chữ '的' thừa sau từ chỉ thời gian '星期天'."
+     },
+     "kind": "text",
+     "q": "星期天的坐车人很多，咱们骑车去吧！"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "你马上给他们写信告诉这件事吧。",
+      "pinyin": "Nǐ mǎshàng gěi tāmen xiěxìn gàosu zhè jiàn shì ba.",
+      "nghia": "Cậu mau viết thư cho họ báo tin này đi.",
+      "giai": "Lỗi sai: (1) Trật tự ngữ pháp tiếng Trung đặt cụm giới từ chỉ đối tượng '给他们' đứng trước động từ '写信', không đặt sau như tiếng Việt; (2) Câu cầu khiến có trợ từ ngữ khí '吧' dùng dấu chấm (。) hoặc dấu chấm than (！), không dùng dấu hỏi (？)."
+     },
+     "kind": "text",
+     "q": "你马上写信给他们告诉这件事吧？"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "王老师给我打电话的时候，我正在去学校的路上。（Hoặc: ...我正在去学校呢。）",
+      "pinyin": "Wáng lǎoshī gěi wǒ dǎ diànhuà de shíhou, wǒ zhèngzài qù xuéxiào de lùshang.",
+      "nghia": "Lúc thầy Vương gọi điện thoại cho tôi, tôi đang trên đường đến trường.",
+      "giai": "Lỗi sai: (1) Cấu trúc chỉ thời điểm 'khi làm gì' bắt buộc phải có '的' trước '时候' ('打电话的时候'); (2) Diễn tả trạng thái đang di chuyển tới địa điểm nào đó thường dùng '正在去 + Địa điểm + 的路上' hoặc thêm trợ từ ngữ khí '呢' ở cuối câu."
+     },
+     "kind": "text",
+     "q": "王老师给我打电话时候，我正在去学校。"
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "- 昨天下午四点的时候，你在做什么呢？（Hoặc: ...你正在做什么？）- 那时候我正在银行换钱呢。",
+      "pinyin": "- Zuótiān xiàwǔ sì diǎn de shíhou, nǐ zài zuò shénme ne?  - Nà shíhou wǒ zhèngzài yínháng huànqián ne.",
+      "nghia": "- Lúc 4 giờ chiều qua cậu đang làm gì? - Lúc đó tớ đang đổi tiền ở ngân hàng.",
+      "giai": "Cấu trúc diễn tả hành động đang diễn ra: '正 / 在 / 正在 + Động từ + (Tân ngữ) + 呢'. Cụm địa điểm 'ở ngân hàng' (在银行) đặt trước động từ '换钱'."
+     },
+     "kind": "text",
+     "q": "- Lúc 4 giờ chiều qua cậu đang làm gì?    - Lúc đó tớ đang đổi tiền ở ngân hàng."
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "现在我是河内国家大学下属外国语大学中国语言文化系的学生。",
+      "pinyin": "Xiànzài wǒ shì Hénèi Guójiā Dàxué xiàshǔ Wàiguóyǔ Dàxué Zhōngguó Yǔyán Wénhuà Xì de xuésheng.",
+      "nghia": "Hiện nay tôi là sinh viên khoa Ngôn ngữ và văn hóa Trung Quốc, Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội.",
+      "giai": "Trật tự định ngữ tiếng Trung đi từ đơn vị lớn đến đơn vị nhỏ: Đại học Quốc gia Hà Nội (河内国家大学) -> trực thuộc (下属) -> Đại học Ngoại ngữ (外国语大学) -> Khoa Ngôn ngữ và văn hóa Trung Quốc (中国语言文化系) -> 的 + sinh viên (学生)."
+     },
+     "kind": "text",
+     "q": "Hiện nay tôi là sinh viên của khoa Ngôn ngữ và văn hóa Trung Quốc, Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "老师，我正在看中文报（纸），我不知道这个汉字怎么读。",
+      "pinyin": "Lǎoshī, wǒ zhèngzài kàn Zhōngwén bào(zhǐ), wǒ bù zhīdào zhège Hànzì zěnme dú.",
+      "nghia": "Cô ơi em đang đọc báo tiếng Trung Quốc, em không biết chữ Hán này đọc như thế nào ạ.",
+      "giai": "Đọc sách/báo dùng động từ '看' (看中文报); hỏi cách thức thực hiện động tác dùng đại từ nghi vấn '怎么' đứng trước động từ '读' ('怎么读' - đọc như thế nào)."
+     },
+     "kind": "text",
+     "q": "Cô ơi em đang đọc báo tiếng Trung Quốc, em không biết chữ Hán này đọc như thế nào ạ."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "- 你有什么事吗？我们正在上课呢。- 我想找王老师。他正在教你们班，对吗？（Hoặc: 他教你们班，对不对？）",
+      "pinyin": "- Nǐ yǒu shénme shì ma? Wǒmen zhèngzài shàngkè ne.  - Wǒ xiǎng zhǎo Wáng lǎoshī. Tā zhèngzài jiāo nǐmen bān, duì ma?",
+      "nghia": "- Cậu có việc gì không? Chúng tôi đang trong giờ học. - Tôi muốn tìm thầy Vương. Thầy ấy đang dạy lớp các cậu đúng không?",
+      "giai": "'Đang trong giờ học' dịch là '正在上课呢'; câu hỏi xác nhận thông tin dùng cấu trúc '...，对吗？' hoặc '...，对不对？' ở cuối câu."
+     },
+     "kind": "text",
+     "q": "- Cậu có việc gì không? Chúng tôi đang trong giờ học.    - Tôi muốn tìm thầy Vương. Thầy ấy đang dạy lớp các cậu đúng không?"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "请你回答我这个问题。",
+      "pinyin": "Qǐng nǐ huídá wǒ zhège wèntí.",
+      "nghia": "Em hãy trả lời tôi câu hỏi này.",
+      "giai": "Cấu trúc cầu khiến lịch sự '请 + Ai đó + Làm gì'; động từ '回答' mang hai tân ngữ: '我' (tân ngữ chỉ người) + '这个问题' (tân ngữ chỉ sự vật)."
+     },
+     "kind": "text",
+     "q": "Em hãy trả lời tôi câu hỏi này."
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "在我的生日那天，爸爸送给我一套衣服，妈妈送给我一台照相机，哥哥送给我一本词典。",
+      "pinyin": "Zài wǒ de shēngrì nà tiān, bàba sòng gěi wǒ yí tào yīfu, māma sòng gěi wǒ yì tái zhàoxiàngjī, gēge sòng gěi wǒ yì běn cídiǎn.",
+      "nghia": "Trong ngày sinh nhật của tôi, bố tặng tôi một bộ quần áo, mẹ tặng tôi một cái máy ảnh còn anh trai tặng tôi một cuốn từ điển.",
+      "giai": "Lưu ý lượng từ chuẩn xác: bộ quần áo (一套衣服), cái máy ảnh (一台照相机 hoặc 一架照相机), cuốn từ điển (一本词典); động từ 'tặng cho ai' dùng '送给 + người'."
+     },
+     "kind": "text",
+     "q": "Trong ngày sinh nhật của tôi, bố tặng tôi một bộ quần áo, mẹ tặng tôi một cái máy ảnh còn anh trai tặng tôi một cuốn từ điển."
+    }
+   ]
+  },
+  {
+   "zh": "读后回答问题",
+   "vi": "Đọc và trả lời câu hỏi",
+   "intro": [
+    "(1-3) 昨天张老师来我的宿舍，帮助我学习。学习完了，他看看我的宿舍说：“很好，你的宿舍很干净，东西都很整齐。你很爱干净啊！”我说：“老师，我以前不爱干净，宿舍里很脏，书架上和桌子上都是土，被子、枕头也很脏。床下还有脏衣服和鞋。鞋也是东边一只，西边一只。”“现在你怎么这么爱干净了？”老师问。这时候，丁力来了，他听到老师问的问题，马上说：“老师，我知道。上星期日他收到了一封电报，他的女朋友这星期来北京，这几天，他……”老师笑了，他说：“我明白了，那么女朋友走了呢？”"
+   ],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "张老师来到“我”的宿舍帮助“我”学习。",
+      "pinyin": "Zhāng lǎoshī láidào “wǒ” de sùshè bāngzhù “wǒ” xuéxí.",
+      "nghia": "Thầy Trương đến ký túc xá của 'tôi' để giúp 'tôi' học tập.",
+      "giai": "Căn cứ ngay câu mở đầu của đoạn văn: '昨天张老师来我的宿舍，帮助我学习。'"
+     },
+     "kind": "text",
+     "q": "张老师来到“我”的宿舍做什么？"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "以前“我”的宿舍很脏，书架上和桌子上都是土，被子、枕头也很脏，床下还有脏衣服和鞋。现在“我”的宿舍很干净，东西都很整齐。",
+      "pinyin": "Yǐqián “wǒ” de sùshè hěn zāng... Xiànzài “wǒ” de sùshè hěn gānjìng, dōngxi dōu hěn zhěngqí.",
+      "nghia": "Trước đây ký túc xá của 'tôi' rất bẩn, trên giá sách và bàn toàn bụi đất, chăn gối cũng bẩn, dưới gầm giường còn có quần áo bẩn và giày dép. Bây giờ ký túc xá rất sạch sẽ, đồ đạc đều rất gọn gàng.",
+      "giai": "Tổng hợp lời khen của thầy Trương về hiện tại và lời tự thú của nhân vật 'tôi' về tình trạng ký túc xá trước đây."
+     },
+     "kind": "text",
+     "q": "以前“我”的宿舍怎么样？现在怎么样？"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "因为上星期日他收到了一封电报，他的女朋友这星期来北京（看他）。",
+      "pinyin": "Yīnwèi shàng Xīngqīrì tā shōudào le yì fēng diànbào, tā de nǚ péngyou zhè xīngqī lái Běijīng.",
+      "nghia": "Bởi vì Chủ nhật tuần trước anh ấy nhận được một bức điện báo, bạn gái của anh ấy tuần này sẽ đến Bắc Kinh (thăm anh ấy).",
+      "giai": "Căn cứ theo lời giải thích của bạn Đinh Lực ở cuối đoạn 1."
+     },
+     "kind": "text",
+     "q": "“我”为什么现在这么爱干净？\n(4) 公鸡正在路上走，遇见了一只狼。狼看见公鸡，很高兴，他想：“我正想吃一只鸡呢。”狼问：“好朋友，你去哪儿？”公鸡说：“我去看朋友。”狼说：“我跟你去吧。”公鸡想：“糟糕，他要吃我，我不能上他的当！”公鸡对狼说：“对不起，后面还有一只狗，我正等他呢。”狼听了公鸡的话，急忙跑了。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "因为公鸡知道狼要吃自己，就骗狼说后面还有一只狗（狼怕狗），结果把狼吓跑了，救了自己。",
+      "pinyin": "Yīnwèi gōngjī zhīdào láng yào chī zìjǐ, jiù piàn láng shuō hòumiàn hái yǒu yì zhī gǒu, jiéguǒ bǎ láng xià pǎo le.",
+      "nghia": "Bởi vì gà trống biết chó sói muốn ăn thịt mình nên đã lừa sói rằng phía sau còn có một con chó (sói vốn sợ chó), kết quả là dọa sói sợ chạy mất, tự cứu được bản thân.",
+      "giai": "Gà trống nhanh trí lấy '狗' (chó) ra để dọa '狼' (sói) nhằm thoát hiểm mà không cần đối đầu trực diện."
+     },
+     "kind": "text",
+     "q": "为什么说公鸡聪明？"
+    }
+   ]
+  }
+ ]
+}

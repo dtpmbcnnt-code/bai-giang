@@ -1,0 +1,602 @@
+{
+ "so": 18,
+ "topic": "Câu liên động (连动句) — Đi siêu thị, sửa xe & phương tiện giao thông",
+ "sections": [
+  {
+   "zh": "选择与图片内容一致的句子",
+   "vi": "Khoanh tròn câu có nội dung phù hợp với hình vẽ",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [
+      "img/18-image1.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: B 哥哥坐飞机去香港。",
+      "pinyin": "Gēge zuò fēijī qù Xiānggǎng.",
+      "nghia": "Anh trai đi máy bay đến Hồng Kông.",
+      "giai": "Tranh chụp khoang hành khách trên máy bay (飞机). Câu liên động biểu thị phương thức di chuyển: 坐飞机 (ngồi máy bay) + 去香港 (đi Hồng Kông)."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "妈妈坐火车去外婆家。",
+      "哥哥坐飞机去香港。"
+     ],
+     "key": "XTFb"
+    },
+    {
+     "n": 2,
+     "imgs": [
+      "img/18-image2.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 我们用筷子吃饭。",
+      "pinyin": "Wǒmen yòng kuàizi chīfàn.",
+      "nghia": "Chúng tôi dùng đũa ăn cơm.",
+      "giai": "Tranh vẽ nhân vật cầm đôi đũa (筷子) ăn cơm. Cấu trúc công cụ: 用 + công cụ (筷子) + động từ (吃饭)."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "我们用筷子吃饭。",
+      "叔叔用手机上网。"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 3,
+     "imgs": [
+      "img/18-image3.jpg"
+     ],
+     "ref": {
+      "ans": "Đáp án: A 我去动物园看熊猫。",
+      "pinyin": "Wǒ qù dòngwùyuán kàn xióngmāo.",
+      "nghia": "Tôi đi sở thú xem gấu trúc.",
+      "giai": "Tranh vẽ con gấu trúc (熊猫). Câu liên động chỉ mục đích: 去动物园 (đi sở thú) + 看熊猫 (xem gấu trúc)."
+     },
+     "kind": "pick",
+     "q": "",
+     "options": [
+      "我去动物园看熊猫。",
+      "妈妈去商店买东西。"
+     ],
+     "key": "XTBb"
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "今天我骑摩托车去火车站。",
+      "pinyin": "Jīntiān wǒ qí mótuōchē qù huǒchēzhàn.",
+      "nghia": "Hôm nay tôi đi xe máy ra ga tàu hỏa.",
+      "giai": "Trong câu liên động biểu thị phương thức di chuyển, hành động chỉ phương tiện (骑摩托车) phải đặt TRƯỚC hành động chỉ hướng/địa điểm đến (去火车站)."
+     },
+     "kind": "text",
+     "q": "今天我去火车站骑摩托车。"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我常常常用毛笔写汉字。（Hoặc: 我常常用毛笔写汉字。）",
+      "pinyin": "Wǒ chángcháng yòng máobǐ xiě Hànzì.",
+      "nghia": "Tôi thường dùng bút lông viết chữ Hán.",
+      "giai": "Cụm giới từ chỉ công cụ '用毛笔' (bằng bút lông) phải đứng TRƯỚC động từ chính '写汉字' (viết chữ Hán), không đặt ở cuối câu như tiếng Việt."
+     },
+     "kind": "text",
+     "q": "我常常写汉字用毛笔。"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "我用汉语跟中国人说话。（Hoặc: 我跟中国人用汉语说话。）",
+      "pinyin": "Wǒ yòng Hànyǔ gēn Zhōngguórén shuōhuà.",
+      "nghia": "Tôi nói chuyện với người Trung Quốc bằng tiếng Trung.",
+      "giai": "Các cụm trạng ngữ chỉ công cụ ('用汉语') và đối tượng ('跟中国人') đều phải đặt TRƯỚC động từ '说话'."
+     },
+     "kind": "text",
+     "q": "我说话跟中国人用汉语。"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我想借钱去买一台照相机。",
+      "pinyin": "Wǒ xiǎng jièqián qù mǎi yì tái zhàoxiàngjī.",
+      "nghia": "Tôi muốn vay tiền để đi mua một chiếc máy ảnh.",
+      "giai": "Trật tự hành động theo thời gian: phải vay tiền trước ('借钱') rồi mới đi mua máy ảnh ('去买一台照相机')."
+     },
+     "kind": "text",
+     "q": "我想去买一台照相机借钱。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "她在办公室找王老师。",
+      "pinyin": "Tā zài bàngōngshì zhǎo Wáng lǎoshī.",
+      "nghia": "Cô ấy tìm thầy Vương ở văn phòng.",
+      "giai": "Trạng ngữ chỉ địa điểm '在办公室' (ở văn phòng) phải đặt TRƯỚC động từ '找王老师', không đặt sau tân ngữ."
+     },
+     "kind": "text",
+     "q": "她找王老师在办公室。"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "我去给那个代表团当翻译。",
+      "pinyin": "Wǒ qù gěi nàge dàibiǎotuán dāng fānyì.",
+      "nghia": "Tôi đi làm phiên dịch cho đoàn đại biểu đó.",
+      "giai": "Cụm giới từ chỉ đối tượng phục vụ '给那个代表团' đứng sau '去' và đứng TRƯỚC động từ '当翻译'."
+     },
+     "kind": "text",
+     "q": "我去当翻译给那个代表团。"
+    },
+    {
+     "n": 7,
+     "imgs": [],
+     "ref": {
+      "ans": "下星期王老师要去北京旅行。",
+      "pinyin": "Xià xīngqī Wáng lǎoshī yào qù Běijīng lǚxíng.",
+      "nghia": "Tuần sau thầy Vương sẽ đi Bắc Kinh du lịch.",
+      "giai": "Động từ '旅行' (du lịch) là nội động từ, không mang trực tiếp tân ngữ địa điểm phía sau; phải dùng '去 + Địa điểm (北京) + 旅行'."
+     },
+     "kind": "text",
+     "q": "下星期王老师要去旅行北京。"
+    },
+    {
+     "n": 8,
+     "imgs": [],
+     "ref": {
+      "ans": "我每天都给爸爸买一本《读者》。",
+      "pinyin": "Wǒ měitiān dōu gěi bàba mǎi yì běn “Dúzhě”.",
+      "nghia": "Ngày nào tôi cũng mua cho bố một cuốn tạp chí Độc giả.",
+      "giai": "Số từ '一' kết hợp với danh từ đếm được '《读者》' (tạp chí/sách) bắt buộc phải có lượng từ '本' ở giữa ('一本《读者》')."
+     },
+     "kind": "text",
+     "q": "我每天都给爸爸买一《读者》。"
+    },
+    {
+     "n": 9,
+     "imgs": [],
+     "ref": {
+      "ans": "珍妮在等你呢，你回家来吧。（Hoặc: ...你快回家吧。）",
+      "pinyin": "Zhēnnī zài děng nǐ ne, nǐ huí jiā lái ba.",
+      "nghia": "Jenny đang đợi cậu đấy, cậu về nhà đi.",
+      "giai": "(1) Diễn đạt hành động đang tiếp diễn dùng trợ từ ngữ khí '呢' thay vì '了'; (2) Bổ ngữ xu hướng '来' đặt SAU tân ngữ địa điểm '家' ('回家来' - về nhà đây)."
+     },
+     "kind": "text",
+     "q": "珍妮在等你了，你回来家吧。"
+    },
+    {
+     "n": 10,
+     "imgs": [],
+     "ref": {
+      "ans": "我不在家的时候，他常常帮我给花浇水。",
+      "pinyin": "Wǒ bú zài jiā de shíhou, tā chángcháng bāng wǒ gěi huā jiāoshuǐ.",
+      "nghia": "Lúc tôi không ở nhà, anh ấy thường giúp tôi tưới hoa.",
+      "giai": "(1) Cấu trúc 'lúc/khi...' phải dùng đầy đủ '的时候', không nói tắt là '的时'; (2) Phó từ tần suất '常/常常' không kết hợp với phó từ mức độ '很' (không nói '很常')."
+     },
+     "kind": "text",
+     "q": "我不在家的时，他很常帮我给花浇水。"
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "你替我办一件事，行吗？",
+      "pinyin": "Nǐ tì wǒ bàn yí jiàn shì, xíng ma?",
+      "nghia": "Cậu làm giúp tớ một việc được không?",
+      "giai": "Cấu trúc đề nghị nhờ vả: '你替我 + Động từ + Tân ngữ，行吗？' (lượng từ của 事 là 件)."
+     },
+     "kind": "text",
+     "q": "替      办      你      一      我      行      件      吗      事？"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "他找您有什么事？",
+      "pinyin": "Tā zhǎo nín yǒu shénme shì?",
+      "nghia": "Anh ấy tìm ngài có việc gì ạ?",
+      "giai": "Câu liên động: '找您' (tìm ngài) đứng trước mục đích '有什么事' (có việc gì)."
+     },
+     "kind": "text",
+     "q": "您      事      他      有      什么      找？"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "明天你骑自行车还是坐汽车去王老师家？",
+      "pinyin": "Míngtiān nǐ qí zìxíngchē háishi zuò qìchē qù Wáng lǎoshī jiā?",
+      "nghia": "Ngày mai cậu đạp xe đạp hay đi ô tô đến nhà thầy Vương?",
+      "giai": "Câu hỏi lựa chọn '还是' nối hai phương thức di chuyển ('骑自行车' / '坐汽车'), đặt trước động từ chỉ hướng '去王老师家'."
+     },
+     "kind": "text",
+     "q": "还是      骑      你      王      明天      自行车      坐      老师      汽车      家      去？"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "明天珍妮坐飞机去上海参观。",
+      "pinyin": "Míngtiān Zhēnnī zuò fēijī qù Shànghǎi cānguān.",
+      "nghia": "Ngày mai Jenny đi máy bay tới Thượng Hải tham quan.",
+      "giai": "Chuỗi động từ liên tiếp: phương thức ('坐飞机') + hướng ('去上海') + mục đích ('参观')."
+     },
+     "kind": "text",
+     "q": "参观      明天      上海      珍妮      飞机      去      坐。"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "每星期天张老师都来教我汉语。",
+      "pinyin": "Měi Xīngqītiān Zhāng lǎoshī dōu lái jiāo wǒ Hànyǔ.",
+      "nghia": "Chủ nhật nào thầy Trương cũng đến dạy tôi tiếng Trung.",
+      "giai": "Cấu trúc '每...都...': '每星期天' đặt đầu câu, phó từ '都' đứng sau chủ ngữ '张老师', '教' mang 2 tân ngữ '我' + '汉语'."
+     },
+     "kind": "text",
+     "q": "星期天      老师      教      张      汉语      每      都      来      我。"
+    }
+   ]
+  },
+  {
+   "zh": "用括号里的词语完成句子或对话",
+   "vi": "Dùng từ trong ngoặc hoàn thành câu / hội thoại",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "你去超市的时候，顺便帮我买两瓶牛奶吧。（Hoặc: 你去超市顺便替我买一盒曲别针，好吗？）",
+      "pinyin": "Nǐ qù chāoshì de shíhou, shùnbiàn bāng wǒ mǎi liǎng píng niúnǎi ba.",
+      "nghia": "Lúc cậu đi siêu thị, tiện thể mua giúp tớ hai chai sữa nhé.",
+      "giai": "Phó từ '顺便' (tiện thể, nhân tiện) đặt trước cụm động từ nhờ vả ('帮我/替我 + Động từ')."
+     },
+     "kind": "text",
+     "q": "你去超市 ____ （顺便）"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "你回来的时候，替我把这本《读者》还给图书馆吧。（Hoặc: ...替我买点儿水果吧。）",
+      "pinyin": "Nǐ huílai de shíhou, tì wǒ bǎ zhè běn “Dúzhě” huán gěi túshūguǎn ba.",
+      "nghia": "Lúc cậu quay về, trả giúp tớ cuốn tạp chí Độc giả này cho thư viện nhé.",
+      "giai": "Giới từ '替' (thay cho, giúp) + đối tượng ('我') + động từ thực hiện hành động."
+     },
+     "kind": "text",
+     "q": "你回来的时候 ____ （替）"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "B：不用了，我先帮你买，回来你再给我钱吧。（Hoặc: 我先用我的钱买吧。）",
+      "pinyin": "B: Bú yòng le, wǒ xiān bāng nǐ mǎi, huílai nǐ zài gěi wǒ qián ba.",
+      "nghia": "B: Không cần đâu, tớ mua giúp cậu trước, về rồi cậu đưa tiền cho tớ sau nhé.",
+      "giai": "Phó từ '先' (trước hết, làm trước) đứng sau chủ ngữ và trước cụm động từ '帮你买'."
+     },
+     "kind": "text",
+     "q": "A：请你帮我买一盒曲别针，你等等，我给你拿钱。    B： ____ （先）"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "我不是去旅行，我是去给那个代表团当翻译。（Hoặc: ...我是去北京工作的。）",
+      "pinyin": "Wǒ bú shì qù lǚxíng, wǒ shì qù gěi nàge dàibiǎotuán dāng fānyì.",
+      "nghia": "Tôi không phải đi du lịch, tôi đi làm phiên dịch cho đoàn đại biểu đó.",
+      "giai": "Cấu trúc '不是...，(而)是...' kết hợp động từ '当' (làm nghề gì/đảm nhiệm vai trò gì: 当翻译, 当老师)."
+     },
+     "kind": "text",
+     "q": "我不是去旅行， ____ （当）"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "A：你怎么来上课？（Hoặc: 你今天怎么来学校？）",
+      "pinyin": "A: Nǐ zěnme lái shàngkè?",
+      "nghia": "A: Cậu đến lớp học bằng cách nào (đi bằng gì)?",
+      "giai": "Câu trả lời nêu phương thức đi lại ('我走路来上课' - tôi đi bộ đến lớp), nên câu hỏi dùng đại từ nghi vấn '怎么' trước động từ."
+     },
+     "kind": "text",
+     "q": "A： ____ ？（怎么）    B：我走路来上课。"
+    }
+   ]
+  },
+  {
+   "zh": "选择正确答案",
+   "vi": "Chọn đáp án đúng điền vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "A 明天我们骑自行车去西湖旅行吧，你看怎么样？",
+      "pinyin": "Míngtiān wǒmen qí zìxíngchē qù Xīhú lǚxíng ba, nǐ kàn zěnmeyàng?",
+      "nghia": "Ngày mai chúng ta đạp xe đạp đi Tây Hồ du lịch nhé, cậu thấy thế nào?",
+      "giai": "Trật tự chuẩn của câu liên động: Phương thức ('骑自行车') -> Hướng/Nơi đến ('去西湖') -> Mục đích ('旅行') + trợ từ ngữ khí thương lượng '吧'."
+     },
+     "kind": "pick",
+     "q": "明天我们 ____ ，你看怎么样？",
+     "options": [
+      "骑自行车去西湖旅行吧",
+      "去骑自行车西湖旅行吧",
+      "骑自行车去西湖旅行吗",
+      "去西湖旅行骑自行车吧"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "C 昨天我去超市了，现在家里有很多东西吃。",
+      "pinyin": "Zuótiān wǒ qù chāoshì le, xiànzài jiā lǐ yǒu hěn duō dōngxi chī.",
+      "nghia": "Hôm qua tôi đi siêu thị rồi, bây giờ trong nhà có rất nhiều đồ ăn.",
+      "giai": "Cụm danh từ '很多东西' làm tân ngữ của động từ '有', theo sau là động từ '吃' chỉ công dụng."
+     },
+     "kind": "pick",
+     "q": "昨天我去超市了，现在家里有 ____ 吃。",
+     "options": [
+      "东西很多",
+      "很少东西",
+      "很多东西",
+      "东西很少"
+     ],
+     "key": "XTJb"
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "D 我非常喜欢大海，每个星期天我都去海边看大海。（Hoặc phương án D: 每个星期天我都去海边看大海）",
+      "pinyin": "Wǒ fēicháng xǐhuan dàhǎi, měi ge Xīngqītiān wǒ dōu qù hǎibiān kàn dàhǎi.",
+      "nghia": "Tôi rất thích biển, Chủ nhật nào tôi cũng ra bờ biển ngắm biển.",
+      "giai": "Lưu ý ở phương án D trong bảng đề: '每个星期天都去海边看大海' (lược chủ ngữ 我 đã xuất hiện ở vế 1, dùng cấu trúc 每...都... đúng ngữ pháp nhất; phương án B sai vì đặt 都 trước 每个星期天)."
+     },
+     "kind": "pick",
+     "q": "我非常喜欢大海， ____ 。",
+     "options": [
+      "都每天星期天我去海边看大海",
+      "我都每个星期天去海边看大海",
+      "我都去海边每个星期天看大海",
+      "每个星期天我都去海边看大海"
+     ],
+     "key": "XTNb"
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "D 我今天骑摩托车去银行换钱。",
+      "pinyin": "Wǒ jīntiān qí mótuōchē qù yínháng huànqián.",
+      "nghia": "Hôm nay tôi đi xe máy ra ngân hàng đổi tiền.",
+      "giai": "Đi xe máy (摩托车) hoặc xe đạp (自行车) dùng động từ '骑'."
+     },
+     "kind": "pick",
+     "q": "我今天 ____ 摩托车去银行换钱。",
+     "options": [
+      "去",
+      "坐",
+      "走",
+      "骑"
+     ],
+     "key": "XTNb"
+    },
+    {
+     "n": 5,
+     "imgs": [],
+     "ref": {
+      "ans": "A 他用毛笔写汉字。",
+      "pinyin": "Tā yòng máobǐ xiě Hànzì.",
+      "nghia": "Anh ấy viết chữ Hán bằng bút lông.",
+      "giai": "Giới thiệu công cụ thực hiện động tác dùng giới từ/động từ '用' (dùng/bằng)."
+     },
+     "kind": "pick",
+     "q": "他 ____ 毛笔写汉字。",
+     "options": [
+      "用",
+      "给",
+      "拿",
+      "替"
+     ],
+     "key": "XTBb"
+    },
+    {
+     "n": 6,
+     "imgs": [],
+     "ref": {
+      "ans": "B 你回来的时候，顺便替我办一件事，好吗？",
+      "pinyin": "Nǐ huílai de shíhou, shùnbiàn tì wǒ bàn yí jiàn shì, hǎo ma?",
+      "nghia": "Lúc cậu về, tiện thể làm giúp tớ một việc được không?",
+      "giai": "Cấu trúc '替 + người + làm việc gì' (làm thay / làm giúp ai việc gì)."
+     },
+     "kind": "pick",
+     "q": "你回来的时候，顺便 ____ 我办一件事，好吗？",
+     "options": [
+      "拿",
+      "替",
+      "用",
+      "找"
+     ],
+     "key": "XTFb"
+    }
+   ]
+  },
+  {
+   "zh": "选词填空",
+   "vi": "Chọn từ thích hợp điền vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "fill",
+     "q": "海英：南英，你也在这个网吧{{}}？\n南英：啊，是海英。周末我常来{{}}，或者上网聊天儿。你也{{}}来吗？\n海英：我每天都来收发{{}}，有时候看看电影。你在网上用汉语{{}}吗？\n南英：是啊，我还交了很多{{}}呢。\n海英：我也想用汉语聊天儿，你能{{}}我吗？\n南英：行，没问题。",
+     "options": [
+      "玩儿游戏",
+      "邮件 (微信)",
+      "教教",
+      "上网",
+      "中国朋友",
+      "常",
+      "聊天儿"
+     ],
+     "key": "XV0imZXmmZXmIlsgLF0ii4/li5zmvZvlrbjkIlsgLF0iv4TlqaTlioHoIlsgLF0iKaG/5K6+5SggtrvkroLpIlsgLF0iuLjlIlsgLF0ij4jmuLjmv4TlqY7nIlsgLF0ikb3nirjkIltb",
+     "ref": [
+      {
+       "ans": "Thứ tự đáp án:   (1) 上网     (2) 玩儿游戏     (3) 常     (4) 邮件 (hoặc 微信)     (5) 聊天儿     (6) 中国朋友     (7) 教教"
+      },
+      {
+       "ans": "Giải thích ngữ cảnh: (1) Trong quán net (在网吧) đi với động từ '上网' (lên mạng); (2) Vế sau đã có '或者上网聊天儿' nên chỗ trống (2) điền hoạt động giải trí còn lại là '玩儿游戏' (chơi game); (3) Phó từ tần suất '常' đứng trước động từ '来'; (4) Động từ '收发' (nhận và gửi) kết hợp với '邮件' (email) hoặc '微信' (tin nhắn WeChat); (5) '用汉语聊天儿' (trò chuyện bằng tiếng Trung); (6) Tân ngữ chỉ người của động từ '交' (kết bạn) là '中国朋友'; (7) Động từ lặp lại '教教' (dạy một chút) đứng trước tân ngữ '我'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "imgs": [],
+     "ref": {
+      "ans": "你去银行，顺便帮（替）我换一点儿美元，好吗？（Hoặc: ...行吗？）",
+      "pinyin": "Nǐ qù yínháng, shùnbiàn bāng (tì) wǒ huàn yìdiǎnr Měiyuán, hǎo ma?",
+      "nghia": "Bạn đi ngân hàng, nhân tiện đổi giúp tôi một ít đô la Mỹ được không?",
+      "giai": "Dùng '顺便' (nhân tiện) + '帮我/替我' (giúp tôi) + '换一点儿美元' (đổi một ít đô la Mỹ)."
+     },
+     "kind": "text",
+     "q": "Bạn đi ngân hàng, nhân tiện đổi giúp tôi một ít đô la Mỹ được không?"
+    },
+    {
+     "n": 2,
+     "imgs": [],
+     "ref": {
+      "ans": "我给河内的一家外贸公司当翻译。",
+      "pinyin": "Wǒ gěi Hénèi de yì jiā wàimào gōngsī dāng fānyì.",
+      "nghia": "Tôi làm phiên dịch cho một công ty ngoại thương ở Hà Nội.",
+      "giai": "Cấu trúc '给 + Đơn vị/Tổ chức + 当翻译' (làm phiên dịch cho cơ quan nào); lượng từ của công ty là '家'."
+     },
+     "kind": "text",
+     "q": "Tôi làm phiên dịch cho một công ty ngoại thương ở Hà Nội."
+    },
+    {
+     "n": 3,
+     "imgs": [],
+     "ref": {
+      "ans": "今天我的自行车坏了，今天下午我要去修车，不能跟你去超市了。",
+      "pinyin": "Jīntiān wǒ de zìxíngchē huài le, jīntiān xiàwǔ wǒ yào qù xiūchē, bù néng gēn nǐ qù chāoshì le.",
+      "nghia": "Hôm nay xe đạp của tôi bị hỏng rồi, chiều nay tôi phải đi sửa xe, không thể đi siêu thị cùng bạn được.",
+      "giai": "Từ vựng bài khóa mới: '坏了' (hỏng rồi), '修车' (sửa xe), '超市' (siêu thị); trợ từ '了' cuối câu biểu thị sự thay đổi tình huống."
+     },
+     "kind": "text",
+     "q": "Hôm nay xe đạp của tôi bị hỏng rồi, chiều nay tôi phải đi sửa xe, không thể đi siêu thị cùng bạn được."
+    },
+    {
+     "n": 4,
+     "imgs": [],
+     "ref": {
+      "ans": "越南人和中国人都用筷子吃饭。",
+      "pinyin": "Yuènánrén hé Zhōngguórén dōu yòng kuàizi chīfàn.",
+      "nghia": "Người Việt Nam và người Trung Quốc đều ăn cơm bằng đũa.",
+      "giai": "Phó từ '都' đặt sau chủ ngữ số nhiều và trước cụm công cụ '用筷子吃饭'."
+     },
+     "kind": "text",
+     "q": "Người Việt Nam và người Trung Quốc đều ăn cơm bằng đũa."
+    }
+   ]
+  },
+  {
+   "zh": "情景会话",
+   "vi": "Dùng từ và hình ảnh gợi ý lập hội thoại",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ gợi ý:   好吗       怎么样       怎么       吧       太……了       没问题       明天见",
+     "imgs": [],
+     "ref": [
+      {
+       "ans": "A：明天星期六，我们一起去长城（或者故宫）旅行，怎么样？B：太好了！我也正想去长城呢。我们怎么去？骑自行车去，好吗？A：长城太远了，骑自行车去很累。我们坐公共汽车（或者坐出租车）去吧。B：行，没问题！明天早上七点我们在学校门口见面。A：好的，明天见！"
+      },
+      {
+       "ans": "Dịch nghĩa hội thoại mẫu:A: Ngày mai thứ Bảy, chúng ta cùng đi Trường Thành (hoặc Cố Cung) du lịch nhé, thấy thế nào?B: Tuyệt quá! Tớ cũng đang muốn đi Trường Thành đây. Chúng ta đi bằng gì? Đạp xe đạp đi được không?A: Trường Thành xa quá, đạp xe đạp đi mệt lắm. Chúng ta đi xe buýt (hoặc đi taxi) nhé.B: Được, không vấn đề gì! 7 giờ sáng mai chúng ta gặp nhau ở cổng trường.A: Ok, hẹn gặp ngày mai!"
+      }
+     ]
+    }
+   ],
+   "gallery": [
+    {
+     "img": "img/18-image4.jpg",
+     "cap": "长城 (Trường Thành)"
+    },
+    {
+     "img": "img/18-image5.jpg",
+     "cap": "故宫 (Cố Cung)"
+    },
+    {
+     "img": "img/18-image6.jpg",
+     "cap": "自行车 (Xe đạp)"
+    },
+    {
+     "img": "img/18-image7.jpg",
+     "cap": "出租车 (Taxi)"
+    },
+    {
+     "img": "img/18-image8.jpg",
+     "cap": "公共汽车 (Xe buýt)"
+    },
+    {
+     "img": "img/18-image9.jpg",
+     "cap": "汽车 (Ô tô)"
+    },
+    {
+     "img": "img/18-image10.jpg",
+     "cap": "飞机 (Máy bay)"
+    },
+    {
+     "img": "img/18-image11.jpg",
+     "cap": "摩托车 (Xe máy)"
+    },
+    {
+     "img": "img/18-image12.jpg",
+     "cap": "火车 (Tàu hỏa)"
+    }
+   ]
+  }
+ ]
+}
