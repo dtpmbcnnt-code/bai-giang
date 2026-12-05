@@ -92,6 +92,10 @@ input.inl[readonly] { background: var(--soft); }
 .ptable td:last-child input.inl { width: 100% !important; margin: 0; }
 .ptable tr.sample td:last-child { color: var(--muted); }
 .ptable .ref { margin-left: 0; }
+.ptable.gtab td:last-child { width: auto; }
+.ptable.gtab td.inl-unit { padding: 4px; min-width: 7em; }
+.ptable.gtab td input.inl { width: 100% !important; margin: 0; }
+.ptable.gtab tr.ansrow td { border-top: 0; background: #FFFDF7; padding: 2px 8px 8px; }
 
 /* Sắp xếp câu */
 .order-list { display: grid; gap: 6px; margin: 6px 0; }

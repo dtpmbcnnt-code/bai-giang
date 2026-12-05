@@ -9,12 +9,66 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Bộ thủ | Tên bộ thủ | Chữ Hán chứa bộ thủ (Ví dụ)\n1. 钅 | …… | ……\n2. 木 | …… | ……\n3. 艹 | …… | ……\n4. 饣 | …… | ……\n5. ⺮ (竹) | …… | ……\n6. 宀 | …… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Bộ thủ | Tên bộ thủ | Chữ Hán tiêu biểu (H1)\n1. 钅 | Bộ Kim (kim loại, tiền bạc) | 钱 (qián - tiền), 银 (yín - ngân/bạc)\n2. 木 | Bộ Mộc (cây cối, gỗ) | 校 (xiào - trường), 橘 (jú - quýt), 梨 (lí - lê)\n3. 艹 | Bộ Thảo đầu (cỏ, thực vật) | 茶 (chá - trà), 苹 (píng - táo), 莓 (méi - dâu), 葡 (pú - nho)\n4. 饣 | Bộ Thực (ăn uống, lương thực) | 饭 (fàn - cơm), 馆 (guǎn - quán/thư viện), 饺 (jiǎo - sủi cảo)\n5. ⺮ (竹) | Bộ Trúc (tre trúc) | 等 (děng - đợi), 笔 (bǐ - bút), 筷 (kuài - đũa)\n6. 宀 | Bộ Miên (mái nhà) | 字 (zì - chữ), 室 (shì - phòng), 家 (jiā - nhà)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Bộ thủ",
+      "Tên bộ thủ",
+      "Chữ Hán chứa bộ thủ (Ví dụ)"
+     ],
+     "rows": [
+      [
+       "1. 钅",
+       "",
+       ""
+      ],
+      [
+       "2. 木",
+       "",
+       ""
+      ],
+      [
+       "3. 艹",
+       "",
+       ""
+      ],
+      [
+       "4. 饣",
+       "",
+       ""
+      ],
+      [
+       "5. ⺮ (竹)",
+       "",
+       ""
+      ],
+      [
+       "6. 宀",
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 钅 · Bộ Kim (kim loại, tiền bạc) · 钱 (qián - tiền), 银 (yín - ngân/bạc)"
+      },
+      {
+       "ans": "2. 木 · Bộ Mộc (cây cối, gỗ) · 校 (xiào - trường), 橘 (jú - quýt), 梨 (lí - lê)"
+      },
+      {
+       "ans": "3. 艹 · Bộ Thảo đầu (cỏ, thực vật) · 茶 (chá - trà), 苹 (píng - táo), 莓 (méi - dâu), 葡 (pú - nho)"
+      },
+      {
+       "ans": "4. 饣 · Bộ Thực (ăn uống, lương thực) · 饭 (fàn - cơm), 馆 (guǎn - quán/thư viện), 饺 (jiǎo - sủi cảo)"
+      },
+      {
+       "ans": "5. ⺮ (竹) · Bộ Trúc (tre trúc) · 等 (děng - đợi), 笔 (bǐ - bút), 筷 (kuài - đũa)"
+      },
+      {
+       "ans": "6. 宀 · Bộ Miên (mái nhà) · 字 (zì - chữ), 室 (shì - phòng), 家 (jiā - nhà)"
+      }
+     ]
     }
    ]
   },
@@ -25,12 +79,64 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "汉字 (Chữ Hán) | 拼音 (Phiên âm) | 拼音 (Phiên âm) | 汉字 (Chữ Hán)\n多少 | …… | huàn | ……\n橘子 | …… | túshūguǎn | ……\n一会儿 | …… | děng | ……\n客气 | …… | yíngyèyuán | ……\n先生 | …… | shǔ | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Chữ Hán | Phiên âm đúng | Phiên âm | Chữ Hán đúng\n多少 | duōshao | huàn | 换 (đổi)\n橘子 | júzi | túshūguǎn | 图书馆 (thư viện)\n一会儿 | yíhuìr | děng | 等 (đợi)\n客气 | kèqi | yíngyèyuán | 营业员 (nhân viên giao dịch/bán hàng)\n先生 | xiānsheng | shǔ | 数 (đếm)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "汉字 (Chữ Hán)",
+      "拼音 (Phiên âm)",
+      "拼音 (Phiên âm)",
+      "汉字 (Chữ Hán)"
+     ],
+     "rows": [
+      [
+       "多少",
+       "",
+       "huàn",
+       ""
+      ],
+      [
+       "橘子",
+       "",
+       "túshūguǎn",
+       ""
+      ],
+      [
+       "一会儿",
+       "",
+       "děng",
+       ""
+      ],
+      [
+       "客气",
+       "",
+       "yíngyèyuán",
+       ""
+      ],
+      [
+       "先生",
+       "",
+       "shǔ",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "多少 · duōshao · huàn · 换 (đổi)"
+      },
+      {
+       "ans": "橘子 · júzi · túshūguǎn · 图书馆 (thư viện)"
+      },
+      {
+       "ans": "一会儿 · yíhuìr · děng · 等 (đợi)"
+      },
+      {
+       "ans": "客气 · kèqi · yíngyèyuán · 营业员 (nhân viên giao dịch/bán hàng)"
+      },
+      {
+       "ans": "先生 · xiānsheng · shǔ · 数 (đếm)"
+      }
+     ]
     }
    ]
   },
@@ -172,12 +278,46 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Quốc gia / Vùng lãnh thổ | Tên tiền tệ (Chữ Hán) | Phiên âm & Nghĩa\n1. 中国 (Trung Quốc) | …… | ……\n2. 越南 (Việt Nam) | …… | ……\n3. 美国 (Mỹ) | …… | ……\n4. 日本 (Nhật Bản) | …… | ……\n5. 英国 (Anh) / 欧洲 (Châu Âu) | …… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "1. 中国 (Trung Quốc): 人民币 (Rénmínbì — Nhân dân tệ)\n2. 越南 (Việt Nam): 越盾 (Yuèdùn — Việt Nam đồng)\n3. 美国 (Mỹ): 美元 (Měiyuán — Đô la Mỹ)\n4. 日本 (Nhật Bản): 日元 (Rìyuán — Yên Nhật)\n5. 英国 (Anh) / 欧洲 (Châu Âu): 英镑 (Yīngbàng — Bảng Anh) / 欧元 (Ōuyuán — Euro)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Quốc gia / Vùng lãnh thổ",
+      "Tên tiền tệ (Chữ Hán)",
+      "Phiên âm & Nghĩa"
+     ],
+     "rows": [
+      [
+       "1. 中国 (Trung Quốc)",
+       "",
+       ""
+      ],
+      [
+       "2. 越南 (Việt Nam)",
+       "",
+       ""
+      ],
+      [
+       "3. 美国 (Mỹ)",
+       "",
+       ""
+      ],
+      [
+       "4. 日本 (Nhật Bản)",
+       "",
+       ""
+      ],
+      [
+       "5. 英国 (Anh) / 欧洲 (Châu Âu)",
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 中国 (Trung Quốc): 人民币 (Rénmínbì — Nhân dân tệ)\n2. 越南 (Việt Nam): 越盾 (Yuèdùn — Việt Nam đồng)\n3. 美国 (Mỹ): 美元 (Měiyuán — Đô la Mỹ)\n4. 日本 (Nhật Bản): 日元 (Rìyuán — Yên Nhật)\n5. 英国 (Anh) / 欧洲 (Châu Âu): 英镑 (Yīngbàng — Bảng Anh) / 欧元 (Ōuyuán — Euro)"
+      }
+     ]
     }
    ]
   },
@@ -188,12 +328,87 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 下 | ……\n2. 上 | ……\n3. 换 | ……\n4. 小姐 | ……\n5. 员 | ……\n6. 人民 | ……\n7. 百 | ……\n8. 万 | ……\n9. 等 | ……\n10. 先生 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 下 | xià — Hạ (dưới, buổi chiều)\n2. 上 | shàng — Thượng (trên, buổi sáng)\n3. 换 | huàn — Hoán (đổi)\n4. 小姐 | xiǎojiě — Tiểu thư (cô, chị)\n5. 员 | yuán — Viên (nhân viên)\n6. 人民 | rénmín — Nhân dân\n7. 百 | bǎi — Bách (trăm)\n8. 万 | wàn — Vạn (mười nghìn)\n9. 等 | děng — Đẳng (đợi, chờ)\n10. 先生 | xiānsheng — Tiên sinh (ông, ngài)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Từ / Chữ Hán",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1. 下",
+       ""
+      ],
+      [
+       "2. 上",
+       ""
+      ],
+      [
+       "3. 换",
+       ""
+      ],
+      [
+       "4. 小姐",
+       ""
+      ],
+      [
+       "5. 员",
+       ""
+      ],
+      [
+       "6. 人民",
+       ""
+      ],
+      [
+       "7. 百",
+       ""
+      ],
+      [
+       "8. 万",
+       ""
+      ],
+      [
+       "9. 等",
+       ""
+      ],
+      [
+       "10. 先生",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 下 · xià — Hạ (dưới, buổi chiều)"
+      },
+      {
+       "ans": "2. 上 · shàng — Thượng (trên, buổi sáng)"
+      },
+      {
+       "ans": "3. 换 · huàn — Hoán (đổi)"
+      },
+      {
+       "ans": "4. 小姐 · xiǎojiě — Tiểu thư (cô, chị)"
+      },
+      {
+       "ans": "5. 员 · yuán — Viên (nhân viên)"
+      },
+      {
+       "ans": "6. 人民 · rénmín — Nhân dân"
+      },
+      {
+       "ans": "7. 百 · bǎi — Bách (trăm)"
+      },
+      {
+       "ans": "8. 万 · wàn — Vạn (mười nghìn)"
+      },
+      {
+       "ans": "9. 等 · děng — Đẳng (đợi, chờ)"
+      },
+      {
+       "ans": "10. 先生 · xiānsheng — Tiên sinh (ông, ngài)"
+      }
+     ]
     }
    ]
   }

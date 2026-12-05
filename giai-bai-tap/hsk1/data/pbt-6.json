@@ -9,12 +9,109 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Thanh mẫu | Vận mẫu | Thanh điệu | Âm tiết\ns | uei | 1 | ……\nj | ün | 1 | ……\nd | uan | 3 | ……\nz | uen | 1 | ……\n— (không có) | ueng | 1 | ……\nx | üan | 3 | ……\nch | uen | 1 | ……\nj | iou | 4 | ……\nl | ü | 4 | ……\nsh | uei | 2 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Thanh mẫu + Vận mẫu | Thanh điệu | Âm tiết đúng | Giải thích quy tắc\ns + uei | 1 | suī | Vận mẫu 'uei' ghép với thanh mẫu bỏ 'e' thành '-ui' (đề gốc ghi 'sūi' là sai vị trí dấu thanh — dấu thanh phải đặt trên 'i').\nj + ün | 1 | jūn | Vận mẫu 'ün' đi sau 'j' bỏ hai chấm trên đầu.\nd + uan | 3 | duǎn | Ưu tiên đánh dấu thanh trên nguyên âm 'a'.\nz + uen | 1 | zūn | Vận mẫu 'uen' ghép với thanh mẫu bỏ 'e' thành '-un'.\n— + ueng | 1 | wēng | Vận mẫu 'ueng' đứng độc lập thành âm tiết viết là 'weng'.\nx + üan | 3 | xuǎn | 'üan' đi sau 'x' bỏ hai chấm trên đầu, đánh thanh trên 'a'.\nch + uen | 1 | chūn | 'uen' ghép với thanh mẫu bỏ 'e' thành '-un'.\nj + iou | 4 | jiù | 'iou' ghép với thanh mẫu bỏ 'o' thành '-iu', đánh thanh trên 'u'.\nl + ü | 4 | lǜ | 'ü' đi sau 'l' bắt buộc giữ nguyên hai chấm trên đầu.\nsh + uei | 2 | shuí | 'uei' ghép với thanh mẫu bỏ 'e' thành '-ui', đánh thanh trên 'i'."
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Thanh mẫu",
+      "Vận mẫu",
+      "Thanh điệu",
+      "Âm tiết"
+     ],
+     "rows": [
+      [
+       "s",
+       "uei",
+       "1",
+       ""
+      ],
+      [
+       "j",
+       "ün",
+       "1",
+       ""
+      ],
+      [
+       "d",
+       "uan",
+       "3",
+       ""
+      ],
+      [
+       "z",
+       "uen",
+       "1",
+       ""
+      ],
+      [
+       "— (không có)",
+       "ueng",
+       "1",
+       ""
+      ],
+      [
+       "x",
+       "üan",
+       "3",
+       ""
+      ],
+      [
+       "ch",
+       "uen",
+       "1",
+       ""
+      ],
+      [
+       "j",
+       "iou",
+       "4",
+       ""
+      ],
+      [
+       "l",
+       "ü",
+       "4",
+       ""
+      ],
+      [
+       "sh",
+       "uei",
+       "2",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "s + uei · suī · Vận mẫu 'uei' ghép với thanh mẫu bỏ 'e' thành '-ui' (đề gốc ghi 'sūi' là sai vị trí dấu thanh — dấu thanh phải đặt trên 'i')."
+      },
+      {
+       "ans": "j + ün · jūn · Vận mẫu 'ün' đi sau 'j' bỏ hai chấm trên đầu."
+      },
+      {
+       "ans": "d + uan · duǎn · Ưu tiên đánh dấu thanh trên nguyên âm 'a'."
+      },
+      {
+       "ans": "z + uen · zūn · Vận mẫu 'uen' ghép với thanh mẫu bỏ 'e' thành '-un'."
+      },
+      {
+       "ans": "— + ueng · wēng · Vận mẫu 'ueng' đứng độc lập thành âm tiết viết là 'weng'."
+      },
+      {
+       "ans": "x + üan · xuǎn · 'üan' đi sau 'x' bỏ hai chấm trên đầu, đánh thanh trên 'a'."
+      },
+      {
+       "ans": "ch + uen · chūn · 'uen' ghép với thanh mẫu bỏ 'e' thành '-un'."
+      },
+      {
+       "ans": "j + iou · jiù · 'iou' ghép với thanh mẫu bỏ 'o' thành '-iu', đánh thanh trên 'u'."
+      },
+      {
+       "ans": "l + ü · lǜ · 'ü' đi sau 'l' bắt buộc giữ nguyên hai chấm trên đầu."
+      },
+      {
+       "ans": "sh + uei · shuí · 'uei' ghép với thanh mẫu bỏ 'e' thành '-ui', đánh thanh trên 'i'."
+      }
+     ]
     }
    ]
   },
@@ -25,12 +122,24 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Cho các âm tiết:   duan   ju   wu   quan   guan   xin   wa   yuan   chuai   kun   gu   yun   zu   que   yue   suan   shuo\nNhóm 1: Đọc là /u/ | Nhóm 2: Đọc là /ü/\n…… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "• Nhóm 1 — Đọc là /u/: duan, wu, guan, wa, chuai, kun, gu, zu, suan, shuo (Các âm tiết mở đầu bằng w hoặc thanh mẫu không phải j, q, x, y).\n• Nhóm 2 — Đọc là /ü/: ju, quan, yuan, yun, que, yue (Tất cả 'u' đi sau j, q, x, y thực chất đều là 'ü' bỏ hai chấm).\n• Ngoại lệ (Không chứa chữ 'u'): xin (âm tiết này chỉ chứa nguyên âm 'i', không thuộc cả hai nhóm trên)."
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "Cho các âm tiết:   duan   ju   wu   quan   guan   xin   wa   yuan   chuai   kun   gu   yun   zu   que   yue   suan   shuo",
+     "head": [
+      "Nhóm 1: Đọc là /u/",
+      "Nhóm 2: Đọc là /ü/"
+     ],
+     "rows": [
+      [
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "• Nhóm 1 — Đọc là /u/: duan, wu, guan, wa, chuai, kun, gu, zu, suan, shuo (Các âm tiết mở đầu bằng w hoặc thanh mẫu không phải j, q, x, y).\n• Nhóm 2 — Đọc là /ü/: ju, quan, yuan, yun, que, yue (Tất cả 'u' đi sau j, q, x, y thực chất đều là 'ü' bỏ hai chấm).\n• Ngoại lệ (Không chứa chữ 'u'): xin (âm tiết này chỉ chứa nguyên âm 'i', không thuộc cả hai nhóm trên)."
+      }
+     ]
     }
    ]
   },
@@ -288,12 +397,101 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Từ / Chữ | Âm Hán Việt\n1. 问 | ……\n2. 贵姓 | ……\n3. 名字 | ……\n4. 美 | ……\n5. 人 | ……\n6. 学习 | ……\n7. 发音 | ……\n8. 书 | ……\n9. 的 | ……\n10. 杂志 | ……\n11. 文 | ……\n12. 朋友 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Từ / Chữ | Hán Việt\n1. 问 | Vấn (hỏi)\n2. 贵姓 | Quý tính (họ)\n3. 名字 | Danh tự (tên)\n4. 美 | Mỹ (đẹp/nước Mỹ)\n5. 人 | Nhân (người)\n6. 学习 | Học tập\n7. 发音 | Phát âm\n8. 书 | Thư (sách)\n9. 的 | Đích (của)\n10. 杂志 | Tạp chí\n11. 文 | Văn (ngôn ngữ)\n12. 朋友 | Bằng hữu (bạn bè)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Từ / Chữ",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1. 问",
+       ""
+      ],
+      [
+       "2. 贵姓",
+       ""
+      ],
+      [
+       "3. 名字",
+       ""
+      ],
+      [
+       "4. 美",
+       ""
+      ],
+      [
+       "5. 人",
+       ""
+      ],
+      [
+       "6. 学习",
+       ""
+      ],
+      [
+       "7. 发音",
+       ""
+      ],
+      [
+       "8. 书",
+       ""
+      ],
+      [
+       "9. 的",
+       ""
+      ],
+      [
+       "10. 杂志",
+       ""
+      ],
+      [
+       "11. 文",
+       ""
+      ],
+      [
+       "12. 朋友",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 问 · Vấn (hỏi)"
+      },
+      {
+       "ans": "2. 贵姓 · Quý tính (họ)"
+      },
+      {
+       "ans": "3. 名字 · Danh tự (tên)"
+      },
+      {
+       "ans": "4. 美 · Mỹ (đẹp/nước Mỹ)"
+      },
+      {
+       "ans": "5. 人 · Nhân (người)"
+      },
+      {
+       "ans": "6. 学习 · Học tập"
+      },
+      {
+       "ans": "7. 发音 · Phát âm"
+      },
+      {
+       "ans": "8. 书 · Thư (sách)"
+      },
+      {
+       "ans": "9. 的 · Đích (của)"
+      },
+      {
+       "ans": "10. 杂志 · Tạp chí"
+      },
+      {
+       "ans": "11. 文 · Văn (ngôn ngữ)"
+      },
+      {
+       "ans": "12. 朋友 · Bằng hữu (bạn bè)"
+      }
+     ]
     }
    ]
   }

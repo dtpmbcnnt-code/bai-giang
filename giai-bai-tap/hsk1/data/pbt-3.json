@@ -87,17 +87,63 @@
   },
   {
    "zh": "把这些部首拼成已学过的汉字并给它们注音",
-   "vi": "Ghép các bộ cho sẵn thành chữ Hán đã học và viết phiên âm của chúng",
+   "vi": "Ghép các bộ cho sẵn thành chữ Hán đã học và viết phiên âm của chúng (một bộ có thể dùng nhiều lần, không bắt buộc dùng hết các bộ)",
    "intro": [],
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Bộ bên trái / trên | Bộ bên phải / dưới | Chữ Hán ghép được & Phiên âm\n耳 (bộ Nhĩ) | 言 (bộ Ngôn) | ……\n亻 (bộ Nhân đứng) | 宁 (chữ Ninh) | ……\n彳 (bộ Xích) | 也 (chữ Dã) | ……\n钅 (bộ Kim) | 艮 (bộ Cấn) | ……\n宀 (bộ Miên) | 又 (bộ Hựu) | ……\n(Một bộ có thể dùng nhiều lần, không bắt buộc dùng hết các bộ.)",
-     "imgs": [],
-     "ref": {
-      "ans": "STT | Các bộ ghép lại | Chữ Hán & Phiên âm | Nghĩa & Từ ghép Bài 3\n1 | 耳 + 又 | 取 (qǔ) | Lấy, rút (取钱 qǔ qián: rút tiền)\n2 | 亻 + 也 | 他 (tā) | Anh ấy, ông ấy (từ vựng Bài 3)\n3 | 彳 + 艮 | 很 (hěn) | Rất (từ vựng Bài 2)\n4 | 钅 + 艮 | 银 (yín) | Bạc, ngân (银行 yínháng: ngân hàng)\n5 | 亻 + 言 (讠) | 信 (xìn) | Thư (寄信 jì xìn: gửi thư).\nLưu ý: bộ 亻 và 艮 được dùng hai lần; 宁 và 宀 không ghép được với bộ nào trong bảng thành chữ đã học (chữ 寄 là 宀 + 奇)."
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Bộ bên trái / trên",
+      "Bộ bên phải / dưới",
+      "Chữ Hán ghép được & Phiên âm"
+     ],
+     "rows": [
+      [
+       "耳 (bộ Nhĩ)",
+       "言 (bộ Ngôn)",
+       ""
+      ],
+      [
+       "亻 (bộ Nhân đứng)",
+       "宁 (chữ Ninh)",
+       ""
+      ],
+      [
+       "彳 (bộ Xích)",
+       "也 (chữ Dã)",
+       ""
+      ],
+      [
+       "钅 (bộ Kim)",
+       "艮 (bộ Cấn)",
+       ""
+      ],
+      [
+       "宀 (bộ Miên)",
+       "又 (bộ Hựu)",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "耳 + 又 · 取 (qǔ) · Lấy, rút (取钱 qǔ qián: rút tiền)"
+      },
+      {
+       "ans": "亻 + 也 · 他 (tā) · Anh ấy, ông ấy (từ vựng Bài 3)"
+      },
+      {
+       "ans": "彳 + 艮 · 很 (hěn) · Rất (từ vựng Bài 2)"
+      },
+      {
+       "ans": "钅 + 艮 · 银 (yín) · Bạc, ngân (银行 yínháng: ngân hàng)"
+      },
+      {
+       "ans": "亻 + 言 (讠) · 信 (xìn) · Thư (寄信 jì xìn: gửi thư).\nLưu ý: bộ 亻 và 艮 được dùng hai lần; 宁 và 宀 không ghép được với bộ nào trong bảng thành chữ đã học (chữ 寄 là 宀 + 奇)."
+      }
+     ]
     }
    ]
   },
@@ -321,12 +367,122 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Từ / Chữ | Phiên âm & HV\n1. 学 | ……\n2. 英 | ……\n3. 德 | ……\n4. 俄 | ……\n5. 法 | ……\n6. 韩国 | ……\n7. 日 | ……\n8. 北京 | ……\n9. 对 | ……\n10. 明天 | ……\n11. 见 | ……\n12. 去 | ……\n13. 邮局 | ……\n14. 寄 | ……\n15. 信 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 学 | xué — Học\n2. 英 | yīng — Anh\n3. 德 | dé — Đức\n4. 俄 | é — Nga\n5. 法 | fǎ — Pháp\n6. 韩国 | Hánguó — Hàn Quốc\n7. 日 | rì — Nhật\n8. 北京 | Běijīng — Bắc Kinh\n9. 对 | duì — Đối\n10. 明天 | míngtiān — Minh thiên\n11. 见 | jiàn — Kiến\n12. 去 | qù — Khứ\n13. 邮局 | yóujú — Bưu cục\n14. 寄 | jì — Ký\n15. 信 | xìn — Tín"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Từ / Chữ",
+      "Phiên âm & HV"
+     ],
+     "rows": [
+      [
+       "1. 学",
+       ""
+      ],
+      [
+       "2. 英",
+       ""
+      ],
+      [
+       "3. 德",
+       ""
+      ],
+      [
+       "4. 俄",
+       ""
+      ],
+      [
+       "5. 法",
+       ""
+      ],
+      [
+       "6. 韩国",
+       ""
+      ],
+      [
+       "7. 日",
+       ""
+      ],
+      [
+       "8. 北京",
+       ""
+      ],
+      [
+       "9. 对",
+       ""
+      ],
+      [
+       "10. 明天",
+       ""
+      ],
+      [
+       "11. 见",
+       ""
+      ],
+      [
+       "12. 去",
+       ""
+      ],
+      [
+       "13. 邮局",
+       ""
+      ],
+      [
+       "14. 寄",
+       ""
+      ],
+      [
+       "15. 信",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 学 · xué — Học"
+      },
+      {
+       "ans": "2. 英 · yīng — Anh"
+      },
+      {
+       "ans": "3. 德 · dé — Đức"
+      },
+      {
+       "ans": "4. 俄 · é — Nga"
+      },
+      {
+       "ans": "5. 法 · fǎ — Pháp"
+      },
+      {
+       "ans": "6. 韩国 · Hánguó — Hàn Quốc"
+      },
+      {
+       "ans": "7. 日 · rì — Nhật"
+      },
+      {
+       "ans": "8. 北京 · Běijīng — Bắc Kinh"
+      },
+      {
+       "ans": "9. 对 · duì — Đối"
+      },
+      {
+       "ans": "10. 明天 · míngtiān — Minh thiên"
+      },
+      {
+       "ans": "11. 见 · jiàn — Kiến"
+      },
+      {
+       "ans": "12. 去 · qù — Khứ"
+      },
+      {
+       "ans": "13. 邮局 · yóujú — Bưu cục"
+      },
+      {
+       "ans": "14. 寄 · jì — Ký"
+      },
+      {
+       "ans": "15. 信 · xìn — Tín"
+      }
+     ]
     }
    ]
   }

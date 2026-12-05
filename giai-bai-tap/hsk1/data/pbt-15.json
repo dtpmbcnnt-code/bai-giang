@@ -62,12 +62,64 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "STT | Số lượng & Danh từ | Chữ Hán (Số từ + Lượng từ + Danh từ) | Phiên âm (Pinyin)\n1 | 205   +   香水 (nước hoa) | …… | ……\n2 | 30   +   词典 (từ điển) | …… | ……\n3 | 13   +   衣服 (quần áo) | …… | ……\n4 | 2   +   老师 (thầy/cô giáo) | …… | ……\n5 | 100   +   苹果 (táo) | …… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Số & Danh từ | Đáp án chuẩn (Số từ + Lượng từ + Danh từ) | Phiên âm & Giải thích lượng từ\n205 + 香水 | 二百零五瓶香水 | èrbǎi líng wǔ píng xiāngshuǐ (瓶 píng: lọ, chai)\n30 + 词典 | 三十本词典 | sānshí běn cídiǎn (本 běn: quyển, cuốn — dùng cho sách vở)\n13 + 衣服 | 十三件衣服 | shísān jiàn yīfu (件 jiàn: chiếc, bộ — dùng cho áo, quần áo)\n2 + 老师 | 两位老师 / 两个老师 | liǎng wèi lǎoshī (位 wèi: vị — biểu thị sự kính trọng; số 2 trước lượng từ dùng 两)\n100 + 苹果 | 一百个苹果 / 一百斤苹果 | yìbǎi gè píngguǒ (个 gè: quả, cái; hoặc 斤 jīn: cân)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "STT",
+      "Số lượng & Danh từ",
+      "Chữ Hán (Số từ + Lượng từ + Danh từ)",
+      "Phiên âm (Pinyin)"
+     ],
+     "rows": [
+      [
+       "1",
+       "205  +  香水 (nước hoa)",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "30  +  词典 (từ điển)",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "13  +  衣服 (quần áo)",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "2  +  老师 (thầy/cô giáo)",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "100  +  苹果 (táo)",
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "205 + 香水 · 二百零五瓶香水 · èrbǎi líng wǔ píng xiāngshuǐ (瓶 píng: lọ, chai)"
+      },
+      {
+       "ans": "30 + 词典 · 三十本词典 · sānshí běn cídiǎn (本 běn: quyển, cuốn — dùng cho sách vở)"
+      },
+      {
+       "ans": "13 + 衣服 · 十三件衣服 · shísān jiàn yīfu (件 jiàn: chiếc, bộ — dùng cho áo, quần áo)"
+      },
+      {
+       "ans": "2 + 老师 · 两位老师 / 两个老师 · liǎng wèi lǎoshī (位 wèi: vị — biểu thị sự kính trọng; số 2 trước lượng từ dùng 两)"
+      },
+      {
+       "ans": "100 + 苹果 · 一百个苹果 / 一百斤苹果 · yìbǎi gè píngguǒ (个 gè: quả, cái; hoặc 斤 jīn: cân)"
+      }
+     ]
     }
    ]
   },
@@ -237,12 +289,82 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "STT | Từ / Chữ Hán | Âm Hán Việt\n1 | 公司 | ……\n2 | 职员 | ……\n3 | 照片 | ……\n4 | 家 | ……\n5 | 经理 | ……\n6 | 秘书 | ……\n7 | 大概 | ……\n8 | 万 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Từ / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 公司 | gōngsī — Công ty\n2. 职员 | zhíyuán — Chức viên (nhân viên)\n3. 照片 | zhàopiàn — Chiếu phiến (bức ảnh)\n4. 家 | jiā — Gia (nhà / lượng từ công ty)\n5. 经理 | jīnglǐ — Kinh lý (giám đốc)\n6. 秘书 | mìshū — Bí thư (thư ký)\n7. 大概 | dàgài — Đại khái (khoảng chừng)\n8. 万 | wàn — Vạn (mười nghìn)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "STT",
+      "Từ / Chữ Hán",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1",
+       "公司",
+       ""
+      ],
+      [
+       "2",
+       "职员",
+       ""
+      ],
+      [
+       "3",
+       "照片",
+       ""
+      ],
+      [
+       "4",
+       "家",
+       ""
+      ],
+      [
+       "5",
+       "经理",
+       ""
+      ],
+      [
+       "6",
+       "秘书",
+       ""
+      ],
+      [
+       "7",
+       "大概",
+       ""
+      ],
+      [
+       "8",
+       "万",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 公司 · gōngsī — Công ty"
+      },
+      {
+       "ans": "2. 职员 · zhíyuán — Chức viên (nhân viên)"
+      },
+      {
+       "ans": "3. 照片 · zhàopiàn — Chiếu phiến (bức ảnh)"
+      },
+      {
+       "ans": "4. 家 · jiā — Gia (nhà / lượng từ công ty)"
+      },
+      {
+       "ans": "5. 经理 · jīnglǐ — Kinh lý (giám đốc)"
+      },
+      {
+       "ans": "6. 秘书 · mìshū — Bí thư (thư ký)"
+      },
+      {
+       "ans": "7. 大概 · dàgài — Đại khái (khoảng chừng)"
+      },
+      {
+       "ans": "8. 万 · wàn — Vạn (mười nghìn)"
+      }
+     ]
     }
    ]
   }

@@ -53,12 +53,34 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Cho các vận mẫu:   iou   u   uei   üan   ü   ün   uen\nNhóm thanh mẫu | Vận mẫu kết hợp được | Ví dụ âm tiết minh họa\nz, c, s | …… | ……\nj, q, x | …… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Nhóm thanh mẫu | Vận mẫu kết hợp được | Giải thích & Ví dụ minh họa\nz, c, s | u, uei, uen | Nhóm âm đầu lưỡi trước kết hợp với nhóm vận mẫu mở đầu bằng 'u' (hợp khẩu hô); KHÔNG kết hợp với iou, ü, üan, ün: / • z + u → zū (thuê), c + u → cū (thô), s + u → sū (tô) / • z + uei → zuì (nhất), c + uei → cuī (thúc), s + uei → suì (tuổi) / • z + uen → zūn (tôn), c + uen → cūn (thôn), s + uen → sūn (tôn)\nj, q, x | iou, ü, üan, ün | Nhóm âm mặt lưỡi chỉ kết hợp với nhóm vận mẫu mở đầu bằng 'i' hoặc 'ü' (tề xỉ hô & toát khẩu hô), KHÔNG kết hợp với 'u': / • j/q/x + iou → jiǔ (chín), qiū (thu), xiū (nghỉ) / • j/q/x + ü → jú (cục), qù (đi), xū (cần) / • j/q/x + üan → juān (quyên), quán (toàn), xuǎn (chọn) / • j/q/x + ün → jūn (quân), qún (quần/nhóm), xùn (huấn)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "Cho các vận mẫu:   iou   u   uei   üan   ü   ün   uen",
+     "head": [
+      "Nhóm thanh mẫu",
+      "Vận mẫu kết hợp được",
+      "Ví dụ âm tiết minh họa"
+     ],
+     "rows": [
+      [
+       "z, c, s",
+       "",
+       ""
+      ],
+      [
+       "j, q, x",
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "z, c, s · u, uei, uen · Nhóm âm đầu lưỡi trước kết hợp với nhóm vận mẫu mở đầu bằng 'u' (hợp khẩu hô); KHÔNG kết hợp với iou, ü, üan, ün:\n• z + u → zū (thuê), c + u → cū (thô), s + u → sū (tô)\n• z + uei → zuì (nhất), c + uei → cuī (thúc), s + uei → suì (tuổi)\n• z + uen → zūn (tôn), c + uen → cūn (thôn), s + uen → sūn (tôn)"
+      },
+      {
+       "ans": "j, q, x · iou, ü, üan, ün · Nhóm âm mặt lưỡi chỉ kết hợp với nhóm vận mẫu mở đầu bằng 'i' hoặc 'ü' (tề xỉ hô & toát khẩu hô), KHÔNG kết hợp với 'u':\n• j/q/x + iou → jiǔ (chín), qiū (thu), xiū (nghỉ)\n• j/q/x + ü → jú (cục), qù (đi), xū (cần)\n• j/q/x + üan → juān (quyên), quán (toàn), xuǎn (chọn)\n• j/q/x + ün → jūn (quân), qún (quần/nhóm), xùn (huấn)"
+      }
+     ]
     }
    ]
   },
@@ -69,12 +91,66 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Khuôn âm tiết | Thanh điệu | Âm tiết hoàn chỉnh\ntian | 1 | ……\nzuo | 2 | ……\nliu | 4 | ……\nhui | 2 | ……\ndui bu qi | 4 - 0 - 3 | ……\nmei guan xi | 2 - 1 - 0 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Khuôn âm tiết | Thanh điệu | Đáp án đúng | Giải thích vị trí đặt dấu thanh\ntian | 1 | tiān | Có 'a' thì dấu thanh luôn đặt trên nguyên âm 'a' (ưu tiên số 1).\nzuo | 2 | zuó | Không có 'a', có 'o' thì đặt dấu thanh trên 'o' (ưu tiên số 2).\nliu | 4 | liù | Vận mẫu tỉnh lược '-iu': dấu thanh luôn đặt trên nguyên âm đứng sau ('u').\nhui | 2 | huí | Vận mẫu tỉnh lược '-ui': dấu thanh luôn đặt trên nguyên âm đứng sau ('i').\ndui bu qi | 4 - 0 - 3 | duìbuqǐ | Dấu thanh 4 đặt trên 'i' của 'dui'; 'bu' thanh nhẹ (0) không đánh dấu; 'qǐ' thanh 3.\nmei guan xi | 2 - 1 - 0 | méi guānxi | 'méi' đặt trên 'e'; 'guān' đặt trên 'a'; 'xi' thanh nhẹ (0) không đánh dấu."
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Khuôn âm tiết",
+      "Thanh điệu",
+      "Âm tiết hoàn chỉnh"
+     ],
+     "rows": [
+      [
+       "tian",
+       "1",
+       ""
+      ],
+      [
+       "zuo",
+       "2",
+       ""
+      ],
+      [
+       "liu",
+       "4",
+       ""
+      ],
+      [
+       "hui",
+       "2",
+       ""
+      ],
+      [
+       "dui bu qi",
+       "4 - 0 - 3",
+       ""
+      ],
+      [
+       "mei guan xi",
+       "2 - 1 - 0",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "tian · tiān · Có 'a' thì dấu thanh luôn đặt trên nguyên âm 'a' (ưu tiên số 1)."
+      },
+      {
+       "ans": "zuo · zuó · Không có 'a', có 'o' thì đặt dấu thanh trên 'o' (ưu tiên số 2)."
+      },
+      {
+       "ans": "liu · liù · Vận mẫu tỉnh lược '-iu': dấu thanh luôn đặt trên nguyên âm đứng sau ('u')."
+      },
+      {
+       "ans": "hui · huí · Vận mẫu tỉnh lược '-ui': dấu thanh luôn đặt trên nguyên âm đứng sau ('i')."
+      },
+      {
+       "ans": "dui bu qi · 4 - 0 - 3 · duìbuqǐ · Dấu thanh 4 đặt trên 'i' của 'dui'; 'bu' thanh nhẹ (0) không đánh dấu; 'qǐ' thanh 3."
+      },
+      {
+       "ans": "mei guan xi · 2 - 1 - 0 · méi guānxi · 'méi' đặt trên 'e'; 'guān' đặt trên 'a'; 'xi' thanh nhẹ (0) không đánh dấu."
+      }
+     ]
     }
    ]
   },
@@ -193,12 +269,59 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 回 | ……\n2. 校 | ……\n3. 再 | ……\n4. 关系 | ……\n5. 安 | ……\n6. 门 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "STT | Từ / Chữ Hán | Phiên âm (Pinyin) | Âm Hán Việt & Nghĩa\n1 | 回 | huí | Hồi (về, quay về)\n2 | 校 | xiào | Hiệu (trường học — trong 学校)\n3 | 再 | zài | Tái (lại, nữa — trong 再见)\n4 | 关系 | guānxi | Quan hệ (trong 没关系: không sao)\n5 | 安 | ān | An (bình an — trong 天安门)\n6 | 门 | mén | Môn (cửa, cổng)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Từ / Chữ Hán",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1. 回",
+       ""
+      ],
+      [
+       "2. 校",
+       ""
+      ],
+      [
+       "3. 再",
+       ""
+      ],
+      [
+       "4. 关系",
+       ""
+      ],
+      [
+       "5. 安",
+       ""
+      ],
+      [
+       "6. 门",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "回 · huí · Hồi (về, quay về)"
+      },
+      {
+       "ans": "校 · xiào · Hiệu (trường học — trong 学校)"
+      },
+      {
+       "ans": "再 · zài · Tái (lại, nữa — trong 再见)"
+      },
+      {
+       "ans": "关系 · guānxi · Quan hệ (trong 没关系: không sao)"
+      },
+      {
+       "ans": "安 · ān · An (bình an — trong 天安门)"
+      },
+      {
+       "ans": "门 · mén · Môn (cửa, cổng)"
+      }
+     ]
     }
    ]
   }

@@ -71,12 +71,73 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "汉字 (Chữ Hán) | 拼音 (Phiên âm) | 越南语的意思 (Nghĩa tiếng Việt)\n1. 身体 | a. lǎoshī | A. thầy giáo\n2. 老师 | b. gōngzuò | B. tạm biệt\n3. 哥哥 | c. zàijiàn | C. anh trai\n4. 进 | d. shēntǐ | D. vào\n5. 工作 | e. jìn | E. sức khỏe\n6. 再见 | f. gēge | F. công việc",
-     "imgs": [],
-     "ref": {
-      "ans": "• 1. 身体   —   d. shēntǐ   —   E. sức khỏe\n• 2. 老师   —   a. lǎoshī   —   A. thầy giáo\n• 3. 哥哥   —   f. gēge   —   C. anh trai\n• 4. 进   —   e. jìn   —   D. vào\n• 5. 工作   —   b. gōngzuò   —   F. công việc\n• 6. 再见   —   c. zàijiàn —   B. tạm biệt"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "汉字 (Chữ Hán)",
+      "拼音 (Phiên âm)",
+      "越南语的意思 (Nghĩa tiếng Việt)",
+      "Em nối (vd: d – E)"
+     ],
+     "rows": [
+      [
+       "1. 身体",
+       "a. lǎoshī",
+       "A. thầy giáo",
+       ""
+      ],
+      [
+       "2. 老师",
+       "b. gōngzuò",
+       "B. tạm biệt",
+       ""
+      ],
+      [
+       "3. 哥哥",
+       "c. zàijiàn",
+       "C. anh trai",
+       ""
+      ],
+      [
+       "4. 进",
+       "d. shēntǐ",
+       "D. vào",
+       ""
+      ],
+      [
+       "5. 工作",
+       "e. jìn",
+       "E. sức khỏe",
+       ""
+      ],
+      [
+       "6. 再见",
+       "f. gēge",
+       "F. công việc",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 身体  —  d. shēntǐ  —  E. sức khỏe"
+      },
+      {
+       "ans": "2. 老师  —  a. lǎoshī  —  A. thầy giáo"
+      },
+      {
+       "ans": "3. 哥哥  —  f. gēge    —  C. anh trai"
+      },
+      {
+       "ans": "4. 进    —  e. jìn     —  D. vào"
+      },
+      {
+       "ans": "5. 工作  —  b. gōngzuò  —  F. công việc"
+      },
+      {
+       "ans": "6. 再见  —  c. zàijiàn —  B. tạm biệt"
+      }
+     ]
     }
    ]
   },
@@ -223,12 +284,73 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 请 | ……\n2. 进 | ……\n3. 坐 | ……\n4. 谢 | ……\n5. 客气 | ……\n6. 工作 | ……\n7. 身体 | ……\n8. 王 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 请 | qǐng — Thỉnh (mời)\n2. 进 | jìn — Tiến (vào)\n3. 坐 | zuò — Tọa (ngồi)\n4. 谢 | xiè — Tạ (cảm ơn)\n5. 客气 | kèqi — Khách khí (khách sáo)\n6. 工作 | gōngzuò — Công tác (công việc)\n7. 身体 | shēntǐ — Thân thể (sức khỏe)\n8. 王 | Wáng — Vương (họ Vương)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Từ / Chữ Hán",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1. 请",
+       ""
+      ],
+      [
+       "2. 进",
+       ""
+      ],
+      [
+       "3. 坐",
+       ""
+      ],
+      [
+       "4. 谢",
+       ""
+      ],
+      [
+       "5. 客气",
+       ""
+      ],
+      [
+       "6. 工作",
+       ""
+      ],
+      [
+       "7. 身体",
+       ""
+      ],
+      [
+       "8. 王",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 请 · qǐng — Thỉnh (mời)"
+      },
+      {
+       "ans": "2. 进 · jìn — Tiến (vào)"
+      },
+      {
+       "ans": "3. 坐 · zuò — Tọa (ngồi)"
+      },
+      {
+       "ans": "4. 谢 · xiè — Tạ (cảm ơn)"
+      },
+      {
+       "ans": "5. 客气 · kèqi — Khách khí (khách sáo)"
+      },
+      {
+       "ans": "6. 工作 · gōngzuò — Công tác (công việc)"
+      },
+      {
+       "ans": "7. 身体 · shēntǐ — Thân thể (sức khỏe)"
+      },
+      {
+       "ans": "8. 王 · Wáng — Vương (họ Vương)"
+      }
+     ]
     }
    ]
   }

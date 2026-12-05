@@ -326,12 +326,59 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 在 | ……\n2. 家 | ……\n3. 楼 | ……\n4. 房间 | ……\n5. 知道 | ……\n6. 电话 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 在 | zài — Tại (ở, đang ở)\n2. 家 | jiā — Gia (nhà, gia đình)\n3. 楼 | lóu — Lâu (tầng, tòa nhà)\n4. 房间 | fángjiān — Phòng gian (căn phòng)\n5. 知道 | zhīdào — Tri đạo (biết)\n6. 电话 | diànhuà — Điện thoại"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Từ / Chữ Hán",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1. 在",
+       ""
+      ],
+      [
+       "2. 家",
+       ""
+      ],
+      [
+       "3. 楼",
+       ""
+      ],
+      [
+       "4. 房间",
+       ""
+      ],
+      [
+       "5. 知道",
+       ""
+      ],
+      [
+       "6. 电话",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 在 · zài — Tại (ở, đang ở)"
+      },
+      {
+       "ans": "2. 家 · jiā — Gia (nhà, gia đình)"
+      },
+      {
+       "ans": "3. 楼 · lóu — Lâu (tầng, tòa nhà)"
+      },
+      {
+       "ans": "4. 房间 · fángjiān — Phòng gian (căn phòng)"
+      },
+      {
+       "ans": "5. 知道 · zhīdào — Tri đạo (biết)"
+      },
+      {
+       "ans": "6. 电话 · diànhuà — Điện thoại"
+      }
+     ]
     }
    ]
   }

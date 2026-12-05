@@ -284,12 +284,45 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 水果 | ……\n2. 多少 | ……\n3. 别的 | ……\n4. 一共 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 水果 | shuǐguǒ — Thủy quả (hoa quả)\n2. 多少 | duōshao — Đa thiểu (bao nhiêu)\n3. 别的 | biéde — Biệt đích (cái khác)\n4. 一共 | yígòng — Nhất cộng (tổng cộng)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "Từ / Chữ Hán",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1. 水果",
+       ""
+      ],
+      [
+       "2. 多少",
+       ""
+      ],
+      [
+       "3. 别的",
+       ""
+      ],
+      [
+       "4. 一共",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "1. 水果 · shuǐguǒ — Thủy quả (hoa quả)"
+      },
+      {
+       "ans": "2. 多少 · duōshao — Đa thiểu (bao nhiêu)"
+      },
+      {
+       "ans": "3. 别的 · biéde — Biệt đích (cái khác)"
+      },
+      {
+       "ans": "4. 一共 · yígòng — Nhất cộng (tổng cộng)"
+      }
+     ]
     }
    ]
   }

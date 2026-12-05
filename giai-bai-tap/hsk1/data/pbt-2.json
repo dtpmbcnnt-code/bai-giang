@@ -9,12 +9,73 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "STT | Bộ thủ | Tên bộ thủ | Chữ Hán chứa bộ đó\n1 | 忄 | …… | ……\n2 | 冂 / 冖 | …… | ……\n3 | 彳 | …… | ……\n4 | 氵 | …… | ……\n5 | 讠 | …… | ……\n6 | 田 | …… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "STT | Bộ thủ | Tên gọi | Chữ Hán chứa bộ (Gợi ý Bài 2)\n1 | 忄 | Bộ Tâm đứng | 忙 (máng - bận), 怕 (pà - sợ), 快 (kuài - nhanh)\n2 | 冂 / 冖 | Bộ Quynh / Bộ Mịch | Bộ 冂: 同 (tóng - cùng), 周 (zhōu - chu) / Bộ 冖: 写 (xiě - viết), 军 (jūn - quân)\n3 | 彳 | Bộ Xích (Nhân đôi) | 很 (hěn - rất), 行 (xíng - được/đi), 得 (dé - được)\n4 | 氵 | Bộ Chấm thủy | 汉 (hàn - Hán), 河 (hé - sông), 海 (hǎi - biển)\n5 | 讠 | Bộ Ngôn | 语 (yǔ - ngữ), 说 (shuō - nói), 请 (qǐng - mời)\n6 | 田 | Bộ Điền | 男 (nán - nam), 思 (sī - nhớ), 留 (liú - lưu lại)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "STT",
+      "Bộ thủ",
+      "Tên bộ thủ",
+      "Chữ Hán chứa bộ đó"
+     ],
+     "rows": [
+      [
+       "1",
+       "忄",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "冂 / 冖",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "彳",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "氵",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "讠",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "田",
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "忄 · Bộ Tâm đứng · 忙 (máng - bận), 怕 (pà - sợ), 快 (kuài - nhanh)"
+      },
+      {
+       "ans": "冂 / 冖 · Bộ Quynh / Bộ Mịch · Bộ 冂: 同 (tóng - cùng), 周 (zhōu - chu)\nBộ 冖: 写 (xiě - viết), 军 (jūn - quân)"
+      },
+      {
+       "ans": "彳 · Bộ Xích (Nhân đôi) · 很 (hěn - rất), 行 (xíng - được/đi), 得 (dé - được)"
+      },
+      {
+       "ans": "氵 · Bộ Chấm thủy · 汉 (hàn - Hán), 河 (hé - sông), 海 (hǎi - biển)"
+      },
+      {
+       "ans": "讠 · Bộ Ngôn · 语 (yǔ - ngữ), 说 (shuō - nói), 请 (qǐng - mời)"
+      },
+      {
+       "ans": "田 · Bộ Điền · 男 (nán - nam), 思 (sī - nhớ), 留 (liú - lưu lại)"
+      }
+     ]
     }
    ]
   },
@@ -117,12 +178,50 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "汉字 (Chữ Hán) | 拼音 (Phiên âm) | 越南语的意思 (Nghĩa tiếng Việt)\n…… | máng | ……\n…… | Hànyǔ | ……\n…… | mèimei | ……\n…… | hěn | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "汉字 (Chữ Hán) | 拼音 (Phiên âm) | 越南语的意思 (Nghĩa tiếng Việt)\n忙 | máng | Bận, bận rộn\n汉语 | Hànyǔ | Tiếng Hán, tiếng Trung\n妹妹 | mèimei | Em gái\n很 | hěn | Rất"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "汉字 (Chữ Hán)",
+      "拼音 (Phiên âm)",
+      "越南语的意思 (Nghĩa tiếng Việt)"
+     ],
+     "rows": [
+      [
+       "",
+       "máng",
+       ""
+      ],
+      [
+       "",
+       "Hànyǔ",
+       ""
+      ],
+      [
+       "",
+       "mèimei",
+       ""
+      ],
+      [
+       "",
+       "hěn",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "忙 · máng · Bận, bận rộn"
+      },
+      {
+       "ans": "汉语 · Hànyǔ · Tiếng Hán, tiếng Trung"
+      },
+      {
+       "ans": "妹妹 · mèimei · Em gái"
+      },
+      {
+       "ans": "很 · hěn · Rất"
+      }
+     ]
     }
    ]
   },
@@ -231,12 +330,64 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "STT | Từ / Chữ Hán | Phiên âm (Pinyin) | Âm Hán Việt\n1 | 汉语 | …… | ……\n2 | 难 | …… | ……\n3 | 哥哥 | …… | ……\n4 | 弟弟 | …… | ……\n5 | 妹妹 | …… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "STT | Từ / Chữ Hán | Phiên âm (Pinyin) | Âm Hán Việt\n1 | 汉语 | Hànyǔ | Hán ngữ\n2 | 难 | nán | Nan\n3 | 哥哥 | gēge | Ca ca\n4 | 弟弟 | dìdi | Đệ đệ\n5 | 妹妹 | mèimei | Muội muội"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "STT",
+      "Từ / Chữ Hán",
+      "Phiên âm (Pinyin)",
+      "Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1",
+       "汉语",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "难",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "哥哥",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "弟弟",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "妹妹",
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "汉语 · Hànyǔ · Hán ngữ"
+      },
+      {
+       "ans": "难 · nán · Nan"
+      },
+      {
+       "ans": "哥哥 · gēge · Ca ca"
+      },
+      {
+       "ans": "弟弟 · dìdi · Đệ đệ"
+      },
+      {
+       "ans": "妹妹 · mèimei · Muội muội"
+      }
+     ]
     }
    ]
   }

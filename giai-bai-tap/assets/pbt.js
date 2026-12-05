@@ -237,6 +237,7 @@
   }
   // Bảng như bản Word (phiếu 21 bài 四): dòng mẫu điền sẵn, các dòng khác có ô điền ở cột cuối
   function tableItem(it, id) {
+    if (it.grid) return gridTable(it, id);
     const refs = [].concat(it.ref).filter(Boolean);
     let k = 0;
     const tb = h('table', { class: 'ptable' }, h('tr', {}, it.head.map(c => h('th', {}, c))),
@@ -250,6 +251,27 @@
         return h('tr', {}, cells, td);
       }));
     return h('div', { class: 'ptable-wrap' }, tb);
+  }
+
+  // Bảng HSK1: mọi ô trống là ô điền; sau khi nộp, đáp án hiện ở dòng ngay dưới (hoặc dưới bảng)
+  function gridTable(it, id) {
+    const refs = [].concat(it.ref).filter(Boolean);
+    const perRow = refs.length === it.rows.length;
+    let k = 0;
+    const tb = h('table', { class: 'ptable gtab' }, h('tr', {}, it.head.map(c => h('th', {}, c))));
+    it.rows.forEach((r, ri) => {
+      const tr = h('tr', {}, r.map(c => c ? h('td', {}, c.split('\n').flatMap((x, i) => i ? [h('br'), x] : [x]))
+        : h('td', { class: 'inl-unit' }, blankInput(id, k++))));
+      tb.append(tr);
+      if (perRow) {
+        const ans = h('tr', { class: 'ansrow', style: 'display:none' }, h('td', { colspan: r.length }, refEl(refs[ri], true)));
+        showers.push(() => ans.style.display = '');
+        tb.append(ans);
+      }
+    });
+    const wrap = h('div', {}, it.q ? h('div', { class: 'intro' }, rich(it.q)) : null, h('div', { class: 'ptable-wrap' }, tb));
+    if (!perRow) { const box = h('div'); showers.push(() => box.replaceChildren(...refs.map(r => refEl(r, true)))); wrap.append(box); }
+    return wrap;
   }
 
   function refEl(r, isText) {

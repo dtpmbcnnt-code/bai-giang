@@ -92,12 +92,64 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "STT | Chữ Hán / Bộ thủ | Tên bộ thủ / Âm Hán Việt | Số nét\n1 | 大 | …… | ……\n2 | 不 | …… | ……\n3 | 女 | …… | ……\n4 | 子 | …… | ……\n5 | 亻 | …… | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "STT | Chữ / Bộ | Tên bộ thủ / Âm Hán Việt | Số nét & Thứ tự nét viết (Bút thuận)\n1 | 大 | Bộ Đại (chữ Đại) | 3 nét: Ngang (一) → Phẩy (丿) → Mác (㇏)\n2 | 不 | Chữ Bất (bộ Nhất 一) | 4 nét: Ngang (一) → Phẩy (丿) → Sổ (丨) → Chấm (丶)\n3 | 女 | Bộ Nữ (chữ Nữ) | 3 nét: Phẩy chấm (𡿨) → Phẩy (丿) → Ngang (一)\n4 | 子 | Bộ Tử (chữ Tử) | 3 nét: Ngang gập (乛) → Sổ cong móc (亅) → Ngang (一)\n5 | 亻 | Bộ Nhân đứng | 2 nét: Phẩy (丿) → Sổ (丨)"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "STT",
+      "Chữ Hán / Bộ thủ",
+      "Tên bộ thủ / Âm Hán Việt",
+      "Số nét"
+     ],
+     "rows": [
+      [
+       "1",
+       "大",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "不",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "女",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "子",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "亻",
+       "",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "大 · Bộ Đại (chữ Đại) · 3 nét: Ngang (一) → Phẩy (丿) → Mác (㇏)"
+      },
+      {
+       "ans": "不 · Chữ Bất (bộ Nhất 一) · 4 nét: Ngang (一) → Phẩy (丿) → Sổ (丨) → Chấm (丶)"
+      },
+      {
+       "ans": "女 · Bộ Nữ (chữ Nữ) · 3 nét: Phẩy chấm (𡿨) → Phẩy (丿) → Ngang (一)"
+      },
+      {
+       "ans": "子 · Bộ Tử (chữ Tử) · 3 nét: Ngang gập (乛) → Sổ cong móc (亅) → Ngang (一)"
+      },
+      {
+       "ans": "亻 · Bộ Nhân đứng · 2 nét: Phẩy (丿) → Sổ (丨)"
+      }
+     ]
     }
    ]
   },
@@ -124,12 +176,73 @@
    "notes": [],
    "items": [
     {
-     "kind": "text",
-     "q": "STT / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 你 | ……\n2. 好 | ……\n3. 五 | ……\n4. 不 | ……\n5. 口 | ……\n6. 白 | ……\n7. 女 | ……\n8. 马 | ……",
-     "imgs": [],
-     "ref": {
-      "ans": "STT | Chữ Hán | Phiên âm (Pinyin) | Âm Hán Việt | Nghĩa tiếng Việt\n1 | 你 | nǐ | Nhĩ | Bạn, anh, chị, cậu\n2 | 好 | hǎo | Hảo | Tốt, khỏe, đẹp\n3 | 五 | wǔ | Ngũ | Số 5\n4 | 不 | bù | Bất | Không\n5 | 口 | kǒu | Khẩu | Miệng, nhân khẩu\n6 | 白 | bái | Bạch | Màu trắng\n7 | 女 | nǚ | Nữ | Nữ giới, phụ nữ\n8 | 马 | mǎ | Mã | Con ngựa"
-     }
+     "kind": "table",
+     "grid": true,
+     "q": "",
+     "head": [
+      "STT / Chữ Hán",
+      "Phiên âm & Âm Hán Việt"
+     ],
+     "rows": [
+      [
+       "1. 你",
+       ""
+      ],
+      [
+       "2. 好",
+       ""
+      ],
+      [
+       "3. 五",
+       ""
+      ],
+      [
+       "4. 不",
+       ""
+      ],
+      [
+       "5. 口",
+       ""
+      ],
+      [
+       "6. 白",
+       ""
+      ],
+      [
+       "7. 女",
+       ""
+      ],
+      [
+       "8. 马",
+       ""
+      ]
+     ],
+     "ref": [
+      {
+       "ans": "你 · nǐ · Nhĩ · Bạn, anh, chị, cậu"
+      },
+      {
+       "ans": "好 · hǎo · Hảo · Tốt, khỏe, đẹp"
+      },
+      {
+       "ans": "五 · wǔ · Ngũ · Số 5"
+      },
+      {
+       "ans": "不 · bù · Bất · Không"
+      },
+      {
+       "ans": "口 · kǒu · Khẩu · Miệng, nhân khẩu"
+      },
+      {
+       "ans": "白 · bái · Bạch · Màu trắng"
+      },
+      {
+       "ans": "女 · nǚ · Nữ · Nữ giới, phụ nữ"
+      },
+      {
+       "ans": "马 · mǎ · Mã · Con ngựa"
+      }
+     ]
     }
    ]
   }
