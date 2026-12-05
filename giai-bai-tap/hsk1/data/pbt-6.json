@@ -1,0 +1,304 @@
+{
+ "so": 6,
+ "topic": "Bài 6",
+ "sections": [
+  {
+   "zh": "填空",
+   "vi": "Điền vào chỗ trống trong bảng dưới đây",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Thanh mẫu | Vận mẫu | Thanh điệu | Âm tiết\ns | uei | 1 | ……\nj | ün | 1 | ……\nd | uan | 3 | ……\nz | uen | 1 | ……\n— (không có) | ueng | 1 | ……\nx | üan | 3 | ……\nch | uen | 1 | ……\nj | iou | 4 | ……\nl | ü | 4 | ……\nsh | uei | 2 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Thanh mẫu + Vận mẫu | Thanh điệu | Âm tiết đúng | Giải thích quy tắc\ns + uei | 1 | suī | Vận mẫu 'uei' ghép với thanh mẫu bỏ 'e' thành '-ui' (đề gốc ghi 'sūi' là sai vị trí dấu thanh — dấu thanh phải đặt trên 'i').\nj + ün | 1 | jūn | Vận mẫu 'ün' đi sau 'j' bỏ hai chấm trên đầu.\nd + uan | 3 | duǎn | Ưu tiên đánh dấu thanh trên nguyên âm 'a'.\nz + uen | 1 | zūn | Vận mẫu 'uen' ghép với thanh mẫu bỏ 'e' thành '-un'.\n— + ueng | 1 | wēng | Vận mẫu 'ueng' đứng độc lập thành âm tiết viết là 'weng'.\nx + üan | 3 | xuǎn | 'üan' đi sau 'x' bỏ hai chấm trên đầu, đánh thanh trên 'a'.\nch + uen | 1 | chūn | 'uen' ghép với thanh mẫu bỏ 'e' thành '-un'.\nj + iou | 4 | jiù | 'iou' ghép với thanh mẫu bỏ 'o' thành '-iu', đánh thanh trên 'u'.\nl + ü | 4 | lǜ | 'ü' đi sau 'l' bắt buộc giữ nguyên hai chấm trên đầu.\nsh + uei | 2 | shuí | 'uei' ghép với thanh mẫu bỏ 'e' thành '-ui', đánh thanh trên 'i'."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "将下列拼音分成两组",
+   "vi": "Sắp xếp các âm tiết sau thành 2 nhóm căn cứ vào cách đọc khác nhau của chữ cái “u”",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Cho các âm tiết:   duan   ju   wu   quan   guan   xin   wa   yuan   chuai   kun   gu   yun   zu   que   yue   suan   shuo\nNhóm 1: Đọc là /u/ | Nhóm 2: Đọc là /ü/\n…… | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "• Nhóm 1 — Đọc là /u/: duan, wu, guan, wa, chuai, kun, gu, zu, suan, shuo (Các âm tiết mở đầu bằng w hoặc thanh mẫu không phải j, q, x, y).\n• Nhóm 2 — Đọc là /ü/: ju, quan, yuan, yun, que, yue (Tất cả 'u' đi sau j, q, x, y thực chất đều là 'ü' bỏ hai chấm).\n• Ngoại lệ (Không chứa chữ 'u'): xin (âm tiết này chỉ chứa nguyên âm 'i', không thuộc cả hai nhóm trên)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "根据划线部分用疑问代词提问",
+   "vi": "Dùng đại từ nghi vấn đặt câu hỏi cho từ gạch chân",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "这是⟦我朋友的⟧英文杂志。",
+     "imgs": [],
+     "ref": {
+      "ans": "这是谁的英文杂志？ (Đây là tạp chí tiếng Anh của ai?)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "我弟弟明天去⟦天安门⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "我弟弟明天去哪儿？ (Em trai tôi ngày mai đi đâu?)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "今天⟦星期二⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "今天星期几？ (Hôm nay thứ mấy?)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "那是⟦中文书⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "那是什么？ (Kia là cái gì?)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "这是⟦王老师⟧的信。",
+     "imgs": [],
+     "ref": {
+      "ans": "这是谁的信？ (Đây là thư của ai?)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "我叫⟦张东⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "你叫什么名字？ (Bạn tên là gì?)"
+     }
+    },
+    {
+     "n": 7,
+     "kind": "text",
+     "q": "我的老师是⟦越南⟧人。",
+     "imgs": [],
+     "ref": {
+      "ans": "你的老师是哪国人？ (Thầy/cô giáo của bạn là người nước nào?)"
+     }
+    },
+    {
+     "n": 8,
+     "kind": "text",
+     "q": "这是⟦我的信⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "这是什么？ (Đây là cái gì?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "完成会话",
+   "vi": "Hoàn thành hội thoại — mỗi ô trống điền 1 chữ Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "玛丽：您 [   ] [   ] ？   王同学：我姓王。你 [   ] [   ] 名字？\n玛丽：我叫玛丽。   王同学：你是 [   ] [   ] 人？   玛丽：我是美国人。",
+     "imgs": [],
+     "ref": {
+      "ans": "玛丽：您贵姓？   王同学：我姓王。你叫什么名字？\n   玛丽：我叫玛丽。   王同学：你是哪国人？   玛丽：我是美国人。"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "王老师：你 [   ] [   ] ？   麦克：我叫麦克。\n王老师：你学习 [   ] [   ] [   ] ？   麦克：是，我学习汉语。\n王老师：汉语 [   ] [   ] [   ] ？   麦克：[   ] [   ] 很难，[   ] [   ] 不太难。",
+     "imgs": [],
+     "ref": {
+      "ans": "王老师：你叫什么？   麦克：我叫麦克。\n   王老师：你学习汉语吗？   麦克：是，我学习汉语。\n   王老师：汉语难不难？   麦克：汉字很难，发音不太难。"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "张东：大卫，[   ] [   ] 你的书吗？   大卫：是。\n张东：这是你的词典 [   ] ？   大卫：[   ] [   ] ，这是麦克的词典。\n张东：这 [   ] [   ] [   ] 词典？   大卫：这是汉越词典。",
+     "imgs": [],
+     "ref": {
+      "ans": "张东：大卫，这是你的书吗？   大卫：是。\n   张东：这是你的词典吗？   大卫：不是，这是麦克的词典。\n   张东：这是什么词典？   大卫：这是汉越词典。"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "选择正确的答句",
+   "vi": "Chọn câu trả lời đúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "“您贵姓？”",
+     "options": [
+      "他姓张",
+      "谢谢",
+      "我姓黄",
+      "我学汉语"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "“您贵姓？” → C. 我姓黄 (Hỏi họ một cách kính trọng 'Quý danh của ngài là gì?', trả lời '我姓 + Họ')."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "我姓 ______ 。",
+     "options": [
+      "张",
+      "张东",
+      "小东",
+      "小张"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "我姓 ______ 。 → A. 张 (Sau động từ 姓 chỉ đi với họ một chữ, không đi với cả họ tên 张东)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "“你学习英语吗？”",
+     "options": [
+      "是，我学习汉语",
+      "不，我学习汉语",
+      "英语发音很难",
+      "我不学汉语"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "“你学习英语吗？” → B. 不，我学习汉语 (Phủ định học tiếng Anh và nêu rõ môn học là tiếng Hán)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "“汉语难不难？”",
+     "options": [
+      "法语很难",
+      "我学习汉语",
+      "汉字很难，发音不太难",
+      "我叫麦克"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "“汉语难不难？” → C. 汉字很难，发音不太难 (Trả lời trực tiếp mức độ khó của tiếng Hán)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "“这是张东的中文杂志吗？”",
+     "options": [
+      "不是",
+      "对，张东是",
+      "好，谢谢",
+      "对，这是杂志"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "“这是张东的中文杂志吗？” → A. 不是 (Phủ định cho câu hỏi '这是...吗?' dùng 不是)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Đây là Mike, kia là Mary, họ là bạn của tôi.",
+     "imgs": [],
+     "ref": {
+      "ans": "Đây là Mike, kia là Mary, họ là bạn của tôi.\n   → 这是麦克，那是玛丽，他们是我的朋友。 (Zhè shì Màikè, nà shì Mǎlì, tāmen shì wǒ de péngyou.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "Kia là thầy giáo tiếng Hán của chúng tôi, thầy là người Trung Quốc. Thầy tên là Trương Đông.",
+     "imgs": [],
+     "ref": {
+      "ans": "Kia là thầy giáo tiếng Hán của chúng tôi, thầy là người Trung Quốc. Thầy tên là Trương Đông.\n   → 那是我们的汉语老师，他是中国人。他叫张东。 (Nà shì wǒmen de Hànyǔ lǎoshī, tā shì Zhōngguórén. Tā jiào Zhāng Dōng.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "Điền Phương không phải là người Nhật, anh ấy là người Trung Quốc, anh ấy học tiếng Anh.",
+     "imgs": [],
+     "ref": {
+      "ans": "Điền Phương không phải là người Nhật, anh ấy là người Trung Quốc, anh ấy học tiếng Anh.\n   → 田芳不是日本人，她是中国人，她学习英语。 (Lưu ý: Điền Phương 田芳 là tên nữ trong giáo trình nên dùng 她)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "Cho hỏi chủ nhật ngân hàng có làm việc không?",
+     "imgs": [],
+     "ref": {
+      "ans": "Cho hỏi chủ nhật ngân hàng có làm việc không?\n   → 请问，星期日银行工作吗？ / 请问，星期天银行工作不工作？ (Qǐngwèn, xīngqīrì yínháng gōngzuò ma?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ | Âm Hán Việt | Từ / Chữ | Âm Hán Việt | Từ / Chữ | Âm Hán Việt\n1. 问 | …… | 5. 人 | …… | 9. 的 | ……\n2. 贵姓 | …… | 6. 学习 | …… | 10. 杂志 | ……\n3. 名字 | …… | 7. 发音 | …… | 11. 文 | ……\n4. 美 | …… | 8. 书 | …… | 12. 朋友 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Hán Việt | Từ / Chữ | Hán Việt | Từ / Chữ | Hán Việt\n1. 问 | Vấn (hỏi) | 5. 人 | Nhân (người) | 9. 的 | Đích (của)\n2. 贵姓 | Quý tính (họ) | 6. 学习 | Học tập | 10. 杂志 | Tạp chí\n3. 名字 | Danh tự (tên) | 7. 发音 | Phát âm | 11. 文 | Văn (ngôn ngữ)\n4. 美 | Mỹ (đẹp/nước Mỹ) | 8. 书 | Thư (sách) | 12. 朋友 | Bằng hữu (bạn bè)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 6\n1. Phân biệt 姓 (xìng) và 叫 (jiào): • 姓 + Họ (1 âm tiết): 我姓王 (Tôi họ Vương). Hỏi lịch sự: 您贵姓？ (Quý danh của ngài là gì?).\n• 叫 + Tên / Họ tên: 我叫张东 (Tôi tên là Trương Đông) hoặc 我叫玛丽 (Tôi tên là Mary). Hỏi tên: 你叫什么名字？\n2. Trợ từ kết cấu 的 (de — của): Định ngữ (người/vật sở hữu) + 的 + Trung tâm ngữ (danh từ chính): 我的书 (sách của tôi), 王老师的信 (thư của thầy Vương). Khi trung tâm ngữ chỉ người thân hoặc tổ chức thân thuộc có thể lược bỏ 的: 我爸爸 (bố tôi), 我们学校 (trường chúng tôi).\n3. Đại từ nghi vấn Bài 6: 谁 (shuí/shéi - ai), 谁的 (shuí de - của ai), 哪国人 (nǎ guó rén - người nước nào), 什么 (shénme - cái gì).\n4. Câu hỏi chính phản (V/Adj + 不 + V/Adj): 难不难？ (Khó không?), 工作不工作？ (Làm việc không?), 是不是？ (Phải không?) — lưu ý không dùng thêm 吗 ở cuối câu chính phản."
+ ]
+}

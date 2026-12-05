@@ -1,0 +1,239 @@
+{
+ "so": 5,
+ "topic": "Bài 5",
+ "sections": [
+  {
+   "zh": "请加上部首或偏旁以造成新字",
+   "vi": "Thêm một bộ vào chữ Hán để tạo thành chữ mới",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "去   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "去 + 氵 (chấm thủy) → 法 (fǎ — trong 法语 tiếng Pháp)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "我   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "我 + 亻 (nhân đứng) → 俄 (é — trong 俄语 tiếng Nga)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "那   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "那 + 口 (khẩu) → 哪 (nǎ — trong 哪儿 ở đâu)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "九   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "九 + 亻 (nhân đứng) → 仇 (chóu - thù; hoặc thêm 穴 → 究 jiū trong 研究)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "你   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "你 + 心 (tâm) → 您 (nín — ngài, ông, bà, thầy/cô)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "日   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "日 + 阝 (ấp) → 阳 (hoặc thêm 月 → 明 míng trong 明天 ngày mai; thêm 氵 → 汨; thêm 艹 → 昔)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "用划线连接",
+   "vi": "Nối chữ Hán với phiên âm và nghĩa tiếng Việt tương ứng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "汉字 (Chữ Hán) | 拼音 (Phiên âm) | 越南语的意思 (Nghĩa tiếng Việt)\n1. 身体 | a. lǎoshī | A. thầy giáo\n2. 老师 | b. gōngzuò | B. tạm biệt\n3. 哥哥 | c. zàijiàn | C. anh trai\n4. 进 | d. shēntǐ | D. vào\n5. 工作 | e. jìn | E. sức khỏe\n6. 再见 | f. gēge | F. công việc",
+     "imgs": [],
+     "ref": {
+      "ans": "• 1. 身体   —   d. shēntǐ   —   E. sức khỏe\n• 2. 老师   —   a. lǎoshī   —   A. thầy giáo\n• 3. 哥哥   —   f. gēge   —   C. anh trai\n• 4. 进   —   e. jìn   —   D. vào\n• 5. 工作   —   b. gōngzuò   —   F. công việc\n• 6. 再见   —   c. zàijiàn —   B. tạm biệt"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "选择正确的答句",
+   "vi": "Chọn câu trả lời đúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "“请喝茶！”",
+     "options": [
+      "谢谢",
+      "没关系",
+      "我喝"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "“请喝茶！” → A. 谢谢 (Khi chủ nhà mời uống trà 'Mời uống trà!', khách đáp lời cảm ơn '谢谢')."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "“你喝茶吗？”",
+     "options": [
+      "谢谢，我不喝",
+      "很好",
+      "不对"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "“你喝茶吗？” → A. 谢谢，我不喝 (Câu hỏi có uống trà không, từ chối lịch sự bằng 'Cảm ơn, tôi không uống')."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "“你妈妈身体好吗？”",
+     "options": [
+      "不对",
+      "不客气",
+      "她很好"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "“你妈妈身体好吗？” → C. 她很好 (Hỏi thăm sức khỏe của mẹ, dùng đại từ 她 'bà ấy' + 很好 'rất khỏe')."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "“工作忙吗？”",
+     "options": [
+      "不太好",
+      "不太忙",
+      "没关系"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "“工作忙吗？” → B. 不太忙 (Hỏi công việc bận không, trả lời mức độ bận '不太忙' — không bận lắm)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "“今天星期几？”",
+     "options": [
+      "星期二",
+      "不对",
+      "明天是"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "“今天星期几？” → A. 星期二 (Hỏi 'Hôm nay thứ mấy?', trả lời thứ cụ thể '星期二' — thứ Ba)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Sức khỏe của thầy giáo Vương rất tốt.",
+     "imgs": [],
+     "ref": {
+      "ans": "Sức khỏe của thầy giáo Vương rất tốt.\n   → 王老师身体很好。 (Wáng lǎoshī shēntǐ hěn hǎo.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "Chủ nhật họ không làm việc.",
+     "imgs": [],
+     "ref": {
+      "ans": "Chủ nhật họ không làm việc.\n   → 星期日他们不工作。 / 星期天他们不工作。 (Xīngqīrì tāmen bù gōngzuò.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "— Cảm ơn anh!   — Không có gì.",
+     "imgs": [],
+     "ref": {
+      "ans": "— Cảm ơn anh!   — Không có gì.\n   → — 谢谢！   — 不客气。 (— Xièxie!   — Bú kèqi.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "Đây không phải là trường học, đây là bưu điện.",
+     "imgs": [],
+     "ref": {
+      "ans": "Đây không phải là trường học, đây là bưu điện.\n   → 这不是学校，这是邮局。 (Zhè bú shì xuéxiào, zhè shì yóujú.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "Thầy giáo Vương mời chúng tôi uống trà.",
+     "imgs": [],
+     "ref": {
+      "ans": "Thầy giáo Vương mời chúng tôi uống trà.\n   → 王老师请我们喝茶。 (Wáng lǎoshī qǐng wǒmen hē chá.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 请 | …… | 5. 客气 | ……\n2. 进 | …… | 6. 工作 | ……\n3. 坐 | …… | 7. 身体 | ……\n4. 谢 | …… | 8. 王 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 请 | qǐng — Thỉnh (mời) | 5. 客气 | kèqi — Khách khí (khách sáo)\n2. 进 | jìn — Tiến (vào) | 6. 工作 | gōngzuò — Công tác (công việc)\n3. 坐 | zuò — Tọa (ngồi) | 7. 身体 | shēntǐ — Thân thể (sức khỏe)\n4. 谢 | xiè — Tạ (cảm ơn) | 8. 王 | Wáng — Vương (họ Vương)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 5\n1. Câu chữ 是 (shì): Dùng để phán đoán hoặc giới thiệu sự vật/người: Chủ ngữ + 是 + Tân ngữ (这是学校 - Đây là trường học). Phủ định dùng 不是 (bú shì): 这不是学校 (Đây không phải là trường học).\n2. Câu kiêm ngữ với động từ 请 (qǐng - mời): Cấu trúc: Chủ ngữ 1 + 请 + Tân ngữ (chủ ngữ 2) + Động từ + Tân ngữ 2. Ví dụ: 王老师请我们喝茶 (Thầy Vương mời chúng tôi uống trà — '我们' vừa là tân ngữ của '请', vừa là chủ ngữ của '喝').\n3. Đại từ chỉ thị 这 (zhè - đây/này) & 那 (nà - kia/đó): Đây là...: 这是... | Kia là...: 那是... (注意: không thêm 是 trước tính từ, chỉ dùng 是 trước danh từ).\n4. Biến điệu của 不 trong giao tiếp Bài 5: 不是 (bú shì), 不客气 (bú kèqi), 不坐 (bú zuò) — đọc thanh 2 vì đứng trước thanh 4; 不喝 (bù hē), 不工作 (bù gōngzuò) — giữ thanh 4."
+ ]
+}

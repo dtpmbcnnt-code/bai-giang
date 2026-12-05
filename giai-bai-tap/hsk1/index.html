@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSK 1 · Phiếu bài tập</title><link rel="icon" href="../assets/logo-bk.png"><link rel="stylesheet" href="../assets/pbt.css"></head>
+<body>
+<header class="topbar"><a href="../"><img class="logo" src="../assets/logo-bk.png" alt="BK Chinese Education"></a><a class="brand" href="../">BK Chinese Education<small>Giải bài tập về nhà</small></a><span class="crumbs" id="crumb">HSK 1</span></header>
+<main class="wrap">
+ <div class="hero"><div><h1>HSK 1 · Phiếu bài tập</h1><p>Chọn phiếu cô giao để làm nhé. Bài làm được lưu trên máy, tắt trang mở lại vẫn còn.</p></div><img class="hac" src="../assets/hac.png" alt=""></div>
+ <div class="grid" id="list"></div>
+ <div class="foot"><img src="../assets/logo-bk.png" alt=""><br>BK Chinese Education · 博凯学堂</div>
+</main>
+<script>
+fetch('data/list.json').then(r => r.json()).then(list => {
+  const box = document.getElementById('list');
+  for (const p of list) {
+    const s = JSON.parse(localStorage.getItem('pbt-hsk1-' + p.so) || '{}');
+    const a = document.createElement('a');
+    a.className = 'card'; a.href = 'lam-bai.html?so=' + p.so;
+    const [zh, ...rest] = p.topic.split(' — ');
+    a.innerHTML = '<div class="no">Phiếu số ' + p.so + (s.done ? '<span class="done-tag">Đã nộp</span>' : '') + '</div><div class="tp"></div><div class="st"></div>';
+    a.querySelector('.tp').textContent = zh;
+    a.querySelector('.st').textContent = rest.join(' — ');
+    box.append(a);
+  }
+});
+</script>
+</body></html>

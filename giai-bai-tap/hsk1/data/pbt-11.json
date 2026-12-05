@@ -1,0 +1,296 @@
+{
+ "so": 11,
+ "topic": "Bài 11",
+ "sections": [
+  {
+   "zh": "写出汉字的拼音",
+   "vi": "Viết phiên âm của các chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "留学生 ____ 5. 介绍",
+     "imgs": [],
+     "ref": {
+      "ans": "留学生 | liúxuéshēng | du học sinh | 5. 介绍 | jièshào | giới thiệu"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "对不起 ____ 6. 一下儿",
+     "imgs": [],
+     "ref": {
+      "ans": "对不起 | duìbuqǐ | xin lỗi (不 đọc thanh nhẹ) | 6. 一下儿 | yíxiàr | một chút (一 biến điệu thành yí)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "没什么 ____ 7. 教授",
+     "imgs": [],
+     "ref": {
+      "ans": "没什么 | méi shénme | không có gì | 7. 教授 | jiàoshòu | giáo sư"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "俩 ____ 8. 我们",
+     "imgs": [],
+     "ref": {
+      "ans": "俩 | liǎ | hai (người) | 8. 我们 | wǒmen | chúng tôi, chúng ta"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "选择正确的答句",
+   "vi": "Chọn đáp án đúng điền vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "我是美国人，他 ______ 是美国人吗？",
+     "options": [
+      "都",
+      "也",
+      "要",
+      "还"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "Đáp án: B. 也 → 我是美国人，他也是美国人吗？ (Tôi là người Mỹ, anh ấy cũng là người Mỹ à?)\nGiải thích: Phó từ 也 (cũng) đứng trước động từ/tính từ để biểu thị sự tương đồng giữa hai đối tượng (tôi và anh ấy). 都 (đều) dùng cho chủ ngữ số nhiều (từ 2 đối tượng trở lên gộp chung)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "我要吃 ______ 东西，你要不要？",
+     "options": [
+      "一会儿",
+      "一下儿",
+      "一点儿",
+      "几个"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "Đáp án: C. 一点儿 → 我要吃一点儿东西，你要不要？ (Tôi muốn ăn một chút đồ, bạn có muốn ăn không?)\nGiải thích: 一点儿 + Danh từ (一点儿东西: một chút đồ/gì đó) biểu thị số lượng ít. 一会儿 và 一下儿 là bổ ngữ thời lượng/động lượng, đứng sau động từ chứ không đứng trước danh từ làm định ngữ."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "我 ______ 你介绍 ______ ，这是白校长。",
+     "options": [
+      "来……一会儿",
+      "给……一下儿",
+      "等……一点儿",
+      "给……一会儿"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "Đáp án: B. 给……一下儿 → 我给你介绍一下儿，这是白校长。 (Tôi giới thiệu cho bạn một chút, đây là hiệu trưởng Bạch.)\nGiải thích: Cấu trúc 给 + Ai + Động từ + 一下儿 (làm gì cho ai một chút, giúp lời nói thêm tự nhiên, lịch sự)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "他不在，你 ______ 等 ______ 。",
+     "options": [
+      "先……一点儿",
+      "还……一下儿",
+      "先……一会儿",
+      "给……一会儿"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "Đáp án: C. 先……一会儿 → 他不在，你先等一会儿。 (Anh ấy không có ở đây, bạn đợi một lát trước đã.)\nGiải thích: Phó từ 先 (trước tiên) đặt trước động từ 等 (đợi), theo sau động từ là bổ ngữ thời lượng 一会儿 (một lát)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "A：对不起。   B：______ 。",
+     "options": [
+      "没什么",
+      "不谢",
+      "对了",
+      "不要"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "Đáp án: A. 没什么 → A：对不起。 B：没什么。 (A: Xin lỗi. — B: Không có gì.)\nGiải thích: 没什么 (không có gì / không sao đâu) là câu đáp lại lời xin lỗi 对不起. Còn 不谢 (không cần cảm ơn) dùng để đáp lại 谢谢."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "汉语   我   介绍   给   他   一位   老师",
+     "imgs": [],
+     "ref": {
+      "ans": "我给他介绍一位汉语老师。\n   (Tôi giới thiệu cho anh ấy một vị giáo viên tiếng Hán.) — Cấu trúc: S + 给 + O1 + V + O2."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "银行   也   钱   我   明天   去   要   换",
+     "imgs": [],
+     "ref": {
+      "ans": "明天我也要去银行换钱。 (hoặc: 我明天也要去银行换钱。)\n   (Ngày mai tôi cũng muốn đi ngân hàng đổi tiền.) — Trật tự trạng ngữ: Thời gian + Chủ ngữ + Phó từ (也) + Động từ năng nguyện (要) + Câu liên động (去银行换钱)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "吗   俩   去   都   你们   不",
+     "imgs": [],
+     "ref": {
+      "ans": "你们俩都不去吗？\n   (Hai bạn đều không đi à?) — Phủ định toàn bộ dùng 都不 + V (khác với 不都: không phải tất cả đều)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "忙   他   和   太   不   我   都   今天",
+     "imgs": [],
+     "ref": {
+      "ans": "今天我和他都不太忙。\n   (Hôm nay tôi và anh ấy đều không bận lắm.) — 不太 + Adj (không ... lắm)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "他们   俩   是   朋友   我   好   的   都",
+     "imgs": [],
+     "ref": {
+      "ans": "他们俩都是我的好朋友。\n   (Hai bọn họ đều là bạn tốt của tôi.) — 俩 (liǎ) = 两个, không dùng thêm 个 phía sau."
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "爸爸   好   妈妈   很   我   都   身体",
+     "imgs": [],
+     "ref": {
+      "ans": "我爸爸妈妈身体都很好。\n   (Bố mẹ tôi sức khỏe đều rất tốt.) — Câu vị ngữ chủ vị: Chủ ngữ lớn (我爸爸妈妈) + Vị ngữ (身体都很好)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "将下列句子排成会话",
+   "vi": "Sắp xếp các câu sau thành một đoạn hội thoại",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "order",
+     "sents": [
+      "我是加拿大人。",
+      "我叫李小云。您是哪国人？",
+      "你们班都是加拿大学生吗？",
+      "我们班有 22 个学生，两个加拿大学生。",
+      "你好！你叫什么名字？",
+      "不都是。",
+      "你们班有多少加拿大学生？"
+     ],
+     "lab": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "key": "XSI0IDcgNiAzIDEgMiA1Ils=",
+     "ref": {
+      "ans": "Thứ tự đúng: E → B → A → C → F → G → D\n• E. 你好！你叫什么名字？ (Chào bạn! Bạn tên là gì?)\n• B. 我叫李小云。您是哪国人？ (Tôi tên là Lý Tiểu Vân. Ngài là người nước nào?)\n• A. 我是加拿大人。 (Tôi là người Canada.)\n• C. 你们班都是加拿大学生吗？ (Lớp các bạn đều là sinh viên Canada à?)\n• F. 不都是。 (Không phải tất cả đều là.)\n• G. 你们班有多少加拿大学生？ (Lớp các bạn có bao nhiêu sinh viên Canada?)\n• D. 我们班有22个学生，两个加拿大学生。 (Lớp chúng tôi có 22 sinh viên, hai sinh viên Canada.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Hôm qua Edward giới thiệu với tôi một người bạn người Canada.",
+     "imgs": [],
+     "ref": {
+      "ans": "昨天爱德华给我介绍了一位加拿大朋友。\n   (Học viên H1 chưa học 了 có thể viết: 昨天爱德华给我介绍一位加拿大朋友。)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "Tôi không biết số điện thoại của hiệu trưởng Trương, giám đốc Bạch và thư ký của ông ấy cũng đều không biết số điện thoại của hiệu trưởng Trương.\n   → ____",
+     "imgs": [],
+     "ref": {
+      "ans": "我不知道张校长的电话号码，白经理和他的秘书也都不知道张校长的电话号码。\n   (Lưu ý vị trí phó từ: 也 luôn đứng TRƯỚC 都 → 也都不 + V.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "— Bạn và Mary có khỏe không?\n   — Cám ơn. Hai chúng tôi đều khỏe, cũng rất bận.\n   → ____",
+     "imgs": [],
+     "ref": {
+      "ans": "— 你和玛丽身体好吗？\n   — 谢谢。我们俩都很好，也很忙。"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "Tôi học tiếng Đức, cô ấy cũng học tiếng Đức, cô ấy còn học cả tiếng Anh nữa.",
+     "imgs": [],
+     "ref": {
+      "ans": "我学习德语，她也学习德语，她还学习英语。\n   (Phó từ 还 (hái - còn) biểu thị sự bổ sung hành động/phạm vi ngoài cái đã có.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 秘书 | …… | 5. 校长 | ……\n2. 先 | …… | 6. 欢迎 | ……\n3. 位 | …… | 7. 留学生 | ……\n4. 教授 | …… | 8. 田芳 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin & Hán Việt | Từ / Chữ | Pinyin & Hán Việt\n1. 秘书 | mìshū — Bí thư (thư ký) | 5. 校长 | xiàozhǎng — Hiệu trưởng\n2. 先 | xiān — Tiên (trước) | 6. 欢迎 | huānyíng — Hoan nghênh (chào đón)\n3. 位 | wèi — Vị (lượng từ lịch sự) | 7. 留学生 | liúxuéshēng — Lưu học sinh\n4. 教授 | jiàoshòu — Giáo thụ (giáo sư) | 8. 田芳 | Tián Fāng — Điền Phương (tên riêng)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 11\n1. Phó từ 也 (cũng) và 都 (đều): Đều đứng trước động từ/tính từ làm trạng ngữ. Khi cùng xuất hiện, 也 đứng trước 都 (我们也都是留学生).\n2. Phân biệt 都不 và 不都: 都不 + V là phủ định toàn bộ (đều không...); 不都 + V là phủ định bộ phận (không phải tất cả đều...).\n3. Phó từ 还 (còn): Biểu thị sự tiếp diễn hoặc bổ sung thêm (我还学习英语: Tôi còn học cả tiếng Anh).\n4. Đại từ 俩 (liǎ): Nghĩa là 'hai người' (两个), phía sau không dùng thêm lượng từ 个 (我们俩, 他们俩)."
+ ]
+}

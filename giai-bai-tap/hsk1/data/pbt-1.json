@@ -1,0 +1,140 @@
+{
+ "so": 1,
+ "topic": "Bài 1",
+ "sections": [
+  {
+   "zh": "选择正确的拼音",
+   "vi": "Chọn phiên âm đúng cho các chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "你好",
+     "options": [
+      "nǐhǎo",
+      "níhǎo",
+      "nǐhao"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "你好 → A. nǐhǎo — Quy tắc viết phiên âm giữ nguyên thanh điệu gốc (hai thanh 3); khi đọc mới biến điệu thành ní hǎo."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "五",
+     "options": [
+      "yǔ",
+      "wǔ",
+      "wú"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "五 → B. wǔ — Âm tiết bắt đầu bằng vận mẫu 'u' không có thanh mẫu đứng trước phải thêm 'w' thành 'wu'."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "不",
+     "options": [
+      "bú",
+      "pù",
+      "bù"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "不 → C. bù — Thanh điệu gốc của 不 là thanh 4 (bù); chỉ đọc biến âm thành bú khi đứng trước một âm tiết thanh 4 khác."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "女",
+     "options": [
+      "nù",
+      "nǚ",
+      "nǐ"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "女 → B. nǚ — Vận mẫu 'ü' khi kết hợp với thanh mẫu 'n' và 'l' vẫn giữ nguyên hai dấu chấm trên đầu để phân biệt với 'u'."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "一",
+     "options": [
+      "yi",
+      "yí",
+      "yī"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "一 → C. yī — Thanh điệu gốc là thanh 1; âm tiết bắt đầu bằng vận mẫu 'i' không có thanh mẫu đứng trước phải thêm 'y' thành 'yi'."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "说出部首的名字或者汉字的汉越读音及其笔画数量",
+   "vi": "Nêu tên các bộ thủ hoặc âm Hán Việt của chữ Hán và số nét của chúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "STT | Chữ Hán / Bộ thủ | Tên bộ thủ / Âm Hán Việt | Số nét\n1 | 大 | …… | ……\n2 | 不 | …… | ……\n3 | 女 | …… | ……\n4 | 子 | …… | ……\n5 | 亻 | …… | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "STT | Chữ / Bộ | Tên bộ thủ / Âm Hán Việt | Số nét & Thứ tự nét viết (Bút thuận)\n1 | 大 | Bộ Đại (chữ Đại) | 3 nét: Ngang (一) → Phẩy (丿) → Mác (㇏)\n2 | 不 | Chữ Bất (bộ Nhất 一) | 4 nét: Ngang (一) → Phẩy (丿) → Sổ (丨) → Chấm (丶)\n3 | 女 | Bộ Nữ (chữ Nữ) | 3 nét: Phẩy chấm (𡿨) → Phẩy (丿) → Ngang (一)\n4 | 子 | Bộ Tử (chữ Tử) | 3 nét: Ngang gập (乛) → Sổ cong móc (亅) → Ngang (一)\n5 | 亻 | Bộ Nhân đứng | 2 nét: Phẩy (丿) → Sổ (丨)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出带“女”或“亻”的汉字",
+   "vi": "Viết các chữ có bộ “女” hoặc “亻”",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "• Chữ có bộ “女”: ____\n• Chữ có bộ “亻”: ____",
+     "imgs": [],
+     "ref": {
+      "ans": "• Chữ chứa bộ Nữ (女): 好 (hǎo - tốt/khỏe), 妈 (mā - mẹ), 妹 (mèi - em gái), 姐 (jiě - chị gái), 她 (tā - cô ấy).\n• Chữ chứa bộ Nhân đứng (亻): 你 (nǐ - bạn), 他 (tā - anh ấy), 们 (men - các/chúng), 休 (xiū - nghỉ ngơi), 体 (tǐ - cơ thể)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的拼音和汉越读音",
+   "vi": "Viết phiên âm và âm Hán Việt của các chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "STT / Chữ Hán | Phiên âm & Âm Hán Việt | STT / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 你 | …… | 5. 口 | ……\n2. 好 | …… | 6. 白 | ……\n3. 五 | …… | 7. 女 | ……\n4. 不 | …… | 8. 马 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "STT | Chữ Hán | Phiên âm (Pinyin) | Âm Hán Việt | Nghĩa tiếng Việt\n1 | 你 | nǐ | Nhĩ | Bạn, anh, chị, cậu\n2 | 好 | hǎo | Hảo | Tốt, khỏe, đẹp\n3 | 五 | wǔ | Ngũ | Số 5\n4 | 不 | bù | Bất | Không\n5 | 口 | kǒu | Khẩu | Miệng, nhân khẩu\n6 | 白 | bái | Bạch | Màu trắng\n7 | 女 | nǚ | Nữ | Nữ giới, phụ nữ\n8 | 马 | mǎ | Mã | Con ngựa"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 1\n1. Biến điệu thanh 3 (3 + 3 → 2 + 3): Hai âm tiết thanh 3 đi liền nhau thì âm tiết đầu đọc thành thanh 2, âm tiết sau giữ nguyên thanh 3 (ví dụ: 你好 đọc là ní hǎo). Khi viết Pinyin vẫn giữ nguyên dấu thanh 3 gốc (nǐ hǎo).\n2. Quy tắc viết âm tiết mở đầu bằng 'i' và 'u': Khi không có thanh mẫu đứng trước, 'i' viết thành 'yi' (一 yī), 'u' viết thành 'wu' (五 wǔ).\n3. Quy tắc dấu hai chấm trên 'ü': Đi sau j, q, x, y thì bỏ hai chấm; đi sau n, l giữ nguyên hai chấm (女 nǚ ≠ 努 nǔ).\n4. Quy tắc bút thuận cơ bản: Ngang trước sổ sau (十), Phẩy trước mác sau (大), Trên trước dưới sau (三), Trái trước phải sau (你, 好), Vào trước đóng sau (口, 白)."
+ ]
+}

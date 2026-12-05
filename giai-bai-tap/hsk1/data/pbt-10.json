@@ -1,0 +1,342 @@
+{
+ "so": 10,
+ "topic": "Bài 10",
+ "sections": [
+  {
+   "zh": "写出下列号码的读法",
+   "vi": "Viết cách đọc các số trong những câu sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "我家的电话号码是 0438371351（_________________________________________________）。",
+     "imgs": [],
+     "ref": {
+      "ans": "0438371351 → líng sì sān bā sān qī yāo sān wǔ yāo (零四三八三七一三五一).\n   *Giải thích:* Trong dãy số điện thoại, số '0' đọc là líng (零) và số '1' đọc là yāo (幺) để tránh nhầm lẫn với số '7' (qī)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "他住 12（______________）楼，1（__________）门，2003（____________________）号。",
+     "imgs": [],
+     "ref": {
+      "ans": "12楼，1门，2003号 → shí’èr (十二) 楼，yī (一) 门，èr líng líng sān (二零零三) 号.\n   *Giải thích:* Số tầng (12楼) đọc theo số đếm thông thường (shí’èr); số cửa (1门) đứng một mình đọc yī; số phòng (2003号) đọc từng chữ số (èr líng líng sān)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "他   知道   号码   你   电话   的   知道   不",
+     "imgs": [],
+     "ref": {
+      "ans": "他知道不知道你的电话号码？ (Anh ấy có biết số điện thoại của bạn không?)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "十八楼   十二号   住   我   七门",
+     "imgs": [],
+     "ref": {
+      "ans": "我住十八楼七门十二号。 *(Tôi sống ở phòng 12, cửa 7, tòa nhà 18 — sắp xếp từ lớn đến nhỏ: 楼 → 门 → 号).*"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "我   什么   问   营业员   钱   换   要",
+     "imgs": [],
+     "ref": {
+      "ans": "营业员问我要换什么钱。 (Nhân viên giao dịch hỏi tôi muốn đổi tiền gì.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "王老师   上午   找   要   明天   我   去",
+     "imgs": [],
+     "ref": {
+      "ans": "明天上午我要去找王老师。 (Sáng mai tôi muốn đi tìm thầy giáo Vương.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "我   五十块   我   他   给   找   他   五块",
+     "imgs": [],
+     "ref": {
+      "ans": "我给他五十块，他找我五块。 (Tôi đưa anh ấy 50 tệ, anh ấy trả lại tôi 5 tệ.)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "房间   601   的   是   小兰   号",
+     "imgs": [],
+     "ref": {
+      "ans": "601号是小兰的房间。 (Phòng số 601 là phòng của Tiểu Lan.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "选择正确的答句",
+   "vi": "Chọn câu trả lời đúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "你找谁？",
+     "options": [
+      "我找王老师的办公室。",
+      "王老师在吗？",
+      "我要买苹果。",
+      "我找王老师。"
+     ],
+     "imgs": [],
+     "key": "XTNb",
+     "ref": {
+      "ans": "你找谁？ → D. 我找王老师。 (Hỏi tìm ai '谁', trả lời người cụ thể '王老师' — lưu ý đề gốc bị gõ nhầm đáp án D thành '这是我朋友')."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "这是什么号码？",
+     "options": [
+      "这是电话。",
+      "这是我家。",
+      "这是我号码。",
+      "这是电话号码。"
+     ],
+     "imgs": [],
+     "key": "XTNb",
+     "ref": {
+      "ans": "这是什么号码？ → D. 这是电话号码。 (Trả lời đúng loại số 'số điện thoại')."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "你家的手机号码是 ______ ？",
+     "options": [
+      "多少",
+      "多少号",
+      "什么",
+      "哪儿"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "你家的手机号码是 ______ ？ → A. 多少 (Hỏi số điện thoại dùng '多少', không thêm 量词 hay 号)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "你住 ______ 号楼？",
+     "options": [
+      "哪儿",
+      "什么",
+      "哪",
+      "几"
+     ],
+     "imgs": [],
+     "key": "XTMgLDJb",
+     "ref": {
+      "ans": "你住 ______ 号楼？ → D. 几 (hoặc C. 哪) — hỏi tòa nhà số mấy dùng '几号楼' (tự nhiên nhất) hoặc '哪号楼'; chọn C hay D đều được tính đúng."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "请问，麦克在吗？",
+     "options": [
+      "他去学校了。",
+      "张东不在。",
+      "今天她不在学校。",
+      "我不知道他在家。"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "请问，麦克在吗？ → A. 他去学校了。 (Hỏi Mike có ở nhà/ở đây không, trả lời anh ấy đi trường rồi — chú ý đại từ 他 cho nam giới)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Bạn biết thầy giáo Vương sống ở đâu không?",
+     "imgs": [],
+     "ref": {
+      "ans": "Bạn biết thầy giáo Vương sống ở đâu không?\n   → 你知道王老师住在哪儿吗？ (Nǐ zhīdào Wáng lǎoshī zhù zài nǎr ma?)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "Tôi muốn đổi 500 USD sang tiền Nhân dân tệ.",
+     "imgs": [],
+     "ref": {
+      "ans": "Tôi muốn đổi 500 USD sang tiền Nhân dân tệ.\n   → 我要把五百美元换成人民币。 / 我用五百美元换人民币。 (Ở trình độ H1 dùng: 我换五百美元的人民币)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "— Xin hỏi, đây có phải là số điện thoại nhà cô Trương không ạ?\n   — Đúng rồi, cô Trương không có nhà, cô ấy đang ở văn phòng.",
+     "imgs": [],
+     "ref": {
+      "ans": "— Xin hỏi, đây có phải là số điện thoại nhà cô Trương không ạ?\n   — Đúng rồi, cô Trương không có nhà, cô ấy đang ở văn phòng.\n   → — 请问，这是张老师家的电话号码吗？\n   — 对，张老师不在家，她在办公室。"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "Trường các bạn ở đâu?",
+     "imgs": [],
+     "ref": {
+      "ans": "Trường các bạn ở đâu?\n   → 你们学校在哪儿？ (Nǐmen xuéxiào zài nǎr?)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "Tôi không biết số di động của Mary.",
+     "imgs": [],
+     "ref": {
+      "ans": "Tôi không biết số di động của Mary.\n   → 我不知道玛丽的手机号码。 (Wǒ bù zhīdào Mǎlì de shǒujī hàomǎ.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "请加上部首或偏旁以造成新字",
+   "vi": "Thêm một bộ vào chữ Hán để tạo thành chữ mới",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "大   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "大 + 丶 (chấm) → 太 (tài - quá; hoặc thêm 亻 → 伏; thêm 口 → 因)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "白   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "白 + 亻 (nhân đứng) → 伯 (bó - bác; hoặc thêm 勺 → 的 de - của; thêm 巾 → 帕)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "头   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "头 + 宀 (bộ Miên) → 实 (shí - thực, trong 其实)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "日   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "日 + 月 → 明 (míng - trong 明天; hoặc thêm 阝 → 阳)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "二   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "二 + 亻 (nhân đứng) → 仁 (rén - nhân; hoặc thêm 厶 → 云 yún - mây)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "小   →   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "小 + 丿 (phẩy) → 少 (shǎo - ít, trong 多少)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "回答问题",
+   "vi": "Trả lời các câu hỏi sau theo thực tế của bản thân",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "你在哪儿？",
+     "imgs": [],
+     "ref": {
+      "ans": "你在哪儿？ → 我在家。 / 我在学校。 / 我在图书馆。 (Tôi đang ở nhà / ở trường / ở thư viện.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "你家的电话号码是多少？",
+     "imgs": [],
+     "ref": {
+      "ans": "你家的电话号码是多少？ → 我家的电话号码是零九八七六五四三二一。 (Số điện thoại nhà tôi là 0987654321.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 在 | …… | 4. 房间 | ……\n2. 家 | …… | 5. 知道 | ……\n3. 楼 | …… | 6. 电话 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 在 | zài — Tại (ở, đang ở) | 4. 房间 | fángjiān — Phòng gian (căn phòng)\n2. 家 | jiā — Gia (nhà, gia đình) | 5. 知道 | zhīdào — Tri đạo (biết)\n3. 楼 | lóu — Lâu (tầng, tòa nhà) | 6. 电话 | diànhuà — Điện thoại"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 10\n1. Động từ và giới từ 在 (zài - ở): • Làm động từ chính chỉ sự tồn tại ở địa điểm: Chủ ngữ + 在 + Địa điểm (王老师在办公室 - Thầy Vương ở văn phòng).\n• Làm giới từ chỉ địa điểm diễn ra hành động: Chủ ngữ + 在 + Địa điểm + Động từ (我在家吃饭 - Tôi ăn cơm ở nhà).\n2. Trật tự diễn đạt địa chỉ trong tiếng Trung: Luôn sắp xếp từ đơn vị LỚN đến NHỎ: Quốc gia → Thành phố → Đường → Tòa nhà (楼) → Cửa/Cầu thang (门) → Số phòng (号/房间). Ví dụ: 十八楼七门十二号.\n3. Quy tắc đọc số điện thoại và số phòng: Đọc từng chữ số một; số '1' đọc là yāo (幺) để phân biệt với '7' (qī); số '0' đọc là líng (零); số '2' đọc là èr (二)."
+ ]
+}

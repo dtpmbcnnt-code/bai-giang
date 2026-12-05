@@ -1,0 +1,283 @@
+{
+ "so": 7,
+ "topic": "Bài 7",
+ "sections": [
+  {
+   "zh": "将下列句子排成会话",
+   "vi": "Sắp xếp các câu sau thành hội thoại hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "order",
+     "sents": [
+      "这是包子。你吃吗？",
+      "不喝，我喝咖啡。",
+      "这是什么？",
+      "我不吃包子，我吃米饭。",
+      "你喝牛奶吗？"
+     ],
+     "lab": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "key": "XSIyIDUgNCAxIDMiWw==",
+     "ref": {
+      "ans": "• Thứ tự đúng: C → A → D → E → B\n• Diễn biến hội thoại: C. 这是什么？ (Đây là cái gì?) → A. 这是包子。你吃吗？ (Đây là bánh bao. Cậu ăn không?) → D. 我不吃包子，我吃米饭。 (Tớ không ăn bánh bao, tớ ăn cơm.) → E. 你喝牛奶吗？ (Cậu uống sữa bò không?) → B. 不喝，我喝咖啡。 (Không uống, tớ uống cà phê.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "看图进行问答",
+   "vi": "Hội thoại theo tranh gợi ý",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "[Tranh 1: Cốc bia — 啤酒 píjiǔ]",
+     "imgs": [],
+     "ref": {
+      "ans": "Tranh cốc bia (啤酒):\n   A: 你喝啤酒吗？ / 这是啤酒吗？ (Cậu uống bia không? / Đây là bia phải không?)\n   B: 我不喝啤酒，我喝茶。 / 对，这是啤酒。 (Tớ không uống bia, tớ uống trà. / Đúng, đây là bia.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "[Tranh 2: Chai Coca-Cola — 可口可乐 Kěkǒukělè]\nA: ____ A: ____\nB: ____ B:",
+     "imgs": [],
+     "ref": {
+      "ans": "Tranh chai Coca-Cola (可口可乐):\n   A: 这是什么？ / 你喝可口可乐吗？ (Đây là cái gì? / Cậu uống Coca-Cola không?)\n   B: 这是可口可乐。 / 喝，我喝可口可乐。 (Đây là Coca-Cola. / Có, tớ uống Coca-Cola.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "填拼音",
+   "vi": "Điền phiên âm vào ô chữ dựa theo gợi ý",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "[Hàng ngang 1 — 5 ô chữ cái] Gợi ý: Hình bánh bao hấp (包子)",
+     "imgs": [],
+     "ref": {
+      "ans": "Hàng ngang 1 (5 ô chữ cái — tranh bánh bao): b ā o z i (包子 - bánh bao, viết liền: bāozi)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "[Hàng dọc 2 — 6 ô chữ cái] Gợi ý: Hình đĩa sủi cảo (饺子)",
+     "imgs": [],
+     "ref": {
+      "ans": "Hàng dọc 2 (6 ô chữ cái — tranh sủi cảo): j i ǎ o z i (饺子 - sủi cảo, viết liền: jiǎozi)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "[Hàng ngang 3 — 5 ô chữ cái] Gợi ý: ________ 很难，发音不太难。",
+     "imgs": [],
+     "ref": {
+      "ans": "Hàng ngang 3 (5 ô chữ cái — ...很难，发音不太难): h à n z ì (汉字 - chữ Hán, viết liền: Hànzì)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "[Hàng dọc 4 — 5 ô chữ cái] Gợi ý: 我要一碗 ________ 汤。",
+     "imgs": [],
+     "ref": {
+      "ans": "Hàng dọc 4 (5 ô chữ cái — 我要一碗...汤): j ī d à n (鸡蛋 - trứng gà, viết liền: jīdàn)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "[Ô điền từ trong câu] Gợi ý: 我吃一碗 ________ 。",
+     "imgs": [],
+     "ref": {
+      "ans": "Câu bổ sung (我吃一碗...): 米饭 / 面条 (mǐfàn - cơm / miàntiáo - mì sợi)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "给下列句中划线的词语注音（注意“一”的变调）",
+   "vi": "Viết phiên âm của các cụm từ được gạch chân trong các câu sau — chú ý biến điệu của “一”",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "他去⟦一天⟧吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "一天 | yì tiān | Âm tiết sau là thanh 1 (tiān) → '一' biến thành thanh 4 (yì)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "我要⟦一个包子⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "一个包子 | yí gè bāozi | Âm tiết sau là thanh 4 (gè) → '一' biến thành thanh 2 (yí)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "他要买⟦一些书⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "一些书 | yì xiē shū | Âm tiết sau là thanh 1 (xiē) → '一' biến thành thanh 4 (yì)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "我吃⟦一碗米饭⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "一碗米饭 | yì wǎn mǐfàn | Âm tiết sau là thanh 3 (wǎn) → '一' biến thành thanh 4 (yì)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "中午他喝⟦一点儿酒⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "一点儿酒 | yì diǎnr jiǔ | Âm tiết sau là thanh 3 (diǎnr) → '一' biến thành thanh 4 (yì)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "我要一米饭。",
+     "imgs": [],
+     "ref": {
+      "ans": "我要一米饭。 → Sửa: 我要一碗米饭。 (Thiếu lượng từ 碗 'bát' giữa số từ 一 và danh từ 米饭)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "中午你去哪吃饭？",
+     "imgs": [],
+     "ref": {
+      "ans": "中午你去哪吃饭？ → Sửa: 中午你去哪儿吃饭？ (Trong khẩu ngữ Bắc Kinh/giáo trình Hán ngữ 1, hỏi địa điểm dùng 哪儿 nǎr thay vì 哪)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "你的英语老师是哪儿国人？",
+     "imgs": [],
+     "ref": {
+      "ans": "你的英语老师是哪儿国人？ → Sửa: 你的英语老师是哪国人？ (Hỏi quốc tịch dùng đại từ nghi vấn 哪 nǎ + 国, không thêm 儿)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "中午明天我去银行取钱。",
+     "imgs": [],
+     "ref": {
+      "ans": "中午明天我去银行取钱。 → Sửa: 明天中午我去银行取钱。 (Trật tự trạng ngữ thời gian tiếng Trung sắp xếp từ lớn đến nhỏ: Ngày mai 明天 → Buổi trưa 中午)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "这是不是一些饺子？",
+     "imgs": [],
+     "ref": {
+      "ans": "这是不是一些饺子？ → Sửa: 这些是不是饺子？ / 这是不是饺子？ (Đại từ chỉ thị số nhiều phải dùng 这些 'những cái này', không kết hợp 这 với 一些)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Trưa nay tôi ăn một bát mì, một cái bánh bao.",
+     "imgs": [],
+     "ref": {
+      "ans": "Trưa nay tôi ăn một bát mì, một cái bánh bao.\n   → 今天中午我吃一碗面条，一个包子。 (Jīntiān zhōngwǔ wǒ chī yì wǎn miàntiáo, yí gè bāozi.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "Những quyển này là sách tiếng Trung, những quyển kia là tạp chí tiếng Anh.",
+     "imgs": [],
+     "ref": {
+      "ans": "Những quyển này là sách tiếng Trung, những quyển kia là tạp chí tiếng Anh.\n   → 这些是中文书，那些是英文杂志。 (Zhèxiē shì Zhōngwén shū, nàxiē shì Yīngwén zázhì.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "— Bạn muốn ăn gì không?   — Cho tớ một bát cơm, một bát canh trứng gà.",
+     "imgs": [],
+     "ref": {
+      "ans": "— Bạn muốn ăn gì không?   — Cho tớ một bát cơm, một bát canh trứng gà.\n   → — 你要吃什么吗？   — 我要一碗米饭，一碗鸡蛋汤。 (— Nǐ yào chī shénme ma?   — Wǒ yào yì wǎn mǐfàn, yì wǎn jīdàn tāng.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "— Chúng ta uống bia được chứ?   — Xin lỗi cậu, tớ không uống bia.",
+     "imgs": [],
+     "ref": {
+      "ans": "— Chúng ta uống bia được chứ?   — Xin lỗi cậu, tớ không uống bia.\n   → — 我们喝啤酒，好吗？   — 对不起，我不喝啤酒。 (— Wǒmen hē píjiǔ, hǎo ma?   — Duìbuqǐ, wǒ bù hē píjiǔ.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 中午 | …… | 3. 要 | ……\n2. 食堂 | …… | 4. 酒 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 中午 | zhōngwǔ — Trung ngọ (buổi trưa) | 3. 要 | yào — Yếu (muốn, cần)\n2. 食堂 | shítáng — Thực đường (nhà ăn) | 4. 酒 | jiǔ — Tửu (rượu, bia)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 7\n1. Quy tắc biến điệu toàn diện của “一” (yī): • Đọc nguyên thanh 1 (yī) khi đứng độc lập, đếm số (一、二、三), số thứ tự (第一), hoặc đứng cuối từ (统一).\n• Đọc thanh 2 (yí) khi đứng trước âm tiết thanh 4 (一个 yí gè, 一半 yíbàn).\n• Đọc thanh 4 (yì) khi đứng trước âm tiết thanh 1, 2, 3 (一天 yì tiān, 一年 yì nián, 一碗 yì wǎn).\n2. Lượng từ cơ bản trong ăn uống: 个 (gè - cái/quả: 一个包子), 碗 (wǎn - bát: 一碗米饭, 一碗面条, 一碗汤), 杯 (bēi - cốc/ly: 一杯茶, 一杯咖啡, 一杯啤酒).\n3. Biểu thị số lượng ước lượng: 一些 (yìxiē - một ít, một vài) và 一点儿 (yìdiǎnr - một chút, một ít). Dùng với danh từ không đếm được hoặc mang sắc thái nhẹ nhàng: 喝一点儿酒 (uống một chút rượu), 买一些水果 (mua một ít hoa quả)."
+ ]
+}

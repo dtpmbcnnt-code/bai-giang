@@ -1,4 +1,4 @@
-// Làm bài & chấm tự động phiếu bài tập. Dữ liệu: hsk2/data/pbt-<số>.json
+// Làm bài & chấm tự động phiếu bài tập. Dữ liệu: hsk<N>/data/pbt-<số>.json (cấp lấy từ đường dẫn)
 (function () {
   const $ = (s, el = document) => el.querySelector(s);
   const h = (tag, attrs = {}, ...kids) => {
@@ -14,9 +14,13 @@
   const dec = k => JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(k), c => c.charCodeAt(0)).reverse()));
   const LET = 'ABCDEF';
   const CIRC = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫';
+  const CAP = (location.pathname.match(/\/(hsk\d)\//) || [, 'hsk2'])[1];
+  const CAPN = 'HSK ' + CAP.slice(3);
+  // ⟦…⟧ trong dữ liệu = chữ được gạch chân
+  const rich = s => String(s).split(/⟦|⟧/).map((t, i) => i % 2 ? h('u', {}, t) : t);
 
   const so = new URLSearchParams(location.search).get('so');
-  const KEY = 'pbt-hsk2-' + so;
+  const KEY = 'pbt-' + CAP + '-' + so;
   let state = JSON.parse(localStorage.getItem(KEY) || '{"a":{}}');
   const save = () => localStorage.setItem(KEY, JSON.stringify(state));
   const answers = state.a;
@@ -28,8 +32,8 @@
   });
 
   function render(d) {
-    document.title = 'Phiếu bài tập số ' + d.so + ' · HSK 2';
-    $('#crumb').textContent = 'HSK 2 · Phiếu số ' + d.so;
+    document.title = 'Phiếu bài tập số ' + d.so + ' · ' + CAPN;
+    $('#crumb').textContent = CAPN + ' · Phiếu số ' + d.so;
     const app = $('#app');
     app.append(h('div', { class: 'hero' },
       h('div', {}, h('h1', {}, 'Phiếu bài tập số ' + d.so), h('p', { class: 'zh' }, d.topic),
@@ -38,12 +42,18 @@
     const resBox = h('div', { id: 'result' });
     app.append(resBox);
     d.sections.forEach((s, si) => app.append(section(s, si)));
+    if (d.notes && d.notes.length) {
+      const n = h('section', { class: 'sec', style: 'display:none' }, h('h2', {}, 'Kiến thức trọng tâm'),
+        h('div', { class: 'notes', style: 'display:block' }, d.notes.join('\n\n')));
+      showers.push(() => n.style.display = '');
+      app.append(n);
+    }
     const who = JSON.parse(localStorage.getItem('pbt-who') || '{}');
     app.append(h('div', { class: 'sec who' }, h('h2', {}, 'Thông tin của em'),
       h('p', { class: 'vi' }, 'Điền tên và lớp để cô nhận được điểm của em khi em nộp bài.'),
       h('div', { class: 'who-row' },
         h('input', { id: 'w-ten', placeholder: 'Họ và tên', value: who.ten || '', maxlength: 80 }),
-        h('input', { id: 'w-lop', placeholder: 'Lớp (ví dụ: HSK2 tối T3)', value: who.lop || '', maxlength: 60 }))));
+        h('input', { id: 'w-lop', placeholder: 'Lớp (ví dụ: ' + CAPN.replace(' ', '') + ' tối T3)', value: who.lop || '', maxlength: 60 }))));
     const bar = h('div', { class: 'submitbar' },
       h('span', { class: 'prog', id: 'prog' }),
       h('button', { class: 'btn primary', id: 'submit', onclick: submit }, 'Nộp bài'),
@@ -57,7 +67,7 @@
     const box = h('section', { class: 'sec' },
       h('h2', {}, '一二三四五六七八九十'[si] + '、', h('span', { class: 'zh' }, s.zh)),
       h('div', { class: 'vi' }, s.vi));
-    if (s.intro && s.intro.length) box.append(h('div', { class: 'intro' }, s.intro.join('\n')));
+    if (s.intro && s.intro.length) box.append(h('div', { class: 'intro' }, rich(s.intro.join('\n'))));
     if (s.gallery) box.append(h('div', { class: 'gallery' }, s.gallery.map(g => h('figure', {}, h('img', { src: g.img, alt: g.cap, loading: 'lazy' }), h('figcaption', { class: 'zh' }, g.cap)))));
     s.items.forEach((it, ii) => box.append(item(it, si + '.' + ii, s.items.length > 1 ? it.n || ii + 1 : null)));
     if (s.notes && s.notes.length) {
@@ -71,7 +81,7 @@
   function qhead(it, num) {
     const row = h('div', { class: 'qline' });
     if (num) row.append(h('span', { class: 'qn' }, num));
-    if (it.q) row.append(h('div', { class: 'qt' }, it.q));
+    if (it.q) row.append(h('div', { class: 'qt' }, rich(it.q)));
     return row;
   }
   function pics(list, big) {
@@ -95,7 +105,7 @@
   }
 
   function pickItem(it, id) {
-    const key = dec(it.key)[0];
+    const keys = dec(it.key);  // có thể nhiều đáp án đúng
     const short = it.letters || it.kind === 'pickimg' || it.options.every(o => o.length <= 6);
     const wrap = h('div', { class: 'opts' + (short ? '' : ' col') });
     const btns = it.options.map((o, i) => {
@@ -108,8 +118,8 @@
     });
     wrap.append(...btns);
     graders.push({ id, check: () => {
-      const ok = answers[id] === key;
-      btns.forEach((b, j) => { b.disabled = true; if (j === key) b.classList.add('right'); else if (j === answers[id]) b.classList.add('wrong'); });
+      const ok = keys.includes(answers[id]);
+      btns.forEach((b, j) => { b.disabled = true; if (keys.includes(j)) b.classList.add('right'); else if (j === answers[id]) b.classList.add('wrong'); });
       wrap.after(h('span', { class: 'mark ' + (ok ? 'right' : 'wrong') }, ok ? '✓ Đúng' : '✗ Chưa đúng'));
       return [ok ? 1 : 0, 1];
     } });
@@ -149,16 +159,17 @@
     const alts = dec(it.key);
     const cur = () => (answers[id] || '').split(' ').filter(Boolean);
     const out = h('div', { class: 'order-out' });
-    const btns = it.sents.map(s => {
-      const n = String(CIRC.indexOf(s[0]) + 1);
+    const lab = n => it.lab ? it.lab[n - 1] : CIRC[n - 1];
+    const btns = it.sents.map((s, i) => {
+      const n = it.lab ? String(i + 1) : String(CIRC.indexOf(s[0]) + 1);
       return h('button', { type: 'button', class: 'opt', 'data-n': n, onclick: () => {
         if (state.done || cur().includes(n)) return;
         answers[id] = cur().concat(n).join(' '); save(); paint(); updateProg();
-      } }, s);
+      } }, it.lab ? [h('b', {}, it.lab[i] + '.'), ' ' + s] : s);
     });
     const paint = () => {
       const c = cur();
-      out.textContent = c.length ? c.map(n => CIRC[n - 1]).join(' → ') : 'Bấm lần lượt từng câu theo thứ tự đúng…';
+      out.textContent = c.length ? c.map(n => lab(n)).join(' → ') : 'Bấm lần lượt từng câu theo thứ tự đúng…';
       btns.forEach(b => b.classList.toggle('used', c.includes(b.dataset.n)));
     };
     const clear = h('button', { type: 'button', class: 'linkbtn', onclick: () => { if (state.done) return; delete answers[id]; save(); paint(); updateProg(); } }, 'Xếp lại từ đầu');
@@ -201,7 +212,7 @@
     if (!r || !r.ans) return null;
     const box = h('div', { class: 'ref' },
       h('div', { class: 'lab' }, isText ? 'Đáp án tham khảo' : 'Đáp án'),
-      h('div', { class: 'ans' }, r.ans.replace(/[【】]/g, '')));
+      h('div', { class: 'ans' }, rich(r.ans.replace(/[【】]/g, ''))));
     if (r.pinyin) box.append(h('div', { class: 'py' }, r.pinyin));
     if (r.nghia) box.append(h('div', { class: 'ng' }, r.nghia));
     if (r.giai) box.append(h('details', {}, h('summary', {}, 'Giải thích'), r.giai));
@@ -236,7 +247,7 @@
     try {
       const r = await fetch(C.supabaseUrl + '/rest/v1/rpc/pbt_nop', {
         method: 'POST', headers: { 'Content-Type': 'application/json', apikey: C.supabaseAnonKey },
-        body: JSON.stringify({ p_cap: 'hsk2', p_so: +so, p_ten: state.who.ten, p_lop: state.who.lop, p_diem: got, p_tong: all, p_bai: answers })
+        body: JSON.stringify({ p_cap: CAP, p_so: +so, p_ten: state.who.ten, p_lop: state.who.lop, p_diem: got, p_tong: all, p_bai: answers })
       });
       if (!r.ok) throw new Error(r.status);
       state.sent = true; save();
@@ -251,7 +262,7 @@
     graders.forEach(g => { const [a, b] = g.check(); got += a; all += b; });
     showers.forEach(f => f());
     const pct = all ? got / all : 1;
-    const msg = pct === 1 ? 'Xuất sắc! Em làm đúng hết phần trắc nghiệm.' : pct >= .8 ? 'Giỏi lắm! Xem lại vài câu sai nhé.' : pct >= .5 ? 'Khá rồi! Đọc kỹ phần giải thích để nhớ lâu hơn.' : 'Cố lên! Xem đáp án và giải thích rồi làm lại nhé.';
+    const msg = !all ? 'Phiếu này toàn tự luận: em so bài với đáp án tham khảo bên dưới nhé.' : pct === 1 ? 'Xuất sắc! Em làm đúng hết phần trắc nghiệm.' : pct >= .8 ? 'Giỏi lắm! Xem lại vài câu sai nhé.' : pct >= .5 ? 'Khá rồi! Đọc kỹ phần giải thích để nhớ lâu hơn.' : 'Cố lên! Xem đáp án và giải thích rồi làm lại nhé.';
     $('#result').replaceChildren(h('div', { class: 'result' },
       h('img', { class: 'hac', src: '../assets/hac.png', alt: '' }),
       h('div', {}, h('div', { class: 'score' }, `${got}/${all}`),

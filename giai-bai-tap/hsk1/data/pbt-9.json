@@ -1,0 +1,204 @@
+{
+ "so": 9,
+ "topic": "Bài 9",
+ "sections": [
+  {
+   "zh": "写出这些部首的名称及含有它们的汉字",
+   "vi": "Nêu tên các bộ thủ sau và viết chữ Hán có chứa bộ thủ đó",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Bộ thủ | Tên bộ thủ | Chữ Hán chứa bộ thủ (Ví dụ)\n1. 钅 | …… | ……\n2. 木 | …… | ……\n3. 艹 | …… | ……\n4. 饣 | …… | ……\n5. ⺮ (竹) | …… | ……\n6. 宀 | …… | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Bộ thủ | Tên bộ thủ | Chữ Hán tiêu biểu (H1)\n1. 钅 | Bộ Kim (kim loại, tiền bạc) | 钱 (qián - tiền), 银 (yín - ngân/bạc)\n2. 木 | Bộ Mộc (cây cối, gỗ) | 校 (xiào - trường), 橘 (jú - quýt), 梨 (lí - lê)\n3. 艹 | Bộ Thảo đầu (cỏ, thực vật) | 茶 (chá - trà), 苹 (píng - táo), 莓 (méi - dâu), 葡 (pú - nho)\n4. 饣 | Bộ Thực (ăn uống, lương thực) | 饭 (fàn - cơm), 馆 (guǎn - quán/thư viện), 饺 (jiǎo - sủi cảo)\n5. ⺮ (竹) | Bộ Trúc (tre trúc) | 等 (děng - đợi), 笔 (bǐ - bút), 筷 (kuài - đũa)\n6. 宀 | Bộ Miên (mái nhà) | 字 (zì - chữ), 室 (shì - phòng), 家 (jiā - nhà)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "填拼音或汉字",
+   "vi": "Điền phiên âm hoặc chữ Hán thích hợp",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "汉字 (Chữ Hán) | 拼音 (Phiên âm) | 拼音 (Phiên âm) | 汉字 (Chữ Hán)\n多少 | …… | huàn | ……\n橘子 | …… | túshūguǎn | ……\n一会儿 | …… | děng | ……\n客气 | …… | yíngyèyuán | ……\n先生 | …… | shǔ | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Chữ Hán | Phiên âm đúng | Phiên âm | Chữ Hán đúng\n多少 | duōshao | huàn | 换 (đổi)\n橘子 | júzi | túshūguǎn | 图书馆 (thư viện)\n一会儿 | yíhuìr | děng | 等 (đợi)\n客气 | kèqi | yíngyèyuán | 营业员 (nhân viên giao dịch/bán hàng)\n先生 | xiānsheng | shǔ | 数 (đếm)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "根据下列句子中的划线部分提问",
+   "vi": "Đặt câu hỏi cho phần gạch chân",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "五斤橘子一共⟦二十二块⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "五斤橘子一共多少钱？ (Năm cân quýt tổng cộng bao nhiêu tiền?)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "我换⟦五百美元⟧的越盾。",
+     "imgs": [],
+     "ref": {
+      "ans": "你换多少钱的越盾？ (Bạn đổi bao nhiêu tiền Việt Nam đồng?)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "我还要买⟦几斤苹果⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "你还要买什么？ (Bạn còn muốn mua gì nữa?)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "我要换⟦美元⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "你要换什么钱？ (Bạn muốn đổi tiền gì?)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "他们要去⟦中国银行⟧换美元。",
+     "imgs": [],
+     "ref": {
+      "ans": "他们要去哪儿换美元？ (Họ muốn đi đâu đổi đô la Mỹ?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "给下列动词填上适当的宾语",
+   "vi": "Điền tân ngữ thích hợp cho các động từ sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "喝   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "喝：茶、咖啡、牛奶、啤酒、水 (trà, cà phê, sữa bò, bia, nước)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "吃   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "吃：米饭、包子、饺子、面条、水果 (cơm, bánh bao, sủi cảo, mì sợi, hoa quả)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "去   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "去：银行、图书馆、学校、食堂、天安门 (ngân hàng, thư viện, trường học, nhà ăn, Thiên An Môn)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "等   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "等：一会儿、老师、朋友、同学 (một lát, thầy/cô giáo, bạn bè, bạn học)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "买   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "买：苹果、橘子、书、英文杂志、词典 (táo, quýt, sách, tạp chí tiếng Anh, từ điển)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "换   ________________",
+     "imgs": [],
+     "ref": {
+      "ans": "换：钱、美元、人民币、越盾、日元 (tiền, đô la Mỹ, Nhân dân tệ, tiền Việt, yên Nhật)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "完成会话",
+   "vi": "Hoàn thành hội thoại sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "张东：____________________________________ 。\n营业员：您换什么钱？\n张东：____________________________________ 。\n营业员：________ 先生，给您钱。请数数。\n张东：________ ，谢谢！\n营业员：不客气。",
+     "imgs": [],
+     "ref": {
+      "ans": "• 张东：你好，我换钱。 (Chào chị/anh, tôi đổi tiền.)\n• 营业员：您换什么钱？ (Ngài đổi tiền gì ạ?)\n• 张东：我换人民币。 (Tôi đổi Nhân dân tệ.)\n• 营业员：换多少？ (Đổi bao nhiêu ạ? — Câu nối tiếp theo lời thoại)\n• 张东：八百美元。 (800 đô la Mỹ.)\n• 营业员：请等一会儿。 先生，给您钱。请数数。 (Xin đợi một lát. Thưa ông, gửi ông tiền. Xin mời đếm lại.)\n• 张东：对了，谢谢！ (Đúng rồi, cảm ơn!)\n• 营业员：不客气。 (Không có gì ạ.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "说出这些国家或地区的货币名称",
+   "vi": "Nêu tên gọi tiền tệ của các quốc gia / vùng lãnh thổ sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Quốc gia / Vùng lãnh thổ | Tên tiền tệ (Chữ Hán) | Phiên âm & Nghĩa\n1. 中国 (Trung Quốc) | …… | ……\n2. 越南 (Việt Nam) | …… | ……\n3. 美国 (Mỹ) | …… | ……\n4. 日本 (Nhật Bản) | …… | ……\n5. 英国 (Anh) / 欧洲 (Châu Âu) | …… | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "1. 中国 (Trung Quốc): 人民币 (Rénmínbì — Nhân dân tệ)\n2. 越南 (Việt Nam): 越盾 (Yuèdùn — Việt Nam đồng)\n3. 美国 (Mỹ): 美元 (Měiyuán — Đô la Mỹ)\n4. 日本 (Nhật Bản): 日元 (Rìyuán — Yên Nhật)\n5. 英国 (Anh) / 欧洲 (Châu Âu): 英镑 (Yīngbàng — Bảng Anh) / 欧元 (Ōuyuán — Euro)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 下 | …… | 6. 人民 | ……\n2. 上 | …… | 7. 百 | ……\n3. 换 | …… | 8. 万 | ……\n4. 小姐 | …… | 9. 等 | ……\n5. 员 | …… | 10. 先生 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 下 | xià — Hạ (dưới, buổi chiều) | 6. 人民 | rénmín — Nhân dân\n2. 上 | shàng — Thượng (trên, buổi sáng) | 7. 百 | bǎi — Bách (trăm)\n3. 换 | huàn — Hoán (đổi) | 8. 万 | wàn — Vạn (mười nghìn)\n4. 小姐 | xiǎojiě — Tiểu thư (cô, chị) | 9. 等 | děng — Đẳng (đợi, chờ)\n5. 员 | yuán — Viên (nhân viên) | 10. 先生 | xiānsheng — Tiên sinh (ông, ngài)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 9\n1. Đơn vị hàng số lớn trong tiếng Trung: 百 (bǎi - trăm), 千 (qiān - nghìn), 万 (wàn - vạn = 10.000). Tiếng Trung ngắt 4 chữ số một bậc: 10.000 = 一万 (yí wàn); 50.000 = 五万 (wǔ wàn).\n2. Động từ lặp lại biểu thị hành động diễn ra nhanh, nhẹ nhàng: 数数 (shǔshu - đếm thử/đếm lại), 看看 (kànkan - xem thử), 听听 (tīngting - nghe thử). Âm tiết thứ hai đọc thanh nhẹ.\n3. Bổ ngữ thời lượng ngắn 一会儿 (yíhuìr): Đặt sau động từ: 等一会儿 (đợi một lát), 坐一会儿 (ngồi một lát). Lưu ý biến điệu của 一 trong 一会儿: vì 会 (huì) mang thanh 4 nên 一 đọc thanh 2 (yíhuìr)."
+ ]
+}

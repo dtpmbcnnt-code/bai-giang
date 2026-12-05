@@ -1,0 +1,337 @@
+{
+ "so": 3,
+ "topic": "Bài 3",
+ "sections": [
+  {
+   "zh": "选择正确的拼音",
+   "vi": "Chọn phiên âm đúng cho các chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "汉语",
+     "options": [
+      "hàn yǚ",
+      "hàn yǔ",
+      "hán yǔ"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "汉语 → B. hàn yǔ (Vận mẫu 'ü' đứng sau 'y' phải bỏ hai chấm trên đầu thành 'yu')."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "不去",
+     "options": [
+      "bù qù",
+      "bú qù",
+      "bù qu"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "不去 → B. bú qù (不 đứng trước chữ 去 mang thanh 4 nên biến điệu từ 'bù' thành 'bú')."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "邮局",
+     "options": [
+      "ióu jú",
+      "yóu qú",
+      "yóu jú"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "邮局 → C. yóu jú (Vận mẫu 'iou' đứng độc lập viết thành 'you'; chữ 局 là j + ü bỏ hai chấm thành 'jú')."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "九",
+     "options": [
+      "jiǒu",
+      "jǐu",
+      "jiǔ"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "九 → C. jiǔ (Vận mẫu 'iou' khi kết hợp với thanh mẫu phía trước phải viết tỉnh lược thành '-iu', dấu thanh đặt trên 'u')."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "取",
+     "options": [
+      "qǔ",
+      "qǚ",
+      "jǔ"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "取 → A. qǔ (Vận mẫu 'ü' đứng sau thanh mẫu 'q' bỏ hai chấm trên đầu nhưng vẫn đọc là /ü/)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "把这些部首拼成已学过的汉字并给它们注音",
+   "vi": "Ghép các bộ cho sẵn thành chữ Hán đã học và viết phiên âm của chúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Bộ bên trái / trên | Bộ bên phải / dưới | Chữ Hán ghép được & Phiên âm\n耳 (bộ Nhĩ) | 言 (bộ Ngôn) | ……\n亻 (bộ Nhân đứng) | 宁 (chữ Ninh) | ……\n彳 (bộ Xích) | 也 (chữ Dã) | ……\n钅 (bộ Kim) | 艮 (bộ Cấn) | ……\n宀 (bộ Miên) | 又 (bộ Hựu) | ……\n(Một bộ có thể dùng nhiều lần, không bắt buộc dùng hết các bộ.)",
+     "imgs": [],
+     "ref": {
+      "ans": "STT | Các bộ ghép lại | Chữ Hán & Phiên âm | Nghĩa & Từ ghép Bài 3\n1 | 耳 + 又 | 取 (qǔ) | Lấy, rút (取钱 qǔ qián: rút tiền)\n2 | 亻 + 也 | 他 (tā) | Anh ấy, ông ấy (từ vựng Bài 3)\n3 | 彳 + 艮 | 很 (hěn) | Rất (từ vựng Bài 2)\n4 | 钅 + 艮 | 银 (yín) | Bạc, ngân (银行 yínháng: ngân hàng)\n5 | 亻 + 言 (讠) | 信 (xìn) | Thư (寄信 jì xìn: gửi thư).\nLưu ý: bộ 亻 và 艮 được dùng hai lần; 宁 và 宀 không ghép được với bộ nào trong bảng thành chữ đã học (chữ 寄 là 宀 + 奇)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "给下列句中划线的词语注音",
+   "vi": "Viết phiên âm của các cụm từ được gạch chân trong các câu sau — chú ý biến điệu của 不",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "我不去邮局，我去银行。   (不去: ____________)",
+     "imgs": [],
+     "ref": {
+      "ans": "不去 → bú qù (biến điệu thành thanh 2 vì 去 mang thanh 4)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "马不白。   (不白: ____________)",
+     "imgs": [],
+     "ref": {
+      "ans": "不白 → bù bái (giữ nguyên thanh 4 vì 白 mang thanh 2)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "弟弟不好。   (不好: ____________)",
+     "imgs": [],
+     "ref": {
+      "ans": "不好 → bù hǎo (giữ nguyên thanh 4 vì 好 mang thanh 3)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "我不寄信，我寄钱。   (不寄: ____________)",
+     "imgs": [],
+     "ref": {
+      "ans": "不寄 → bú jì (biến điệu thành thanh 2 vì 寄 mang thanh 4)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "银行不大。   (不大: ____________)",
+     "imgs": [],
+     "ref": {
+      "ans": "不大 → bú dà (biến điệu thành thanh 2 vì 大 mang thanh 4)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "汉语不难。   (不难: ____________)",
+     "imgs": [],
+     "ref": {
+      "ans": "不难 → bù nán (giữ nguyên thanh 4 vì 难 mang thanh 2)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "选择正确的答句",
+   "vi": "Chọn câu trả lời đúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "“明天见！”",
+     "options": [
+      "你好",
+      "不去",
+      "明天见",
+      "很好"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "“明天见！” → C. 明天见 (Lời chào tạm biệt 'Ngày mai gặp lại!' thì đáp lại tương ứng 'Ngày mai gặp!')."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "“对吗？”",
+     "options": [
+      "很好",
+      "不忙",
+      "不好",
+      "不对"
+     ],
+     "imgs": [],
+     "key": "XTNb",
+     "ref": {
+      "ans": "“对吗？” → D. 不对 (Câu hỏi 'Đúng không?' dùng tính từ 对 làm vị ngữ, phủ định là 不对 'Không đúng')."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "“你妈妈去银行吗？”",
+     "options": [
+      "她不去",
+      "她不太忙",
+      "很难",
+      "她不太好"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "“你妈妈去银行吗？” → A. 她不去 (Câu hỏi động từ 'Mẹ bạn có đi ngân hàng không?' thì trả lời 'Bà ấy không đi')."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "“你学英语吗？”",
+     "options": [
+      "对",
+      "很好",
+      "很难",
+      "不，我学汉语"
+     ],
+     "imgs": [],
+     "key": "XTNb",
+     "ref": {
+      "ans": "“你学英语吗？” → D. 不，我学汉语 (Trả lời phủ định việc học tiếng Anh và nêu rõ môn mình học là tiếng Hán)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "给下列动词填上适当的宾语",
+   "vi": "Điền tân ngữ thích hợp cho các động từ sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "学 __________",
+     "imgs": [],
+     "ref": {
+      "ans": "学 (học): 汉语 (tiếng Hán), 英语 (tiếng Anh), 德语 (tiếng Đức), 法语 (tiếng Pháp), 日语 (tiếng Nhật)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "见 __________",
+     "imgs": [],
+     "ref": {
+      "ans": "见 (gặp): 妈妈 (mẹ), 爸爸 (bố), 哥哥 (anh trai), 弟弟 (em trai), 妹妹 (em gái)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "去 __________",
+     "imgs": [],
+     "ref": {
+      "ans": "去 (đi): 邮局 (bưu điện), 银行 (ngân hàng), 北京 (Bắc Kinh), 韩国 (Hàn Quốc)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "寄 __________",
+     "imgs": [],
+     "ref": {
+      "ans": "寄 (gửi): 信 (thư)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "取 __________",
+     "imgs": [],
+     "ref": {
+      "ans": "取 (lấy, rút): 钱 (tiền)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "— Ngày mai tớ đi bưu điện, cậu đi không?   — Tớ không đi đâu, tớ bận lắm.",
+     "imgs": [],
+     "ref": {
+      "ans": "— Ngày mai tớ đi bưu điện, cậu đi không?   — Tớ không đi đâu, tớ bận lắm.\n   → 明天我去邮局，你去吗？ — 我不去，我很忙。 (Míngtiān wǒ qù yóujú, nǐ qù ma? — Wǒ bú qù, wǒ hěn máng.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "— Bạn học tiếng Đức đúng không nhỉ?   — Tiếng Đức khó lắm, mình không học tiếng Đức, mình học tiếng Nhật.",
+     "imgs": [],
+     "ref": {
+      "ans": "— Bạn học tiếng Đức đúng không nhỉ?   — Tiếng Đức khó lắm, mình không học tiếng Đức, mình học tiếng Nhật.\n   → 你学德语，对吗？ — 德语很难，我不学德语，我学日语。 (Nǐ xué Déyǔ, duì ma? — Déyǔ hěn nán, wǒ bù xué Déyǔ, wǒ xué Rìyǔ.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的拼音和汉越读音",
+   "vi": "Viết phiên âm và âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ | Phiên âm & HV | Từ / Chữ | Phiên âm & HV | Từ / Chữ | Phiên âm & HV\n1. 学 | …… | 6. 韩国 | …… | 11. 见 | ……\n2. 英 | …… | 7. 日 | …… | 12. 去 | ……\n3. 德 | …… | 8. 北京 | …… | 13. 邮局 | ……\n4. 俄 | …… | 9. 对 | …… | 14. 寄 | ……\n5. 法 | …… | 10. 明天 | …… | 15. 信 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 学 | xué — Học | 6. 韩国 | Hánguó — Hàn Quốc | 11. 见 | jiàn — Kiến\n2. 英 | yīng — Anh | 7. 日 | rì — Nhật | 12. 去 | qù — Khứ\n3. 德 | dé — Đức | 8. 北京 | Běijīng — Bắc Kinh | 13. 邮局 | yóujú — Bưu cục\n4. 俄 | é — Nga | 9. 对 | duì — Đối | 14. 寄 | jì — Ký\n5. 法 | fǎ — Pháp | 10. 明天 | míngtiān — Minh thiên | 15. 信 | xìn — Tín"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 3\n1. Quy tắc biến điệu của “不” (bù): Thanh gốc là thanh 4 (bù). Khi đứng trước một âm tiết thanh 4 khác, 不 đọc thành thanh 2 (bú): 不去 (bú qù), 不寄 (bú jì), 不大 (bú dà), 不对 (bú duì). Khi đứng trước thanh 1, 2, 3 giữ nguyên thanh 4: 不忙 (bù máng), 不难 (bù nán), 不好 (bù hǎo).\n2. Quy tắc viết vận mẫu 'ü' sau thanh mẫu j, q, x, y: Khi 'ü' đi với j, q, x, y bắt buộc bỏ hai chấm trên đầu (nhưng vẫn đọc là /ü/): 语 (yǔ), 局 (jú), 取 (qǔ), 去 (qù), 学 (xué). Phân biệt với n, l phải giữ nguyên hai chấm (女 nǚ).\n3. Quy tắc viết tỉnh lược vận mẫu 'iou': Khi đứng một mình thành âm tiết thì viết thành 'you' (邮 yóu). Khi ghép với thanh mẫu phía trước thì bỏ 'o', viết gọn thành '-iu' (九 jiǔ), dấu thanh điệu đánh trên chữ 'u'.\n4. Ngữ pháp & Mẫu câu giao tiếp Bài 3: • Cấu trúc Động từ + Tân ngữ: 学汉语 (học tiếng Hán), 去邮局 (đi bưu điện), 寄信 (gửi thư), 取钱 (rút tiền).\n• Câu xác nhận: ..., 对吗？ (..., đúng không?) → Trả lời: 对 (Đúng) / 不对 (Không đúng).\n• Hẹn gặp lại: Thời gian + 见！ → 明天见！ (Ngày mai gặp lại!)."
+ ]
+}

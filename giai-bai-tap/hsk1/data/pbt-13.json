@@ -1,0 +1,244 @@
+{
+ "so": 13,
+ "topic": "Bài 13",
+ "sections": [
+  {
+   "zh": "把下列形容词分成各组反义词",
+   "vi": "Chọn ra các cặp từ trái nghĩa",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "重   少   轻   难   新   白   多   容易   旧   黑\n\n____ ><   ……………",
+     "imgs": [],
+     "ref": {
+      "ans": "重 (zhòng - nặng)   ><   轻 (qīng - nhẹ)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "____ ><   ……………",
+     "imgs": [],
+     "ref": {
+      "ans": "多 (duō - nhiều)   ><   少 (shǎo - ít)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "____ ><   ……………",
+     "imgs": [],
+     "ref": {
+      "ans": "难 (nán - khó)   ><   容易 (róngyì - dễ)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "____ ><   ……………",
+     "imgs": [],
+     "ref": {
+      "ans": "新 (xīn - mới)   ><   旧 (jiù - cũ)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "____ ><   ……………",
+     "imgs": [],
+     "ref": {
+      "ans": "白 (bái - trắng)   ><   黑 (hēi - đen)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "把下列句子改成正反问句",
+   "vi": "Chuyển các câu hỏi sau sang câu hỏi chính phản",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "你有中国朋友吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "你有没有中国朋友？ (Lưu ý: Động từ 有 phủ định bằng 没有, không dùng 不有.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "白教授在吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "白教授在不在？"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "这是你的英文书吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "这是不是你的英文书？"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "你买汉英词典吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "你买不买汉英词典？"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "你觉得汉语难吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "你觉得汉语难不难？"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "根据下列句子中的划线部分提问",
+   "vi": "Đặt câu hỏi cho phần gạch chân",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "我的箱子里有⟦很多中文书⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "你的箱子里有什么？ (Hỏi vật bên trong vali: có cái gì?)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "小王给⟦她的新同屋⟧介绍一个汉语老师。",
+     "imgs": [],
+     "ref": {
+      "ans": "小王给谁介绍一个汉语老师？ (Hỏi đối tượng được giới thiệu: giới thiệu cho ai?)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "这两个苹果，⟦大⟧的是我的，小的是哥哥的。",
+     "imgs": [],
+     "ref": {
+      "ans": "这两个苹果，哪个是我的，哪个是哥哥的？ (Hỏi lựa chọn trong phạm vi đã biết: cái nào?)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "我要去⟦图书馆⟧找一本中国历史书。",
+     "imgs": [],
+     "ref": {
+      "ans": "你要去哪儿找一本中国历史书？ (Hỏi địa điểm: đi đâu?)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "玛丽和麦克都在⟦北京大学⟧学习汉语。",
+     "imgs": [],
+     "ref": {
+      "ans": "玛丽和麦克都在哪儿学习汉语？ (Hỏi địa điểm học tập: ở đâu?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "综合填空",
+   "vi": "Điền 1 từ thích hợp vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "1. 这两个箱子 (1) …………… 是我的。新的箱子里有两 (2) …………… 茅台酒、几 (3) …………… 法国香水、几 (4) …………… 衣服，还有一 (5) …………… 雨伞和一 (6) …………… 日用品。这些东西都是 (7) …………… 我家里人买 (8) …………… 。旧的箱子里都 (9) …………… 外文书，有一些是中文的，一些是英文 (10) …………… 。\n2. 我刚来北京学习汉语。我的日用品不太多。今天我和麦克去超市买日用品。我要买一 (11) …………… 大衣和两 (12) …………… 毛衣。我没有雨伞，所以我买一 (13) …………… 雨伞。今天也是麦克的生日，我给他买一 (14) …………… 很大的生日蛋糕。他很喜欢。我还买十 (15) …………… 酒，中国的红酒很好喝。\n3. 超市里还有很多学习用品。我和麦克买两 (16) …………… 汉英词典。我买十 (17) …………… 本子、三 (18) …………… 铅笔、四 (19) …………… 圆珠笔、一 (20) …………… 中国地图、一 (21) …………… 北京地图。我和麦克都喜欢看中文杂志和画报。我们一共买六 (22) …………… 杂志和画报。今天我们买的东西很多，一共花了三百六十四 (23) …………… 五 (24) …………… 六 (25) …………… 。",
+     "imgs": [],
+     "ref": {
+      "ans": "Đoạn 1: (1) 都 (đều)   |   (2) 瓶 (bình/chai rượu)   |   (3) 瓶 (lọ nước hoa)   |   (4) 件 (bộ/chiếc quần áo)   |   (5) 把 (cái ô có tay cầm)   |   (6) 些 (một ít/vài đồ dùng)   |   (7) 给 / 替 (mua cho)   |   (8) 的 (cấu trúc 是……的)   |   (9) 是 (là)   |   (10) 的 (đại từ hóa).\nĐoạn 2: (11) 件 (áo khoác)   |   (12) 件 (áo len)   |   (13) 把 (cái ô)   |   (14) 个 (cái bánh sinh nhật)   |   (15) 瓶 (chai rượu).\nĐoạn 3: (16) 本 (quyển từ điển)   |   (17) 本 / 个 (quyển vở)   |   (18) 支 (cây bút chì)   |   (19) 支 (cây bút bi)   |   (20) 张 (tấm bản đồ)   |   (21) 张 (tấm bản đồ)   |   (22) 本 (quyển tạp chí)   |   (23) 块 / 元 (đồng/tệ)   |   (24) 毛 / 角 (hào)   |   (25) 分 (xu)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Vali của chúng tôi ở đằng kia, chiếc to là của anh ấy, chiếc nhỏ là của tôi.",
+     "imgs": [],
+     "ref": {
+      "ans": "我们的箱子在那儿，大的是他的，小的是我的。"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "— Bạn có quen anh ấy không?\n   — Có, anh ấy là bạn của anh trai tôi.\n   → ____",
+     "imgs": [],
+     "ref": {
+      "ans": "— 你认识他吗？（hoặc 你认识不认识他？）\n   — 认识，他是我哥哥的朋友。"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "— Những thứ này là của ai?\n   — Những thứ đó đều là của mẹ tôi mua cho tôi hôm qua.\n   → ____",
+     "imgs": [],
+     "ref": {
+      "ans": "— 这些东西是谁的？\n   — 那些东西都是昨天我妈妈给我买的。"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "— Áo len giá bao nhiêu một chiếc?\n   — Cái màu đỏ 50 nghìn đồng, cái màu trắng 45 nghìn đồng. Bạn chọn chiếc nào?\n   → ____",
+     "imgs": [],
+     "ref": {
+      "ans": "— 毛衣多少钱一件？\n   — 红的五万（越南）盾，白的四万五千（越南）盾。你要哪件？"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 有 | …… | 8. 西 | ……\n2. 重 | …… | 9. 品 | ……\n3. 黑 | …… | 10. 衣服 | ……\n4. 红 | …… | 11. 雨 | ……\n5. 轻 | …… | 12. 本 | ……\n6. 旧 | …… | 13. 词典 | ……\n7. 药 | …… | 14. 香 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin & Hán Việt | Từ / Chữ | Pinyin & Hán Việt\n1. 有 | yǒu — Hữu (có) | 8. 西 | xī — Tây (phía tây; 东西: đồ vật)\n2. 重 | zhòng — Trọng (nặng) | 9. 品 | pǐn — Phẩm (vật phẩm)\n3. 黑 | hēi — Hắc (màu đen) | 10. 衣服 | yīfu — Y phục (quần áo)\n4. 红 | hóng — Hồng (màu đỏ) | 11. 雨 | yǔ — Vũ (mưa)\n5. 轻 | qīng — Khinh (nhẹ) | 12. 本 | běn — Bản (quyển, cuốn)\n6. 旧 | jiù — Cựu (cũ) | 13. 词典 | cídiǎn — Từ điển\n7. 药 | yào — Dược (thuốc) | 14. 香 | xiāng — Hương (thơm; 香水: nước hoa)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 13\n1. Cụm chữ 的 (的字短语): Danh từ / Đại từ / Tính từ + 的 dùng để thay thế danh từ đã nhắc tới trước đó, tránh lặp từ (大的是他的，小的是我的; 红的; 新的).\n2. Câu hỏi chính phản (正反疑问句): Dùng dạng khẳng định + phủ định của động từ hoặc tính từ chính (V 不 V / Adj 不 Adj). Riêng động từ 有 dùng 有没有. Cuối câu hỏi chính phản KHÔNG dùng trợ từ 吗.\n3. Bảng tổng hợp lượng từ trọng tâm Bài 13: 把 (cái ô, ghế có tay cầm); 件 (quần áo); 瓶 (chai, lọ); 本 (sách, vở, từ điển, tạp chí); 支 (bút); 张 (bản đồ, giấy, ảnh, bàn); 个 (người, bánh, vali)."
+ ]
+}

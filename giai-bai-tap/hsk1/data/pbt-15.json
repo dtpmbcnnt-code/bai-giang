@@ -1,0 +1,216 @@
+{
+ "so": 15,
+ "topic": "Bài 15 — 你们公司有多少职员 (Công ty các bạn có bao nhiêu nhân viên?)",
+ "sections": [
+  {
+   "zh": "用汉字写出下列数字的读法",
+   "vi": "Viết cách đọc các con số sau bằng chữ Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "1.   275   → ____ 4.   10.005   → ____\n2.   901   → ____ 5.   207.005   → ____\n3.   2.015   → ____",
+     "imgs": [],
+     "ref": {
+      "ans": "1. 275 → 二百七十五 (èrbǎi qīshíwǔ — lưu ý: ở hàng trăm có thể đọc 二百 hoặc 两百, nhưng trước hàng chục và đơn vị chỉ dùng 二).\n2. 901 → 九百零一 (jiǔbǎi líng yī — chữ số 0 nằm giữa hàng trăm và hàng đơn vị đọc là 零 líng).\n3. 2.015 → 两千零一十五 (liǎngqiān líng yīshíwǔ — từ hàng nghìn trở lên ưu tiên dùng 两 liǎng; số 0 ở giữa đọc một chữ 零).\n4. 10.005 → 一万零五 (yí wàn líng wǔ — đơn vị 10.000 là 万 wàn; nhiều chữ số 0 đứng liền nhau ở giữa chỉ đọc một lần 零).\n5. 207.005 → 二十万七千零五 (èrshí wàn qīqiān líng wǔ — tách 4 chữ số từ phải sang: 20|7005 → 二十万 + 七千零五)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "用汉字填写数词和量词",
+   "vi": "Viết các số sau bằng chữ Hán và điền lượng từ thích hợp",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "STT | Số lượng & Danh từ | Chữ Hán (Số từ + Lượng từ + Danh từ) | Phiên âm (Pinyin)\n1 | 205   +   香水 (nước hoa) | …… | ……\n2 | 30   +   词典 (từ điển) | …… | ……\n3 | 13   +   衣服 (quần áo) | …… | ……\n4 | 2   +   老师 (thầy/cô giáo) | …… | ……\n5 | 100   +   苹果 (táo) | …… | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Số & Danh từ | Đáp án chuẩn (Số từ + Lượng từ + Danh từ) | Phiên âm & Giải thích lượng từ\n205 + 香水 | 二百零五瓶香水 | èrbǎi líng wǔ píng xiāngshuǐ (瓶 píng: lọ, chai)\n30 + 词典 | 三十本词典 | sānshí běn cídiǎn (本 běn: quyển, cuốn — dùng cho sách vở)\n13 + 衣服 | 十三件衣服 | shísān jiàn yīfu (件 jiàn: chiếc, bộ — dùng cho áo, quần áo)\n2 + 老师 | 两位老师 / 两个老师 | liǎng wèi lǎoshī (位 wèi: vị — biểu thị sự kính trọng; số 2 trước lượng từ dùng 两)\n100 + 苹果 | 一百个苹果 / 一百斤苹果 | yìbǎi gè píngguǒ (个 gè: quả, cái; hoặc 斤 jīn: cân)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ/cụm từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "服务员 / 中国 / 的 / 饭馆 / 是 / 他 / 也",
+     "imgs": [],
+     "ref": {
+      "ans": "他也是中国饭馆的服务员。 (Tā yě shì Zhōngguó fànguǎn de fúwùyuán. — Anh ấy cũng là nhân viên phục vụ của nhà hàng Trung Quốc.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "老 / 我 / 是 / 教授 / 白 / 的 / 爸爸 / 朋友",
+     "imgs": [],
+     "ref": {
+      "ans": "白教授是我爸爸的老朋友。 (Bái jiàoshòu shì wǒ bàba de lǎo péngyou. — Giáo sư Bạch là bạn cũ của bố tôi.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "韩国 / 哥哥 / 一 / 我 / 家 / 公司 / 现在 / 是 / 的 / 经理",
+     "imgs": [],
+     "ref": {
+      "ans": "我哥哥现在是一家韩国公司的经理。 (Wǒ gēge xiànzài shì yì jiā Hánguó gōngsī de jīnglǐ. — Anh trai tôi hiện nay là giám đốc của một công ty Hàn Quốc.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "都 / 上午 / 图书馆 / 不 / 今天 / 去 / 同学们",
+     "imgs": [],
+     "ref": {
+      "ans": "今天上午同学们不都去图书馆。 (Jīntiān shàngwǔ tóngxuémen bù dōu qù túshūguǎn. — Sáng hôm nay không phải tất cả các bạn học đều đi thư viện. Lưu ý: 不都 = phủ định bộ phận.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "女 / 很 / 电影 / 中国 / 演员 / 那 / 喜欢 / 我 / 个",
+     "imgs": [],
+     "ref": {
+      "ans": "我很喜欢那个中国女电影演员。 (Wǒ hěn xǐhuan nàge Zhōngguó nǚ diànyǐng yǎnyuán. — Tôi rất thích nữ diễn viên điện ảnh Trung Quốc đó.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "根据下列句子中的划线部分提问",
+   "vi": "Đặt câu hỏi cho phần gạch chân trong các câu sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "我家有三口人。",
+     "imgs": [],
+     "ref": {
+      "ans": "你家有几口人？ (Nǐ jiā yǒu jǐ kǒu rén? — Nhà bạn có mấy người? Hỏi số lượng thành viên gia đình dưới 10 dùng 几口人.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "我们不都是留学生。",
+     "imgs": [],
+     "ref": {
+      "ans": "你们都是留学生吗？ (Nǐmen dōu shì liúxuéshēng ma? — Các bạn đều là lưu học sinh phải không? Phủ định bộ phận 不都 trả lời cho câu hỏi 都是...吗.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "今天中午我朋友吃五个包子。",
+     "imgs": [],
+     "ref": {
+      "ans": "今天中午你朋友吃几个包子？ (Jīntiān zhōngwǔ nǐ péngyou chī jǐ gè bāozi? — Trưa nay bạn của bạn ăn mấy cái bánh bao?)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "他要换五百美元。",
+     "imgs": [],
+     "ref": {
+      "ans": "他要换多少美元？ (Tā yào huàn duōshao Měiyuán? — Anh ấy muốn đổi bao nhiêu đô la Mỹ? Số lượng lớn 500 dùng 多少.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "我们班有十五个男学生。",
+     "imgs": [],
+     "ref": {
+      "ans": "你们班有多少（个）男学生？ (Nǐmen bān yǒu duōshao [gè] nán xuésheng? — Lớp các bạn có bao nhiêu nam sinh?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "读后回答问题",
+   "vi": "Đọc đoạn văn và trả lời câu hỏi",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "我们的公司不太大，公司的职员也不多。王先生是我们公司的经理，他很忙，他上午来公司工作，下午很晚才下班。他是个很好的经理，我们都喜欢他。张小姐是王先生的秘书，她很漂亮，她工作很认真，我们常常和她去看电影。老刘是我们公司的司机，他开一辆大的和一辆小的汽车。大的是黑颜色的，它不太新；那辆小的是白色的，是王经理的。老刘每天开车接送王经理上下班。老刘也是个很好的人，我们也喜欢他。我们公司人不多，我们都喜欢在这儿工作。\n\n“我们”的公司职员多不多？",
+     "imgs": [],
+     "ref": {
+      "ans": "“我们”的公司职员多不多？ → 不太多（公司职员不多）。 (Không nhiều lắm.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "谁是公司的经理？",
+     "imgs": [],
+     "ref": {
+      "ans": "谁是公司的经理？ → 王先生是公司的经理。 (Ông Vương là giám đốc của công ty.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "他有秘书吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "他有秘书吗？ → 有，张小姐是他的秘书。 (Có, cô Trương là thư ký của ông ấy.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "张小姐怎么样？",
+     "imgs": [],
+     "ref": {
+      "ans": "张小姐怎么样？ → 她很漂亮，工作也很认真。 (Cô ấy rất xinh đẹp, làm việc cũng rất chăm chỉ/nghiêm túc.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "老刘是谁？他开什么车？",
+     "imgs": [],
+     "ref": {
+      "ans": "老刘是谁？他开什么车？ → 老刘是公司的司机。他开一辆大的（黑颜色的）和一辆小的（白色的）汽车。 (Ông Lưu là tài xế của công ty. Ông ấy lái một chiếc ô tô to màu đen và một chiếc ô tô nhỏ màu trắng.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "STT | Từ / Chữ Hán | Âm Hán Việt | STT | Từ / Chữ Hán | Âm Hán Việt\n1 | 公司 | …… | 5 | 经理 | ……\n2 | 职员 | …… | 6 | 秘书 | ……\n3 | 照片 | …… | 7 | 大概 | ……\n4 | 家 | …… | 8 | 万 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ Hán | Phiên âm & Âm Hán Việt | Từ / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 公司 | gōngsī — Công ty | 5. 经理 | jīnglǐ — Kinh lý (giám đốc)\n2. 职员 | zhíyuán — Chức viên (nhân viên) | 6. 秘书 | mìshū — Bí thư (thư ký)\n3. 照片 | zhàopiàn — Chiếu phiến (bức ảnh) | 7. 大概 | dàgài — Đại khái (khoảng chừng)\n4. 家 | jiā — Gia (nhà / lượng từ công ty) | 8. 万 | wàn — Vạn (mười nghìn)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "TỔNG HỢP KIẾN THỨC TRỌNG TÂM BÀI 15\n1. Câu chữ “有” (yǒu) biểu thị sự tồn tại / sở hữu: Chủ ngữ (Nơi chốn / Người) + 有 + Tân ngữ (Người / Vật). Ví dụ: 你们公司有多少职员？ (Công ty các bạn có bao nhiêu nhân viên?). Phủ định dùng 没有 (méiyǒu), tuyệt đối không dùng 不有.\n2. Cách đếm số hàng trăm, hàng nghìn, hàng vạn: Đơn vị cơ bản trong tiếng Trung ngắt theo nhóm 4 chữ số: 个 (đơn vị) → 十 (chục) → 百 (trăm) → 千 (nghìn) → 万 (vạn = 10.000). Nếu ở giữa có một hoặc nhiều số 0 liền nhau thì chỉ đọc một chữ 零 (líng).\n3. Phân biệt “二” (èr) và “两” (liǎng): Trước lượng từ bắt buộc dùng 两 (两个人, 两家公司, 两位老师); trước 千, 万 thường dùng 两 (两千, 两万); trong số đếm thứ tự, số điện thoại, hàng chục/đơn vị dùng 二 (十二, 二十五).\n4. Lượng từ “家” (jiā) và “口” (kǒu): 家 là lượng từ cho các cơ sở kinh doanh, gia đình, công ty, ngân hàng, nhà hàng (一家公司, 一家银行); 口 dùng để đếm số người trong gia đình (我家有四口人)."
+ ]
+}

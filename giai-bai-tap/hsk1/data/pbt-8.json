@@ -1,0 +1,300 @@
+{
+ "so": 8,
+ "topic": "Bài 8",
+ "sections": [
+  {
+   "zh": "选择正确的注音法",
+   "vi": "Chọn cách ghi phiên âm đúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "一斤",
+     "options": [
+      "yíjīn",
+      "yījīn",
+      "yìjīn"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "一斤 → C. yìjīn (jīn mang thanh 1 nên '一' biến điệu thành thanh 4 yì)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "多少",
+     "options": [
+      "duòshao",
+      "duōshāo",
+      "duōshao"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "多少 → C. duōshao (duō mang thanh 1 đặt trên 'o'; shao đọc thanh nhẹ không dấu)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "一共",
+     "options": [
+      "yígòng",
+      "yigong",
+      "yīgòng"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "一共 → A. yígòng (gòng mang thanh 4 nên '一' biến điệu thành thanh 2 yí)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "贵",
+     "options": [
+      "guì",
+      "gùi",
+      "guèi"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "贵 → A. guì (vận mẫu tỉnh lược '-ui' đặt dấu thanh trên nguyên âm sau 'i')."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "橘子",
+     "options": [
+      "júzī",
+      "jǘzi",
+      "júzi"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "橘子 → C. júzi (j + ü bỏ hai chấm trên đầu; hậu tố 子 đọc thanh nhẹ không dấu)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "选择正确的答句",
+   "vi": "Chọn câu trả lời đúng",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "“你好，你买什么？”",
+     "options": [
+      "太贵了，一块五吧。",
+      "一共八块五。",
+      "草莓多少钱一斤？",
+      "我不买香蕉。"
+     ],
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "“你好，你买什么？” → C. 草莓多少钱一斤？ (Người bán hỏi mua gì, người mua hỏi giá dâu tây bao nhiêu tiền một cân)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "“一共多少钱？”",
+     "options": [
+      "我还要几斤苹果。",
+      "二十一块，你给二十块吧。",
+      "找你两块。",
+      "你给钱吧。"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "“一共多少钱？” → B. 二十一块，你给二十块吧。 (Hỏi tổng tiền, người bán báo giá 21 tệ và bớt còn 20 tệ)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "“今天中午你去哪儿吃饭？”",
+     "options": [
+      "我去食堂。",
+      "我吃两个面包。",
+      "我不吃米饭。",
+      "他回家吃饭。"
+     ],
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "“今天中午你去哪儿吃饭？” → A. 我去食堂。 (Hỏi địa điểm ăn trưa '去哪儿', trả lời nơi chốn '去食堂')."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "“我去买橘子，你去吗？”",
+     "options": [
+      "我不去公园，我去食堂。",
+      "我不去，你去吧。",
+      "我要一斤橘子。",
+      "谢谢，给你我的钱。"
+     ],
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "“我去买橘子，你去吗？” → B. 我不去，你去吧。 (Rủ đi mua quýt, đáp lại không đi và bảo đối phương cứ đi đi)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "“你还要别的吗？”",
+     "options": [
+      "谢谢，我不去。",
+      "二十五太贵了，三块吧。",
+      "三块，好吗？",
+      "梨多少钱一斤？"
+     ],
+     "imgs": [],
+     "key": "XTNb",
+     "ref": {
+      "ans": "“你还要别的吗？” → D. 梨多少钱一斤？ (Người bán hỏi còn mua thêm gì khác không, khách hỏi giá lê)."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "根据下列句子中的划线部分提问",
+   "vi": "Đặt câu hỏi cho phần gạch chân",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "我们的汉语老师是⟦越南⟧人。",
+     "imgs": [],
+     "ref": {
+      "ans": "你们的汉语老师是哪国人？ (Thầy/cô giáo tiếng Hán của các bạn là người nước nào?)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "昨天我买⟦一斤苹果⟧，我妈妈买⟦三斤橘子⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "昨天你买什么，你妈妈买什么？ (Hôm qua bạn mua gì, mẹ bạn mua gì?)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "两个包子，一碗面条一共⟦十块钱⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "两个包子，一碗面条一共多少钱？ (Hai cái bánh bao, một bát mì tổng cộng bao nhiêu tiền?)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "中午我们去⟦学校食堂⟧吃饭。",
+     "imgs": [],
+     "ref": {
+      "ans": "中午你们去哪儿吃饭？ (Trưa nay các bạn đi đâu ăn cơm?)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "那些是⟦美国苹果⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "那些是什么？ (Những thứ kia là cái gì?)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "我还要⟦两斤葡萄⟧。",
+     "imgs": [],
+     "ref": {
+      "ans": "你还要什么？ (Bạn còn muốn mua gì nữa?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "用下列词语写一段会话",
+   "vi": "Dùng các từ gợi ý để viết một đoạn hội thoại theo tình huống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ gợi ý:   苹果   多少   太……了   少   吧   要   几   给   一共\nTình huống: 买苹果 (Mua táo)\n ____\n ____\n ____",
+     "imgs": [],
+     "ref": {
+      "ans": "• A（顾客）：你好！苹果多少钱一斤？ (Chào anh/chị! Táo bao nhiêu tiền một cân?)\n• B（售货员）：六块一斤。你要几斤？ (Sáu tệ một cân. Bạn muốn mua mấy cân?)\n• A（顾客）：六块太贵了！四块五吧。 (Sáu tệ đắt quá! Bốn tệ rưỡi nhé.)\n• B（售货员）：四块五太少了，五块吧。 (Bốn tệ rưỡi ít quá, năm tệ nhé.)\n• A（顾客）：好，我要三斤。一共多少钱？ (Được, tôi lấy ba cân. Tổng cộng bao nhiêu tiền?)\n• B（售货员）：一共十五块。 (Tổng cộng 15 tệ.)\n• A（顾客）：给你钱。 (Gửi bạn tiền.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "— Quýt bao nhiêu một cân?   — Bốn tệ, anh mua mấy cân?   — Đắt quá, hai tệ nhé.",
+     "imgs": [],
+     "ref": {
+      "ans": "— Quýt bao nhiêu một cân?   — Bốn tệ, anh mua mấy cân?   — Đắt quá, hai tệ nhé.\n   → — 橘子多少钱一斤？   — 四块，你买几斤？   — 太贵了，两块吧。 (Lưu ý: trước lượng từ 斤 dùng 两 liǎng, không dùng 二)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "Hôm nay tôi mua rất nhiều hoa quả: hai cân táo, ba cân lê, tổng cộng hết 50 tệ.",
+     "imgs": [],
+     "ref": {
+      "ans": "Hôm nay tôi mua rất nhiều hoa quả: hai cân táo, ba cân lê, tổng cộng hết 50 tệ.\n   → 今天我买很多水果：两斤苹果，三斤梨，一共五十块。 (Jīntiān wǒ mǎi hěn duō shuǐguǒ: liǎng jīn píngguǒ, sān jīn lí, yígòng wǔshí kuài.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 水果 | …… | 3. 别的 | ……\n2. 多少 | …… | 4. 一共 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 水果 | shuǐguǒ — Thủy quả (hoa quả) | 3. 别的 | biéde — Biệt đích (cái khác)\n2. 多少 | duōshao — Đa thiểu (bao nhiêu) | 4. 一共 | yígòng — Nhất cộng (tổng cộng)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 8\n1. Phân biệt 二 (èr) và 两 (liǎng): • Dùng 二 khi đếm số, đọc số thứ tự, số điện thoại, số phòng, hoặc đứng ở hàng đơn vị/hàng chục (二十二, 第二).\n• Dùng 两 khi đứng trực tiếp trước lượng từ: 两斤苹果 (hai cân táo), 两块钱 (hai tệ), 两个人 (hai người).\n2. Đơn vị tiền tệ Trung Quốc (khẩu ngữ ↔ văn viết): 块 (kuài) ↔ 元 (yuán - đồng/tệ); 毛 (máo) ↔ 角 (jiǎo - hào); 分 (fēn - xu). Ví dụ: 八块五 (毛) = 8,5 tệ.\n3. Phân biệt 几 (jǐ) và 多少 (duōshao): • 几 hỏi số lượng nhỏ (thường dưới 10) và bắt buộc có lượng từ đi kèm: 你要几斤？ (Bạn muốn mấy cân?).\n• 多少 hỏi số lượng bất kỳ (thường trên 10 hoặc hỏi giá tiền) và có thể lược bỏ lượng từ: 多少钱？ (Bao nhiêu tiền?).\n4. Cấu trúc cảm thán 太 + Adj + 了: 太贵了！ (Đắt quá!), 太好了！ (Tốt quá!), 太多了！ (Nhiều quá!)."
+ ]
+}

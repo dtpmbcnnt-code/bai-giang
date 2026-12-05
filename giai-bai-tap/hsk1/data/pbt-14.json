@@ -1,0 +1,237 @@
+{
+ "so": 14,
+ "topic": "Bài 14 — 你的车是新的还是旧的 (Xe của bạn là xe mới hay xe cũ?)",
+ "sections": [
+  {
+   "zh": "模仿例子改写句子",
+   "vi": "Viết lại các câu sau theo mẫu",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Mẫu (例子): 这是我的笔。   →   这支笔是我的。\n\n这是我朋友的新车。",
+     "imgs": [],
+     "ref": {
+      "ans": "这辆新车是我朋友的。 (Zhè liàng xīn chē shì wǒ péngyou de. — Chiếc xe mới này là của bạn tôi. Lượng từ của xe là 辆 liàng.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "这都是红橘子。",
+     "imgs": [],
+     "ref": {
+      "ans": "这些橘子都是红的。 (Zhèxiē júzi dōu shì hóng de. — Những quả quýt này đều là màu đỏ. Số nhiều dùng lượng từ bất định 些 xiē.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "那是我妹妹的一些本子。",
+     "imgs": [],
+     "ref": {
+      "ans": "那些本子是我妹妹的。 (Nàxiē běnzi shì wǒ mèimei de. — Những quyển vở kia là của em gái tôi. Lưu ý bản scan gốc gõ nhầm '本字', chuẩn là '本子'.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "这不是我妈妈的钱。",
+     "imgs": [],
+     "ref": {
+      "ans": "这笔钱不是我妈妈的。 / 这些钱不是我妈妈的。 (Số tiền này không phải của mẹ tôi. Tiền không đếm từng cái nên dùng 笔 bǐ [khoản] hoặc 些 xiē [một ít].)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "这是我姐姐新买的衣服。",
+     "imgs": [],
+     "ref": {
+      "ans": "这件新买的衣服是我姐姐的。 / 这件衣服是我姐姐新买的。 (Chiếc áo mới mua này là của chị gái tôi. Lượng từ của quần áo là 件 jiàn.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "组句",
+   "vi": "Sắp xếp các từ/cụm từ cho sẵn thành câu hoàn chỉnh",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "你 / 支 / 笔 / 的 / 吗 / 是 / 这",
+     "imgs": [],
+     "ref": {
+      "ans": "这支笔是你的吗？ (Zhè zhī bǐ shì nǐ de ma? — Cây bút này là của bạn phải không?)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "的 / 新 / 是 / 不是 / 车 / 旧 / 我 / 的 / 的",
+     "imgs": [],
+     "ref": {
+      "ans": "我的车不是新的，是旧的。 / 我的车是新的，不是旧的。 (Xe của tôi không phải xe mới, là xe cũ.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "那 / 颜色 / 妈妈 / 件 / 黑 / 的 / 是 / 大衣 / 我 / 的",
+     "imgs": [],
+     "ref": {
+      "ans": "那件黑颜色的大衣是我妈妈的。 (Nà jiàn hēi yánsè de dàyī shì wǒ māma de. — Chiếc áo khoác màu đen kia là của mẹ tôi.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "要 / 你 / 橘子 / 买 / 还是 / 苹果 / 买",
+     "imgs": [],
+     "ref": {
+      "ans": "你说，你要买苹果还是买橘子？ / 你要买苹果还是买橘子？ (Bạn muốn mua táo hay mua quýt? — Câu hỏi lựa chọn dùng 还是 háishi.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "还是 / 大衣 / 黑 / 白 / 哥哥 / 的 / 的 / 的 / 是",
+     "imgs": [],
+     "ref": {
+      "ans": "哥哥的大衣是黑的还是白的？ (Gēge de dàyī shì hēi de háishi bái de? — Áo khoác của anh trai là màu đen hay màu trắng?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "读后回答问题",
+   "vi": "Đọc đoạn văn và trả lời câu hỏi",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "王大国是北京大学的学生，他的身体很好，学习也很好。王大国学习英语，一个中国老师教他们语法课，一个英国老师教他们听力课。他说：“英语课课文很有意思，语法很容易，听力也不难”。他问我：“汉语课怎么样？”我说：“汉语课也很有意思。”\n\n王大国在哪儿学习？",
+     "imgs": [],
+     "ref": {
+      "ans": "王大国在哪儿学习？ → 他在北京大学学习。 (Anh ấy học ở Đại học Bắc Kinh.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "他学习什么？",
+     "imgs": [],
+     "ref": {
+      "ans": "他学习什么？ → 他学习英语。 (Anh ấy học tiếng Anh.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "谁教他们英语？",
+     "imgs": [],
+     "ref": {
+      "ans": "谁教他们英语？ → 一个中国老师教他们语法课，一个英国老师教他们听力课。 (Một thầy/cô giáo Trung Quốc dạy môn ngữ pháp, một thầy/cô giáo Anh dạy môn nghe.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "他觉得英语怎么样？",
+     "imgs": [],
+     "ref": {
+      "ans": "他觉得英语怎么样？ → 他觉得英语课课文很有意思，语法很容易，听力也不难。 (Anh ấy thấy bài khóa tiếng Anh rất thú vị, ngữ pháp rất dễ, nghe cũng không khó.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "“我”觉得汉语怎么样？",
+     "imgs": [],
+     "ref": {
+      "ans": "“我”觉得汉语怎么样？ → “我”觉得汉语课也很有意思。 (“Tôi” thấy môn tiếng Hán cũng rất thú vị.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "造句",
+   "vi": "Đặt câu với mỗi từ cho sẵn dưới đây",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "最近 (zuìjìn — dạo này, gần đây):",
+     "imgs": [],
+     "ref": {
+      "ans": "最近：最近你身体怎么样？ / 最近我工作很忙。 (Dạo này sức khỏe bạn thế nào? / Dạo này công việc của tôi rất bận.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "颜色 (yánsè — màu sắc):",
+     "imgs": [],
+     "ref": {
+      "ans": "颜色：这件毛衣的颜色很好看。 / 你喜欢什么颜色？ (Màu sắc của chiếc áo len này rất đẹp. / Bạn thích màu gì?)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "有点儿 (yǒudiǎnr — hơi, một chút):",
+     "imgs": [],
+     "ref": {
+      "ans": "有点儿：今天天气有点儿冷。 / 这件衣服有点儿大。 (Thời tiết hôm nay hơi lạnh. / Chiếc áo này hơi to.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "刚 (gāng — vừa mới):",
+     "imgs": [],
+     "ref": {
+      "ans": "刚：我刚来中国学习汉语。 / 他刚去银行换钱了。 (Tôi vừa mới đến Trung Quốc học tiếng Hán. / Anh ấy vừa đi ngân hàng đổi tiền rồi.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "工作 (gōngzuò — công việc / làm việc):",
+     "imgs": [],
+     "ref": {
+      "ans": "工作：我妈妈在医院工作。 / 你的工作忙不忙？ (Mẹ tôi làm việc ở bệnh viện. / Công việc của bạn có bận không?)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "STT | Từ / Chữ Hán | Âm Hán Việt | STT | Từ / Chữ Hán | Âm Hán Việt\n1 | 新 | …… | 5 | 颜色 | ……\n2 | 旧 | …… | 6 | 辆 | ……\n3 | 还是 | …… | 7 | 有点儿 | ……\n4 | 最近 | …… | 8 | 刚刚 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ Hán | Phiên âm & Âm Hán Việt | Từ / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 新 | xīn — Tân (mới) | 5. 颜色 | yánsè — Nhan sắc (màu sắc)\n2. 旧 | jiù — Cựu (cũ) | 6. 辆 | liàng — Lượng (lượng từ: chiếc)\n3. 还是 | háishi — Hoàn thị (hay là) | 7. 有点儿 | yǒudiǎnr — Hữu điểm nhi (hơi, một chút)\n4. 最近 | zuìjìn — Tối cận (gần đây, dạo này) | 8. 刚刚 | gānggāng — Cương cương (vừa mới)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "TỔNG HỢP KIẾN THỨC TRỌNG TÂM BÀI 14\n1. Câu hỏi lựa chọn với “还是” (háishi — hay là): Dùng để đưa ra hai phương án cho người nghe lựa chọn: A 还是 B? (Ví dụ: 你的车是新的还是旧的？— Xe của bạn là xe mới hay xe cũ?). Không dùng 还是 trong câu trần thuật.\n2. Kết cấu chữ “的” (的字结构): Khi danh từ trung tâm ngữ đã rõ trong ngữ cảnh, có thể lược bỏ danh từ phía sau 的, tạo thành cụm danh từ: Đại từ / Tính từ / Danh từ + 的 (Ví dụ: 我的 [cái của tôi], 新的 [cái mới], 红颜色的 [cái màu đỏ]).\n3. Phân biệt “有点儿” (yǒudiǎnr) và “一点儿” (yìdiǎnr): 有点儿 đứng TRƯỚC tính từ/động từ tâm lý, thường biểu thị sự không hài lòng (有点儿贵 — hơi đắt, 有点儿冷 — hơi lạnh); 一点儿 đứng SAU tính từ/động từ (便宜一点儿 — rẻ một chút, 喝一点儿水 — uống một chút nước).\n4. Phó từ thời gian “刚” (gāng — vừa mới): Đứng trước động từ để biểu thị hành động xảy ra cách thời điểm nói không lâu (我刚来北京 — Tôi vừa mới đến Bắc Kinh)."
+ ]
+}

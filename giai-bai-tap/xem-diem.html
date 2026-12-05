@@ -22,11 +22,12 @@
   const app = document.getElementById('app'), me = document.getElementById('me');
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let rows = [];
+  let cap = new URLSearchParams(location.search).get('cap') || localStorage.getItem('pbt-xd-cap') || 'hsk2';
 
   async function start() {
     const { data } = await sb.auth.getSession();
     if (!data.session) return login();
-    const r = await sb.rpc('pbt_t_ketqua', { p_cap: 'hsk2' });
+    const r = await sb.rpc('pbt_t_ketqua', { p_cap: cap });
     if (r.error) return login(r.error.message);
     rows = r.data; me.innerHTML = esc(data.session.user.email) + ' · <a href="#" id="out">Đăng xuất</a>';
     document.getElementById('out').onclick = async e => { e.preventDefault(); await sb.auth.signOut(); login(); };
@@ -49,8 +50,9 @@
   function view() {
     const sos = [...new Set(rows.map(r => r.so))].sort((a, b) => a - b);
     const lops = [...new Set(rows.map(r => r.lop).filter(Boolean))].sort();
-    app.innerHTML = `<div class="hero"><div><h1>Điểm phiếu bài tập HSK 2</h1><p>${rows.length} lượt nộp. Điểm là số câu trắc nghiệm đúng.</p></div><img class="hac" src="assets/hac.png" alt=""></div>
+    app.innerHTML = `<div class="hero"><div><h1>Điểm phiếu bài tập HSK ${cap.slice(3)}</h1><p>${rows.length} lượt nộp. Điểm là số câu trắc nghiệm đúng.</p></div><img class="hac" src="assets/hac.png" alt=""></div>
       <div class="tools">
+        <select id="fcap">${['hsk1', 'hsk2'].map(c => `<option value="${c}"${c === cap ? ' selected' : ''}>HSK ${c.slice(3)}</option>`).join('')}</select>
         <select id="fso"><option value="">Tất cả phiếu</option>${sos.map(s => `<option>${s}</option>`).join('')}</select>
         <select id="flop"><option value="">Tất cả lớp</option>${lops.map(s => `<option>${esc(s)}</option>`).join('')}</select>
         <input id="fq" placeholder="Tìm tên…">
@@ -59,6 +61,7 @@
       </div><div id="tb"></div>`;
     ['fso', 'flop', 'fq', 'flast'].forEach(id => document.getElementById(id).addEventListener('input', table));
     document.getElementById('rl').onclick = start;
+    document.getElementById('fcap').onchange = e => { cap = e.target.value; localStorage.setItem('pbt-xd-cap', cap); start(); };
     document.getElementById('csv').onclick = csv;
     table();
   }
@@ -86,7 +89,7 @@
       .concat(filtered().map(x => [x.ten, x.lop, x.so, x.diem, x.tong, new Date(x.created_at).toLocaleString('vi-VN')].map(q).join(',')));
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob(['﻿' + lines.join('\n')], { type: 'text/csv' }));
-    a.download = 'diem-pbt-hsk2.csv'; a.click();
+    a.download = 'diem-pbt-' + cap + '.csv'; a.click();
   }
   start();
 })();

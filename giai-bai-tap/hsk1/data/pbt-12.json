@@ -1,0 +1,558 @@
+{
+ "so": 12,
+ "topic": "Bài 12",
+ "sections": [
+  {
+   "zh": "用适当的疑问代词填空",
+   "vi": "Chọn đại từ nghi vấn thích hợp điền vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "谁   什么   哪   几   多少   哪儿\n\n我不知道他是 ____ 国人。",
+     "imgs": [],
+     "ref": {
+      "ans": "哪: 我不知道他是哪国人。 (Tôi không biết anh ấy là người nước nào.) — 哪 + Lượng từ/Danh từ (哪国人)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "这本书是 ____ 的？",
+     "imgs": [],
+     "ref": {
+      "ans": "谁: 这本书是谁的？ (Quyển sách này là của ai?) — 谁的 hỏi người sở hữu."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "你要买 ____ 词典？",
+     "imgs": [],
+     "ref": {
+      "ans": "什么: 你要买什么词典？ (Bạn muốn mua từ điển gì?) — 什么 + Danh từ hỏi chủng loại/tên gọi."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "中午你去 ____ 吃饭？",
+     "imgs": [],
+     "ref": {
+      "ans": "哪儿: 中午你去哪儿吃饭？ (Buổi trưa bạn đi đâu ăn cơm?) — 去 + 哪儿 hỏi địa điểm."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "这是 ____ 杂志？",
+     "imgs": [],
+     "ref": {
+      "ans": "什么: 这是什么杂志？ (Đây là tạp chí gì?)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "你在 ____ 个班学习？",
+     "imgs": [],
+     "ref": {
+      "ans": "哪: 你在哪个班学习？ (Bạn học ở lớp nào?) — 哪 + 个 hỏi lựa chọn; không dùng 几 (几个班 = mấy lớp)."
+     }
+    },
+    {
+     "n": 7,
+     "kind": "text",
+     "q": "今天星期 ____ ？",
+     "imgs": [],
+     "ref": {
+      "ans": "几: 今天星期几？ (Hôm nay thứ mấy?) — Hỏi thứ trong tuần cố định dùng 星期几."
+     }
+    },
+    {
+     "n": 8,
+     "kind": "text",
+     "q": "____ 是你们的汉语老师？",
+     "imgs": [],
+     "ref": {
+      "ans": "谁: 谁是你们的汉语老师？ (Ai là giáo viên tiếng Hán của các bạn?)"
+     }
+    },
+    {
+     "n": 9,
+     "kind": "text",
+     "q": "你知道她的电话号码是 ____ 吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "多少: 你知道她的电话号码是多少吗？ (Bạn biết số điện thoại của cô ấy là bao nhiêu không?) — Hỏi số điện thoại dùng 多少."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "给“的”选择一个合适的位置",
+   "vi": "Chọn vị trí thích hợp cho từ “的”",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "pick",
+     "q": "他 A 是 B 我 C 姐姐 D 老师。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTNb",
+     "ref": {
+      "ans": "Vị trí D → 他是我姐姐的老师。 (Anh ấy là giáo viên của chị gái tôi.) — Quan hệ thân thuộc 我姐姐 lược bỏ 的, quan hệ sở hữu với 老师 cần 的."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "pick",
+     "q": "我 A 换 B 五万 C 日元 D 人民币。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTNb",
+     "ref": {
+      "ans": "Vị trí D → 我换五万日元的人民币。 *(Tôi đổi 5 vạn Yên Nhật sang Nhân dân tệ — H1 dùng 换五万日元的人民币).*"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "pick",
+     "q": "那是 A 不是张老师 B 德文 C 杂志 D？",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "Vị trí B → 那是不是张老师的德文杂志？ (Kia có phải là tạp chí tiếng Đức của thầy Trương không?) — Định ngữ chỉ người sở hữu (张老师) cần 的; định ngữ chỉ chất liệu/ngôn ngữ (德文杂志) không cần 的."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "pick",
+     "q": "王 A 老师是一位 B 很好 C 老师 D。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "Vị trí C → 王老师是一位很好的老师。 (Thầy Vương là một vị giáo viên rất tốt.) — Định ngữ là cụm tính từ có phó từ trình độ (很好) bắt buộc thêm 的."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "pick",
+     "q": "这些 A 是我 B 妈妈 C 书 D。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "Vị trí C → 这些是我妈妈的书。 (Những quyển sách này là sách của mẹ tôi.)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "pick",
+     "q": "你 A 是北京 B 大学 C 学生 D 吗？",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTJb",
+     "ref": {
+      "ans": "Vị trí C → 你是北京大学的学生吗？ (Bạn là sinh viên của Đại học Bắc Kinh à?)"
+     }
+    },
+    {
+     "n": 7,
+     "kind": "pick",
+     "q": "麦克 A 是玛丽 B 好 C 朋友 D。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "Vị trí B → 麦克是玛丽的好朋友。 (Mike là bạn tốt của Mary.) — Tính từ đơn âm tiết 好 + Danh từ (好朋友) không chèn 的 vào giữa."
+     }
+    },
+    {
+     "n": 8,
+     "kind": "pick",
+     "q": "他是我们 A 班 B 新 C 同学 D。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "Vị trí B → 他是我们班的新同学。 (Cậu ấy là bạn học mới của lớp chúng tôi.) — 新同学 là cụm cố định, 的 đặt sau 我们班."
+     }
+    },
+    {
+     "n": 9,
+     "kind": "pick",
+     "q": "学校 A 图书馆 B 书和杂志 C 很多。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTFb",
+     "ref": {
+      "ans": "Vị trí B → 学校图书馆的书和杂志很多。 (Sách và tạp chí của thư viện trường rất nhiều.)"
+     }
+    },
+    {
+     "n": 10,
+     "kind": "pick",
+     "q": "张东 A 哥哥 B 叫 C 张西 D。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "letters": true,
+     "imgs": [],
+     "key": "XTBb",
+     "ref": {
+      "ans": "Vị trí A → 张东的哥哥叫张西。 (Anh trai của Trương Đông tên là Trương Tây.) — Hai danh từ riêng/tên người (张东) + danh từ thân thuộc (哥哥) dùng 的."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "看图用词写句子",
+   "vi": "Xem tranh, dùng từ gợi ý đặt câu",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "宿舍、看",
+     "imgs": [
+      "img/12-image1.jpg"
+     ],
+     "ref": {
+      "ans": "他们在宿舍看电脑/看电影。 (Họ xem máy tính / xem phim ở ký túc xá.)"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "教室、上课",
+     "imgs": [
+      "img/12-image2.jpg"
+     ],
+     "ref": {
+      "ans": "老师和学生在教室上课。 (Giáo viên và học sinh lên lớp trong phòng học.)"
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "图书馆、看",
+     "imgs": [
+      "img/12-image3.jpg"
+     ],
+     "ref": {
+      "ans": "同学们在图书馆看书。 (Các bạn học đọc sách ở thư viện.)"
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "书店、买",
+     "imgs": [
+      "img/12-image4.jpg"
+     ],
+     "ref": {
+      "ans": "他们在书店买书。 (Họ mua sách ở hiệu sách.)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "超市、买",
+     "imgs": [
+      "img/12-image5.jpg"
+     ],
+     "ref": {
+      "ans": "妈妈在超市买菜。 (Mẹ mua rau/đồ ăn ở siêu thị.)"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "食堂、吃",
+     "imgs": [
+      "img/12-image6.jpg"
+     ],
+     "ref": {
+      "ans": "我们在食堂吃饭。 (Chúng tôi ăn cơm ở nhà ăn.)"
+     }
+    },
+    {
+     "n": 7,
+     "kind": "text",
+     "q": "银行、换",
+     "imgs": [
+      "img/12-image7.jpg"
+     ],
+     "ref": {
+      "ans": "她在银行换钱。 (Cô ấy đổi tiền ở ngân hàng.)"
+     }
+    },
+    {
+     "n": 8,
+     "kind": "text",
+     "q": "门口、见面",
+     "imgs": [
+      "img/12-image8.jpg"
+     ],
+     "ref": {
+      "ans": "他们在教室门口见面。 (Họ gặp mặt ở cửa phòng học.)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "改错句",
+   "vi": "Sửa câu sai",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "你都是泰国人吗？",
+     "imgs": [],
+     "ref": {
+      "ans": "你都是泰国人吗？ → 你们都是泰国人吗？\n   *Giải thích:* Phó từ 都 đòi hỏi chủ ngữ số nhiều (你们), không dùng với 你."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "我觉得是汉字很难。",
+     "imgs": [],
+     "ref": {
+      "ans": "我觉得是汉字很难。 → 我觉得汉字很难。\n   *Giải thích:* Trong câu vị ngữ tính từ (汉字很难), không dùng động từ 是 trước tính từ."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "中午昨天我不在家。",
+     "imgs": [],
+     "ref": {
+      "ans": "中午昨天我不在家。 → 昨天中午我不在家。\n   *Giải thích:* Trật tự từ chỉ thời gian tiếng Trung đi từ LỚN đến NHỎ (昨天 → 中午)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "谁是你们老师汉语？",
+     "imgs": [],
+     "ref": {
+      "ans": "谁是你们老师汉语？ → 谁是你们的汉语老师？\n   *Giải thích:* Định ngữ (汉语) phải đứng TRƯỚC trung tâm ngữ (老师)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "你是哪儿个班学生？",
+     "imgs": [],
+     "ref": {
+      "ans": "你是哪儿个班学生？ → 你是哪个班的学生？\n   *Giải thích:* Hỏi lựa chọn dùng 哪 + 量词 (哪个班), không dùng 哪儿 (ở đâu)."
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "我们学校是比较大。",
+     "imgs": [],
+     "ref": {
+      "ans": "我们学校是比较大。 → 我们学校比较大。\n   *Giải thích:* Câu vị ngữ tính từ dùng phó từ trình độ (比较) trực tiếp trước tính từ, bỏ 是."
+     }
+    },
+    {
+     "n": 7,
+     "kind": "text",
+     "q": "他给我很多汉语的书。",
+     "imgs": [],
+     "ref": {
+      "ans": "他给我很多汉语的书。 → 他给我很多汉语书。\n   *Giải thích:* Định ngữ chỉ ngôn ngữ/loại hình (汉语书) không dùng 的."
+     }
+    },
+    {
+     "n": 8,
+     "kind": "text",
+     "q": "昨天爱德华写信给他妈妈。",
+     "imgs": [],
+     "ref": {
+      "ans": "昨天爱德华写信给他妈妈。 → 昨天爱德华给他妈妈写信。\n   *Giải thích:* Giới từ 给 + Đối tượng (给他妈妈) phải đặt TRƯỚC động từ chính (写信)."
+     }
+    },
+    {
+     "n": 9,
+     "kind": "text",
+     "q": "我学习在河内国家大学外语大学。",
+     "imgs": [],
+     "ref": {
+      "ans": "我学习在河内国家大学外语大学。 → 我在河内国家大学外语大学学习。\n   *Giải thích:* Trạng ngữ chỉ địa điểm (在 + Địa điểm) luôn đứng TRƯỚC động từ (学习)."
+     }
+    },
+    {
+     "n": 10,
+     "kind": "text",
+     "q": "罗兰是我的同屋，都是我的同学。",
+     "imgs": [],
+     "ref": {
+      "ans": "罗兰是我的同屋，都是我的同学。 → 罗兰是我的同屋，也是我的同学。\n   *Giải thích:* Chủ ngữ là một người (罗兰), biểu thị sự tương đồng dùng 也 (cũng), không dùng 都."
+     }
+    }
+   ]
+  },
+  {
+   "zh": "综合填空",
+   "vi": "Điền 1 từ thích hợp vào chỗ trống",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "我是北京语言大学 (1) …………… 英国留学生，我 (2) …………… 玛丽。我 (3) …………… 这儿学习汉语。我觉得汉语语法不 (4) …………… 难，但是，发音 (5) …………… 难，汉字更 (6) …………… 。我每天 (7) …………… 练习发音，练习写汉字。",
+     "imgs": [],
+     "ref": {
+      "ans": "(1) 的   |   (2) 叫   |   (3) 在   |   (4) 太   |   (5) 很 / 比较   |   (6) 难   |   (7) 都"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "将下列句子排成会话",
+   "vi": "Sắp xếp các câu sau thành một đoạn hội thoại",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "order",
+     "sents": [
+      "你是留学生吧？",
+      "我觉得语法不太难，发音很难。",
+      "你好！",
+      "对，我是北京语言大学的留学生，我在那儿学习汉语。",
+      "你好！",
+      "汉语难吗？"
+     ],
+     "lab": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "key": "XSIyIDYgNCAxIDMgNSIgLCIyIDYgNCAxIDUgMyJb",
+     "ref": {
+      "ans": "Thứ tự đúng: C → E → A → D → F → B (hoặc E → C → A → D → F → B)"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "翻译成汉语",
+   "vi": "Dịch sang tiếng Hán",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "n": 1,
+     "kind": "text",
+     "q": "Trưa hôm qua tôi ăn cơm ở nhà ăn của trường, rất nhiều bạn học của tôi cũng ăn ở đó.",
+     "imgs": [],
+     "ref": {
+      "ans": "昨天中午我在学校食堂吃饭，我的很多同学也在那儿吃饭。"
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "Ở Việt Nam có rất nhiều người học tiếng Hán, nhưng tôi không học tiếng Hán, tôi và em trai tôi đều học tiếng Anh.",
+     "imgs": [],
+     "ref": {
+      "ans": "在越南有很多人学习汉语，但是我不学习汉语，我和弟弟都学习英语。"
+     }
+    }
+   ]
+  },
+  {
+   "zh": "写出汉字的汉越读音",
+   "vi": "Viết âm Hán Việt của các từ / chữ Hán sau",
+   "intro": [],
+   "notes": [],
+   "items": [
+    {
+     "kind": "text",
+     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 语言 | …… | 6. 说 | ……\n2. 大学 | …… | 7. 读 | ……\n3. 觉得 | …… | 8. 写 | ……\n4. 语法 | …… | 9. 新 | ……\n5. 听 | …… | 10. 同 | ……",
+     "imgs": [],
+     "ref": {
+      "ans": "Từ / Chữ | Pinyin & Hán Việt | Từ / Chữ | Pinyin & Hán Việt\n1. 语言 | yǔyán — Ngữ ngôn (ngôn ngữ) | 6. 说 | shuō — Thuyết (nói)\n2. 大学 | dàxué — Đại học | 7. 读 | dú — Độc (đọc)\n3. 觉得 | juéde — Giác đắc (cảm thấy) | 8. 写 | xiě — Tả (viết)\n4. 语法 | yǔfǎ — Ngữ pháp | 9. 新 | xīn — Tân (mới)\n5. 听 | tīng — Thính (nghe) | 10. 同 | tóng — Đồng (cùng)"
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhắc lại kiến thức trọng tâm Bài 12\n1. Định ngữ và trợ từ kết cấu 的: Định ngữ luôn đứng TRƯỚC trung tâm ngữ (Định ngữ + 的 + Trung tâm ngữ). Không dùng 的 khi: (a) tính từ đơn âm tiết trực tiếp bổ nghĩa cho danh từ (好朋友, 新同学); (b) danh từ chỉ ngôn ngữ/tính chất phân loại (汉语书, 德文杂志). Bắt buộc dùng 的 khi định ngữ là cụm tính từ có phó từ trình độ (很好的老师) hoặc chỉ quan hệ sở hữu (我的书).\n2. Giới từ 给 (cho): Cấu trúc S + 给 + Đối tượng + V + O (他给我介绍朋友 / 他给他妈妈写信). Tuyệt đối không đặt 给 + người ra sau động từ như tiếng Việt."
+ ]
+}
