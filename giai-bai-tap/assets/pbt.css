@@ -78,6 +78,21 @@ textarea { width: 100%; min-height: 2.6em; border: 1.5px solid var(--line); bord
 textarea:focus, select:focus { outline: 2px solid #E9B9B3; }
 .q textarea { margin-left: 2.2em; width: calc(100% - 2.2em); }
 
+/* Điền tại chỗ */
+.inl-text { line-height: 2.3; }
+input.inl { border: 0; border-bottom: 2px solid var(--red); background: #FFFDF7; border-radius: 6px 6px 0 0; padding: 0 4px; margin: 0 3px;
+  font-family: var(--lat), var(--zh); font-size: .98em; min-width: 5em; max-width: 100%; }
+input.inl:focus { outline: 2px solid #E9B9B3; }
+input.inl[readonly] { background: var(--soft); }
+.ptable-wrap { overflow-x: auto; margin: 6px 0; }
+.ptable { border-collapse: collapse; width: 100%; min-width: 560px; background: #fff; font-family: var(--lat), var(--zh); }
+.ptable th, .ptable td { border: 1.5px solid var(--ink); padding: 6px 8px; vertical-align: top; }
+.ptable th { background: var(--soft); color: var(--red); font-size: .9em; }
+.ptable td:last-child { width: 45%; }
+.ptable td:last-child input.inl { width: 100% !important; margin: 0; }
+.ptable tr.sample td:last-child { color: var(--muted); }
+.ptable .ref { margin-left: 0; }
+
 /* Sắp xếp câu */
 .order-list { display: grid; gap: 6px; margin: 6px 0; }
 .order-list .opt { width: 100%; }

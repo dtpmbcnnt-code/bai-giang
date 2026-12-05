@@ -272,8 +272,8 @@
    ],
    "items": [
     {
-     "kind": "text",
-     "q": "Hanoi\nHÉNÈI\n河内\n7月21日 8:08\n现在河内是上午八点零八分。\nPeking\nBĚIJĪNG\n北京\n7月21日 9:08\nLondon\nLÚNDŪN\n伦敦\n7月21日 2:08\nMoscow\nMÒSĪKĒ\n莫斯科\n7月21日 4:08\nNew York\nNIǓYUĒ\n纽约\n7月20日 9:08\nTokyo\nDŌNGJĪNG\n东京\n7月21日 10:08\nSeoul\nSHǑUĚR\n首尔\n7月21日 10:08\nBangkok\nMÀNGǓ\n曼谷\n7月21日 8:08\nParis\nBĀLÍ\n巴黎\n7月21日 3:08",
+     "kind": "table",
+     "q": "",
      "imgs": [],
      "ref": [
       {
@@ -324,6 +324,68 @@
        "nghia": "Bây giờ ở Paris là 3 giờ 08 phút sáng (rạng sáng).",
        "giai": "3 giờ 08 phút sáng: 凌晨（早上）三点零八分."
       }
+     ],
+     "head": [
+      "Thành phố",
+      "Tên tiếng Trung",
+      "Giờ",
+      "Câu trả lời"
+     ],
+     "rows": [
+      [
+       "Hanoi",
+       "HÉNÈI\n河内",
+       "7月21日 8:08",
+       "现在河内是上午八点零八分。"
+      ],
+      [
+       "Peking",
+       "BĚIJĪNG\n北京",
+       "7月21日 9:08",
+       ""
+      ],
+      [
+       "London",
+       "LÚNDŪN\n伦敦",
+       "7月21日 2:08",
+       ""
+      ],
+      [
+       "Moscow",
+       "MÒSĪKĒ\n莫斯科",
+       "7月21日 4:08",
+       ""
+      ],
+      [
+       "New York",
+       "NIǓYUĒ\n纽约",
+       "7月20日 9:08",
+       ""
+      ],
+      [
+       "Tokyo",
+       "DŌNGJĪNG\n东京",
+       "7月21日 10:08",
+       ""
+      ],
+      [
+       "Seoul",
+       "SHǑUĚR\n首尔",
+       "7月21日 10:08",
+       ""
+      ],
+      [
+       "Bangkok",
+       "MÀNGǓ\n曼谷",
+       "7月21日 8:08",
+       ""
+      ],
+      [
+       "Paris",
+       "BĀLÍ\n巴黎",
+       "7月21日 3:08",
+       ""
+      ]
      ]
     }
    ]

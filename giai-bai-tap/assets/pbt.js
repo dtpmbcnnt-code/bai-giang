@@ -93,6 +93,8 @@
     if (it.kind === 'fill') box.append(fillItem(it, id, num));
     else if (it.kind === 'order') box.append(orderItem(it, id));
     else if (it.kind === 'match') box.append(matchItem(it, id));
+    else if (it.kind === 'table') box.append(tableItem(it, id));
+    else if (it.kind === 'text' && /____/.test(it.q || '')) box.append(...[pics(it.imgs, !num), inlineItem(it, id, num)].filter(Boolean));
     else {
       box.append(...[qhead(it, num), pics(it.imgs, it.kind === 'text' && !num)].filter(Boolean));
       if (it.kind === 'pick' || it.kind === 'pickimg') box.append(pickItem(it, id));
@@ -100,7 +102,7 @@
     }
     const refBox = h('div');
     box.append(refBox);
-    showers.push(() => refBox.replaceChildren(...[].concat(it.ref).filter(Boolean).map((r, i) => refEl(r, it.kind === 'text'))));
+    if (it.kind !== 'table') showers.push(() => refBox.replaceChildren(...[].concat(it.ref).filter(Boolean).map((r, i) => refEl(r, it.kind === 'text'))));
     return box;
   }
 
@@ -208,6 +210,48 @@
     return t;
   }
 
+  // Chỗ trống ____ trong câu/hội thoại/đoạn văn: điền ngay tại chỗ như trên giấy
+  function blankInput(id, k, ph) {
+    const v = Array.isArray(answers[id]) ? answers[id] : [];
+    const inp = h('input', { class: 'inl', type: 'text', placeholder: ph || '', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
+    inp.value = v[k] || '';
+    const fit = () => { inp.style.width = Math.max(5, [...inp.value].length * 1.15 + 1.5) + 'em'; };
+    inp.addEventListener('input', () => {
+      const a = Array.isArray(answers[id]) ? answers[id] : []; a[k] = inp.value; answers[id] = a; save(); updateProg(); fit();
+    });
+    fit();
+    showers.push(() => { inp.readOnly = true; });
+    return inp;
+  }
+  function inlineItem(it, id, num) {
+    let k = 0;
+    const body = h('div', { class: 'qt inl-text' });
+    String(it.q).split('____').forEach((part, i) => {
+      if (i) body.append(blankInput(id, k++));
+      body.append(...rich(part.replace(/^ /, '').replace(/ $/, '')));
+    });
+    const row = h('div', { class: 'qline inl-unit' });
+    if (num) row.append(h('span', { class: 'qn' }, num));
+    row.append(body);
+    return row;
+  }
+  // Bảng như bản Word (phiếu 21 bài 四): dòng mẫu điền sẵn, các dòng khác có ô điền ở cột cuối
+  function tableItem(it, id) {
+    const refs = [].concat(it.ref).filter(Boolean);
+    let k = 0;
+    const tb = h('table', { class: 'ptable' }, h('tr', {}, it.head.map(c => h('th', {}, c))),
+      it.rows.map(r => {
+        const last = r[r.length - 1];
+        const cells = r.slice(0, -1).map(c => h('td', {}, c.split('\n').flatMap((x, i) => i ? [h('br'), x] : [x])));
+        if (last) return h('tr', { class: 'sample' }, cells, h('td', {}, last));
+        const ref = refs[k];
+        const td = h('td', { class: 'inl-unit' }, blankInput(id, k++, 'Viết câu…'));
+        if (ref) showers.push(() => td.append(refEl(ref, true)));
+        return h('tr', {}, cells, td);
+      }));
+    return h('div', { class: 'ptable-wrap' }, tb);
+  }
+
   function refEl(r, isText) {
     if (!r || !r.ans) return null;
     const box = h('div', { class: 'ref' },
@@ -220,8 +264,8 @@
   }
 
   function counts() {
-    const ids = [...document.querySelectorAll('textarea')].length + graders.length;
-    const filled = Object.values(answers).filter(v => v !== '' && v !== undefined && v !== null).length;
+    const ids = [...document.querySelectorAll('textarea, .inl-unit')].length + graders.length;
+    const filled = Object.values(answers).map(v => Array.isArray(v) ? v.filter(x => x && x.trim()).length : (v !== '' && v != null ? 1 : 0)).reduce((a, b) => a + b, 0);
     return [Math.min(filled, ids), ids];
   }
   function updateProg() {
