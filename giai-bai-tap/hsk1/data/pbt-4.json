@@ -254,7 +254,7 @@
    "items": [
     {
      "kind": "text",
-     "q": "1. A: ________ 好！\n老师: ________ ！你去哪儿？\nA: 我 ________ 。老师，您去 ________ ？\n老师: 我回 ________ 。\n2. A: 明天 ________ ？\nB: 今天星期四。明天 ________ 。\nA: 明天你去 ________ ？\nB: ________ ，我不去。我去寄信。\nA: 没关系！",
+     "q": "1. A: ____ 好！\n老师: ____ ！你去哪儿？\nA: 我 ____ 。老师，您去 ____ ？\n老师: 我回 ____ 。\n2. A: 明天 ____ ？\nB: 今天星期四。明天 ____ 。\nA: 明天你去 ____ ？\nB: ____ ，我不去。我去寄信。\nA: 没关系！",
      "imgs": [],
      "ref": {
       "ans": "Hội thoại 1:\n• A: 老师好！ (Lǎoshī hǎo! — Em chào thầy/cô ạ!)\n• 老师: 你好！你去哪儿？ (Nǐ hǎo! Nǐ qù nǎr? — Chào em! Em đi đâu đấy?)\n• A: 我去天安门。老师，您去哪儿？ (Wǒ qù Tiān’ānmén. Lǎoshī, nín qù nǎr? — Em đi Thiên An Môn. Thầy/cô đi đâu ạ?)\n• 老师: 我回学校。 (Wǒ huí xuéxiào. — Thầy/cô về trường.)\n\nHội thoại 2:\n• A: 明天星期几？ (Míngtiān xīngqī jǐ? — Ngày mai thứ mấy?)\n• B: 今天星期四。明天星期五。 (Jīntiān xīngqī sì. Míngtiān xīngqī wǔ. — Hôm nay thứ Năm. Ngày mai thứ Sáu.)\n• A: 明天你去银行吗？ (Míngtiān nǐ qù yínháng ma? — Ngày mai cậu đi ngân hàng không?)\n• B: 对不起，我不去。我去寄信。 (Duìbuqǐ, wǒ bú qù. Wǒ qù jì xìn. — Xin lỗi nhé, tớ không đi. Tớ đi gửi thư.)\n• A: 没关系！ (Méi guānxi! — Không sao đâu!)"

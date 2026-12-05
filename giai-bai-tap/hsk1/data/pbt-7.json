@@ -40,7 +40,7 @@
     {
      "n": 1,
      "kind": "text",
-     "q": "[Tranh 1: Cốc bia — 啤酒 píjiǔ]",
+     "q": "[Tranh 1: Cốc bia — 啤酒 píjiǔ]\nA: ____\nB: ____",
      "imgs": [],
      "ref": {
       "ans": "Tranh cốc bia (啤酒):\n   A: 你喝啤酒吗？ / 这是啤酒吗？ (Cậu uống bia không? / Đây là bia phải không?)\n   B: 我不喝啤酒，我喝茶。 / 对，这是啤酒。 (Tớ không uống bia, tớ uống trà. / Đúng, đây là bia.)"
@@ -49,7 +49,7 @@
     {
      "n": 2,
      "kind": "text",
-     "q": "[Tranh 2: Chai Coca-Cola — 可口可乐 Kěkǒukělè]\nA: ____ A: ____\nB: ____ B:",
+     "q": "[Tranh 2: Chai Coca-Cola — 可口可乐 Kěkǒukělè]\nA: ____\nB: ____",
      "imgs": [],
      "ref": {
       "ans": "Tranh chai Coca-Cola (可口可乐):\n   A: 这是什么？ / 你喝可口可乐吗？ (Đây là cái gì? / Cậu uống Coca-Cola không?)\n   B: 这是可口可乐。 / 喝，我喝可口可乐。 (Đây là Coca-Cola. / Có, tớ uống Coca-Cola.)"
@@ -84,7 +84,7 @@
     {
      "n": 3,
      "kind": "text",
-     "q": "[Hàng ngang 3 — 5 ô chữ cái] Gợi ý: ________ 很难，发音不太难。",
+     "q": "[Hàng ngang 3 — 5 ô chữ cái] Gợi ý: ____ 很难，发音不太难。",
      "imgs": [],
      "ref": {
       "ans": "Hàng ngang 3 (5 ô chữ cái — ...很难，发音不太难): h à n z ì (汉字 - chữ Hán, viết liền: Hànzì)."
@@ -93,7 +93,7 @@
     {
      "n": 4,
      "kind": "text",
-     "q": "[Hàng dọc 4 — 5 ô chữ cái] Gợi ý: 我要一碗 ________ 汤。",
+     "q": "[Hàng dọc 4 — 5 ô chữ cái] Gợi ý: 我要一碗 ____ 汤。",
      "imgs": [],
      "ref": {
       "ans": "Hàng dọc 4 (5 ô chữ cái — 我要一碗...汤): j ī d à n (鸡蛋 - trứng gà, viết liền: jīdàn)."
@@ -102,7 +102,7 @@
     {
      "n": 5,
      "kind": "text",
-     "q": "[Ô điền từ trong câu] Gợi ý: 我吃一碗 ________ 。",
+     "q": "[Ô điền từ trong câu] Gợi ý: 我吃一碗 ____ 。",
      "imgs": [],
      "ref": {
       "ans": "Câu bổ sung (我吃一碗...): 米饭 / 面条 (mǐfàn - cơm / miàntiáo - mì sợi)."

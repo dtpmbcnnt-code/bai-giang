@@ -243,7 +243,7 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ gợi ý:   苹果   多少   太……了   少   吧   要   几   给   一共\nTình huống: 买苹果 (Mua táo)\n ____\n ____\n ____",
+     "q": "Từ gợi ý:   苹果   多少   太……了   少   吧   要   几   给   一共\nTình huống: 买苹果 (Mua táo)",
      "imgs": [],
      "ref": {
       "ans": "• A（顾客）：你好！苹果多少钱一斤？ (Chào anh/chị! Táo bao nhiêu tiền một cân?)\n• B（售货员）：六块一斤。你要几斤？ (Sáu tệ một cân. Bạn muốn mua mấy cân?)\n• A（顾客）：六块太贵了！四块五吧。 (Sáu tệ đắt quá! Bốn tệ rưỡi nhé.)\n• B（售货员）：四块五太少了，五块吧。 (Bốn tệ rưỡi ít quá, năm tệ nhé.)\n• A（顾客）：好，我要三斤。一共多少钱？ (Được, tôi lấy ba cân. Tổng cộng bao nhiêu tiền?)\n• B（售货员）：一共十五块。 (Tổng cộng 15 tệ.)\n• A（顾客）：给你钱。 (Gửi bạn tiền.)"

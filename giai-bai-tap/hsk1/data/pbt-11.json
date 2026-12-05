@@ -283,7 +283,7 @@
     {
      "n": 2,
      "kind": "text",
-     "q": "Tôi không biết số điện thoại của hiệu trưởng Trương, giám đốc Bạch và thư ký của ông ấy cũng đều không biết số điện thoại của hiệu trưởng Trương.\n   → ____",
+     "q": "Tôi không biết số điện thoại của hiệu trưởng Trương, giám đốc Bạch và thư ký của ông ấy cũng đều không biết số điện thoại của hiệu trưởng Trương.",
      "imgs": [],
      "ref": {
       "ans": "我不知道张校长的电话号码，白经理和他的秘书也都不知道张校长的电话号码。\n   (Lưu ý vị trí phó từ: 也 luôn đứng TRƯỚC 都 → 也都不 + V.)"
@@ -292,7 +292,7 @@
     {
      "n": 3,
      "kind": "text",
-     "q": "— Bạn và Mary có khỏe không?\n   — Cám ơn. Hai chúng tôi đều khỏe, cũng rất bận.\n   → ____",
+     "q": "— Bạn và Mary có khỏe không?\n   — Cám ơn. Hai chúng tôi đều khỏe, cũng rất bận.",
      "imgs": [],
      "ref": {
       "ans": "— 你和玛丽身体好吗？\n   — 谢谢。我们俩都很好，也很忙。"
