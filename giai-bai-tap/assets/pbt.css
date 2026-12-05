@@ -108,6 +108,10 @@ textarea:focus, select:focus { outline: 2px solid #E9B9B3; }
 .ref summary { cursor: pointer; color: var(--red); }
 .notes { font-size: .9em; background: #FFFBF1; border-radius: 12px; padding: 8px 12px; margin: 8px 0; }
 
+.who-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.who-row input { flex: 1 1 220px; border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 10px; background: #FFFDF7; }
+.sendst { font-size: .9em; color: var(--ok); font-weight: 700; }
+
 /* Thanh nộp bài */
 .submitbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; gap: 10px; align-items: center; justify-content: center;
   padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,248,231,.97); border-top: 1px solid var(--line); }

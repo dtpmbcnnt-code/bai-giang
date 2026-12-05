@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xem điểm · Giải bài tập</title><meta name="robots" content="noindex"><link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/pbt.css">
+<style>
+.tbl { width: 100%; border-collapse: collapse; font-size: .9em; background: #fff; }
+.tbl th, .tbl td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+.tbl th { color: var(--red); position: sticky; top: 55px; background: var(--soft); }
+.tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+.tools select, .tools input { border: 1.5px solid var(--line); border-radius: 10px; padding: 5px 8px; background: #fff; }
+.login { max-width: 360px; margin: 40px auto; display: grid; gap: 10px; }
+.login input { border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 10px; }
+.bad { color: var(--bad); } .ok { color: var(--ok); font-weight: 700; }
+.wide { max-width: 1100px; }
+</style></head>
+<body>
+<header class="topbar"><a href="./"><img class="logo" src="assets/logo-bk.png" alt="BK"></a><span class="brand">BK Chinese Education<small>Xem điểm phiếu bài tập</small></span><span class="crumbs" id="me"></span></header>
+<main class="wrap wide" id="app"></main>
+<script src="../config.js"></script><script src="../js/vendor/supabase.js"></script>
+<script>
+(function () {
+  const C = window.BG_CONFIG, sb = supabase.createClient(C.supabaseUrl, C.supabaseAnonKey);
+  const app = document.getElementById('app'), me = document.getElementById('me');
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  let rows = [];
+
+  async function start() {
+    const { data } = await sb.auth.getSession();
+    if (!data.session) return login();
+    const r = await sb.rpc('pbt_t_ketqua', { p_cap: 'hsk2' });
+    if (r.error) return login(r.error.message);
+    rows = r.data; me.innerHTML = esc(data.session.user.email) + ' · <a href="#" id="out">Đăng xuất</a>';
+    document.getElementById('out').onclick = async e => { e.preventDefault(); await sb.auth.signOut(); login(); };
+    view();
+  }
+  function login(err) {
+    me.textContent = '';
+    app.innerHTML = `<div class="sec login"><h2>Đăng nhập giáo viên</h2><p class="vi">Dùng tài khoản giáo viên của web bài giảng.</p>
+      <input id="u" type="email" placeholder="Email" autocomplete="username"><input id="p" type="password" placeholder="Mật khẩu" autocomplete="current-password">
+      <button class="btn primary" id="go">Đăng nhập</button><p class="bad" id="m">${esc(err || '')}</p></div>`;
+    const go = async () => {
+      document.getElementById('m').textContent = 'Đang đăng nhập…';
+      const { error } = await sb.auth.signInWithPassword({ email: u.value.trim(), password: p.value });
+      if (error) { document.getElementById('m').textContent = 'Không đăng nhập được: ' + error.message; return; }
+      start();
+    };
+    document.getElementById('go').onclick = go;
+    document.getElementById('p').onkeydown = e => { if (e.key === 'Enter') go(); };
+  }
+  function view() {
+    const sos = [...new Set(rows.map(r => r.so))].sort((a, b) => a - b);
+    const lops = [...new Set(rows.map(r => r.lop).filter(Boolean))].sort();
+    app.innerHTML = `<div class="hero"><div><h1>Điểm phiếu bài tập HSK 2</h1><p>${rows.length} lượt nộp. Điểm là số câu trắc nghiệm đúng.</p></div><img class="hac" src="assets/hac.png" alt=""></div>
+      <div class="tools">
+        <select id="fso"><option value="">Tất cả phiếu</option>${sos.map(s => `<option>${s}</option>`).join('')}</select>
+        <select id="flop"><option value="">Tất cả lớp</option>${lops.map(s => `<option>${esc(s)}</option>`).join('')}</select>
+        <input id="fq" placeholder="Tìm tên…">
+        <label><input type="checkbox" id="flast" checked> Chỉ lần nộp mới nhất của mỗi bạn</label>
+        <button class="btn" id="csv">Tải Excel (CSV)</button><button class="btn" id="rl">Tải lại</button>
+      </div><div id="tb"></div>`;
+    ['fso', 'flop', 'fq', 'flast'].forEach(id => document.getElementById(id).addEventListener('input', table));
+    document.getElementById('rl').onclick = start;
+    document.getElementById('csv').onclick = csv;
+    table();
+  }
+  function filtered() {
+    const so = fso.value, lop = flop.value, q = fq.value.trim().toLowerCase();
+    let r = rows.filter(x => (!so || x.so == so) && (!lop || x.lop === lop) && (!q || x.ten.toLowerCase().includes(q)));
+    if (flast.checked) { const seen = new Set(); r = r.filter(x => { const k = x.so + '|' + x.ten.toLowerCase() + '|' + x.lop; if (seen.has(k)) return false; seen.add(k); return true; }); }
+    return r;
+  }
+  function table() {
+    const r = filtered();
+    document.getElementById('tb').innerHTML = r.length ? `<table class="tbl"><tr><th>Họ tên</th><th>Lớp</th><th>Phiếu</th><th>Điểm</th><th>Nộp lúc</th><th></th></tr>${r.map(x => `<tr>
+      <td>${esc(x.ten)}</td><td>${esc(x.lop)}</td><td>${x.so}</td><td class="${x.diem / (x.tong || 1) >= .8 ? 'ok' : x.diem / (x.tong || 1) < .5 ? 'bad' : ''}">${x.diem}/${x.tong}</td>
+      <td>${new Date(x.created_at).toLocaleString('vi-VN')}</td><td><button class="linkbtn" data-del="${x.id}">Xóa</button></td></tr>`).join('')}</table>` : '<p>Chưa có bài nộp nào.</p>';
+    document.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+      if (!confirm('Xóa lượt nộp này? Không khôi phục được.')) return;
+      const { error } = await sb.rpc('pbt_t_xoa', { p_id: +b.dataset.del });
+      if (error) return alert(error.message);
+      rows = rows.filter(x => x.id != b.dataset.del); table();
+    });
+  }
+  function csv() {
+    const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+    const lines = [['Họ tên', 'Lớp', 'Phiếu', 'Đúng', 'Tổng', 'Nộp lúc'].map(q).join(',')]
+      .concat(filtered().map(x => [x.ten, x.lop, x.so, x.diem, x.tong, new Date(x.created_at).toLocaleString('vi-VN')].map(q).join(',')));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob(['﻿' + lines.join('\n')], { type: 'text/csv' }));
+    a.download = 'diem-pbt-hsk2.csv'; a.click();
+  }
+  start();
+})();
+</script>
+</body></html>

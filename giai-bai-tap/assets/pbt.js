@@ -38,6 +38,12 @@
     const resBox = h('div', { id: 'result' });
     app.append(resBox);
     d.sections.forEach((s, si) => app.append(section(s, si)));
+    const who = JSON.parse(localStorage.getItem('pbt-who') || '{}');
+    app.append(h('div', { class: 'sec who' }, h('h2', {}, 'Thông tin của em'),
+      h('p', { class: 'vi' }, 'Điền tên và lớp để cô nhận được điểm của em khi em nộp bài.'),
+      h('div', { class: 'who-row' },
+        h('input', { id: 'w-ten', placeholder: 'Họ và tên', value: who.ten || '', maxlength: 80 }),
+        h('input', { id: 'w-lop', placeholder: 'Lớp (ví dụ: HSK2 tối T3)', value: who.lop || '', maxlength: 60 }))));
     const bar = h('div', { class: 'submitbar' },
       h('span', { class: 'prog', id: 'prog' }),
       h('button', { class: 'btn primary', id: 'submit', onclick: submit }, 'Nộp bài'),
@@ -214,9 +220,30 @@
 
   function submit() {
     const [f, t] = counts();
+    const ten = $('#w-ten').value.trim(), lop = $('#w-lop').value.trim();
+    if (!ten) { alert('Em điền họ tên ở ô “Thông tin của em” rồi nộp lại nhé.'); $('#w-ten').focus(); return; }
+    localStorage.setItem('pbt-who', JSON.stringify({ ten, lop }));
     if (f < t && !confirm(`Em còn ${t - f} chỗ chưa làm. Vẫn nộp bài chứ?`)) return;
-    state.done = true; save();
+    state.done = true; state.who = { ten, lop }; save();
     finish(true);
+  }
+
+  async function send(got, all) {
+    const st = $('#sendst');
+    const C = window.BG_CONFIG;
+    if (!C) { st.textContent = ''; return; }
+    st.textContent = 'Đang gửi điểm cho cô…';
+    try {
+      const r = await fetch(C.supabaseUrl + '/rest/v1/rpc/pbt_nop', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', apikey: C.supabaseAnonKey },
+        body: JSON.stringify({ p_cap: 'hsk2', p_so: +so, p_ten: state.who.ten, p_lop: state.who.lop, p_diem: got, p_tong: all, p_bai: answers })
+      });
+      if (!r.ok) throw new Error(r.status);
+      state.sent = true; save();
+      st.textContent = '✓ Đã gửi điểm cho cô.';
+    } catch (e) {
+      st.replaceChildren('Chưa gửi được điểm (mạng có vấn đề). ', h('button', { class: 'linkbtn', onclick: () => send(got, all) }, 'Gửi lại'));
+    }
   }
 
   function finish(scroll) {
@@ -229,7 +256,10 @@
       h('img', { class: 'hac', src: '../assets/hac.png', alt: '' }),
       h('div', {}, h('div', { class: 'score' }, `${got}/${all}`),
         h('p', {}, 'Phần trắc nghiệm đúng ' + got + ' trên ' + all + ' câu. ' + msg),
-        h('p', { class: 'muted', style: 'font-size:.9em' }, 'Phần tự luận: so bài của em với đáp án tham khảo bên dưới từng câu.'))));
+        h('p', { class: 'muted', style: 'font-size:.9em' }, 'Phần tự luận: so bài của em với đáp án tham khảo bên dưới từng câu.'),
+        h('p', { class: 'sendst', id: 'sendst' }, state.sent ? '✓ Đã gửi điểm cho cô.' : ''))));
+    if (state.who && !state.sent) send(got, all);
+    document.querySelectorAll('.who input').forEach(i => { i.disabled = true; });
     $('#submit').style.display = 'none';
     $('#redo').style.display = '';
     updateProg();
