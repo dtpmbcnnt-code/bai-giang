@@ -268,10 +268,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 中午 | …… | 3. 要 | ……\n2. 食堂 | …… | 4. 酒 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 中午 | ……\n2. 食堂 | ……\n3. 要 | ……\n4. 酒 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 中午 | zhōngwǔ — Trung ngọ (buổi trưa) | 3. 要 | yào — Yếu (muốn, cần)\n2. 食堂 | shítáng — Thực đường (nhà ăn) | 4. 酒 | jiǔ — Tửu (rượu, bia)"
+      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 中午 | zhōngwǔ — Trung ngọ (buổi trưa)\n2. 食堂 | shítáng — Thực đường (nhà ăn)\n3. 要 | yào — Yếu (muốn, cần)\n4. 酒 | jiǔ — Tửu (rượu, bia)"
      }
     }
    ]

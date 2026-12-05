@@ -289,10 +289,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ | Âm Hán Việt | Từ / Chữ | Âm Hán Việt | Từ / Chữ | Âm Hán Việt\n1. 问 | …… | 5. 人 | …… | 9. 的 | ……\n2. 贵姓 | …… | 6. 学习 | …… | 10. 杂志 | ……\n3. 名字 | …… | 7. 发音 | …… | 11. 文 | ……\n4. 美 | …… | 8. 书 | …… | 12. 朋友 | ……",
+     "q": "Từ / Chữ | Âm Hán Việt\n1. 问 | ……\n2. 贵姓 | ……\n3. 名字 | ……\n4. 美 | ……\n5. 人 | ……\n6. 学习 | ……\n7. 发音 | ……\n8. 书 | ……\n9. 的 | ……\n10. 杂志 | ……\n11. 文 | ……\n12. 朋友 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Hán Việt | Từ / Chữ | Hán Việt | Từ / Chữ | Hán Việt\n1. 问 | Vấn (hỏi) | 5. 人 | Nhân (người) | 9. 的 | Đích (của)\n2. 贵姓 | Quý tính (họ) | 6. 学习 | Học tập | 10. 杂志 | Tạp chí\n3. 名字 | Danh tự (tên) | 7. 发音 | Phát âm | 11. 文 | Văn (ngôn ngữ)\n4. 美 | Mỹ (đẹp/nước Mỹ) | 8. 书 | Thư (sách) | 12. 朋友 | Bằng hữu (bạn bè)"
+      "ans": "Từ / Chữ | Hán Việt\n1. 问 | Vấn (hỏi)\n2. 贵姓 | Quý tính (họ)\n3. 名字 | Danh tự (tên)\n4. 美 | Mỹ (đẹp/nước Mỹ)\n5. 人 | Nhân (người)\n6. 学习 | Học tập\n7. 发音 | Phát âm\n8. 书 | Thư (sách)\n9. 的 | Đích (của)\n10. 杂志 | Tạp chí\n11. 文 | Văn (ngôn ngữ)\n12. 朋友 | Bằng hữu (bạn bè)"
      }
     }
    ]

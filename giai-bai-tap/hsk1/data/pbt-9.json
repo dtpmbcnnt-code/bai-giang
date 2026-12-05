@@ -189,10 +189,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 下 | …… | 6. 人民 | ……\n2. 上 | …… | 7. 百 | ……\n3. 换 | …… | 8. 万 | ……\n4. 小姐 | …… | 9. 等 | ……\n5. 员 | …… | 10. 先生 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 下 | ……\n2. 上 | ……\n3. 换 | ……\n4. 小姐 | ……\n5. 员 | ……\n6. 人民 | ……\n7. 百 | ……\n8. 万 | ……\n9. 等 | ……\n10. 先生 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 下 | xià — Hạ (dưới, buổi chiều) | 6. 人民 | rénmín — Nhân dân\n2. 上 | shàng — Thượng (trên, buổi sáng) | 7. 百 | bǎi — Bách (trăm)\n3. 换 | huàn — Hoán (đổi) | 8. 万 | wàn — Vạn (mười nghìn)\n4. 小姐 | xiǎojiě — Tiểu thư (cô, chị) | 9. 等 | děng — Đẳng (đợi, chờ)\n5. 员 | yuán — Viên (nhân viên) | 10. 先生 | xiānsheng — Tiên sinh (ông, ngài)"
+      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 下 | xià — Hạ (dưới, buổi chiều)\n2. 上 | shàng — Thượng (trên, buổi sáng)\n3. 换 | huàn — Hoán (đổi)\n4. 小姐 | xiǎojiě — Tiểu thư (cô, chị)\n5. 员 | yuán — Viên (nhân viên)\n6. 人民 | rénmín — Nhân dân\n7. 百 | bǎi — Bách (trăm)\n8. 万 | wàn — Vạn (mười nghìn)\n9. 等 | děng — Đẳng (đợi, chờ)\n10. 先生 | xiānsheng — Tiên sinh (ông, ngài)"
      }
     }
    ]

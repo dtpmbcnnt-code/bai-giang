@@ -125,7 +125,7 @@
    "items": [
     {
      "kind": "text",
-     "q": "STT / Chữ Hán | Phiên âm & Âm Hán Việt | STT / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 你 | …… | 5. 口 | ……\n2. 好 | …… | 6. 白 | ……\n3. 五 | …… | 7. 女 | ……\n4. 不 | …… | 8. 马 | ……",
+     "q": "STT / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 你 | ……\n2. 好 | ……\n3. 五 | ……\n4. 不 | ……\n5. 口 | ……\n6. 白 | ……\n7. 女 | ……\n8. 马 | ……",
      "imgs": [],
      "ref": {
       "ans": "STT | Chữ Hán | Phiên âm (Pinyin) | Âm Hán Việt | Nghĩa tiếng Việt\n1 | 你 | nǐ | Nhĩ | Bạn, anh, chị, cậu\n2 | 好 | hǎo | Hảo | Tốt, khỏe, đẹp\n3 | 五 | wǔ | Ngũ | Số 5\n4 | 不 | bù | Bất | Không\n5 | 口 | kǒu | Khẩu | Miệng, nhân khẩu\n6 | 白 | bái | Bạch | Màu trắng\n7 | 女 | nǚ | Nữ | Nữ giới, phụ nữ\n8 | 马 | mǎ | Mã | Con ngựa"

@@ -543,10 +543,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 语言 | …… | 6. 说 | ……\n2. 大学 | …… | 7. 读 | ……\n3. 觉得 | …… | 8. 写 | ……\n4. 语法 | …… | 9. 新 | ……\n5. 听 | …… | 10. 同 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 语言 | ……\n2. 大学 | ……\n3. 觉得 | ……\n4. 语法 | ……\n5. 听 | ……\n6. 说 | ……\n7. 读 | ……\n8. 写 | ……\n9. 新 | ……\n10. 同 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin & Hán Việt | Từ / Chữ | Pinyin & Hán Việt\n1. 语言 | yǔyán — Ngữ ngôn (ngôn ngữ) | 6. 说 | shuō — Thuyết (nói)\n2. 大学 | dàxué — Đại học | 7. 读 | dú — Độc (đọc)\n3. 觉得 | juéde — Giác đắc (cảm thấy) | 8. 写 | xiě — Tả (viết)\n4. 语法 | yǔfǎ — Ngữ pháp | 9. 新 | xīn — Tân (mới)\n5. 听 | tīng — Thính (nghe) | 10. 同 | tóng — Đồng (cùng)"
+      "ans": "Từ / Chữ | Pinyin & Hán Việt\n1. 语言 | yǔyán — Ngữ ngôn (ngôn ngữ)\n2. 大学 | dàxué — Đại học\n3. 觉得 | juéde — Giác đắc (cảm thấy)\n4. 语法 | yǔfǎ — Ngữ pháp\n5. 听 | tīng — Thính (nghe)\n6. 说 | shuō — Thuyết (nói)\n7. 读 | dú — Độc (đọc)\n8. 写 | xiě — Tả (viết)\n9. 新 | xīn — Tân (mới)\n10. 同 | tóng — Đồng (cùng)"
      }
     }
    ]

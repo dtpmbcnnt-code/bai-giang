@@ -229,10 +229,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 有 | …… | 8. 西 | ……\n2. 重 | …… | 9. 品 | ……\n3. 黑 | …… | 10. 衣服 | ……\n4. 红 | …… | 11. 雨 | ……\n5. 轻 | …… | 12. 本 | ……\n6. 旧 | …… | 13. 词典 | ……\n7. 药 | …… | 14. 香 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 有 | ……\n2. 重 | ……\n3. 黑 | ……\n4. 红 | ……\n5. 轻 | ……\n6. 旧 | ……\n7. 药 | ……\n8. 西 | ……\n9. 品 | ……\n10. 衣服 | ……\n11. 雨 | ……\n12. 本 | ……\n13. 词典 | ……\n14. 香 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin & Hán Việt | Từ / Chữ | Pinyin & Hán Việt\n1. 有 | yǒu — Hữu (có) | 8. 西 | xī — Tây (phía tây; 东西: đồ vật)\n2. 重 | zhòng — Trọng (nặng) | 9. 品 | pǐn — Phẩm (vật phẩm)\n3. 黑 | hēi — Hắc (màu đen) | 10. 衣服 | yīfu — Y phục (quần áo)\n4. 红 | hóng — Hồng (màu đỏ) | 11. 雨 | yǔ — Vũ (mưa)\n5. 轻 | qīng — Khinh (nhẹ) | 12. 本 | běn — Bản (quyển, cuốn)\n6. 旧 | jiù — Cựu (cũ) | 13. 词典 | cídiǎn — Từ điển\n7. 药 | yào — Dược (thuốc) | 14. 香 | xiāng — Hương (thơm; 香水: nước hoa)"
+      "ans": "Từ / Chữ | Pinyin & Hán Việt\n1. 有 | yǒu — Hữu (có)\n2. 重 | zhòng — Trọng (nặng)\n3. 黑 | hēi — Hắc (màu đen)\n4. 红 | hóng — Hồng (màu đỏ)\n5. 轻 | qīng — Khinh (nhẹ)\n6. 旧 | jiù — Cựu (cũ)\n7. 药 | yào — Dược (thuốc)\n8. 西 | xī — Tây (phía tây; 东西: đồ vật)\n9. 品 | pǐn — Phẩm (vật phẩm)\n10. 衣服 | yīfu — Y phục (quần áo)\n11. 雨 | yǔ — Vũ (mưa)\n12. 本 | běn — Bản (quyển, cuốn)\n13. 词典 | cídiǎn — Từ điển\n14. 香 | xiāng — Hương (thơm; 香水: nước hoa)"
      }
     }
    ]

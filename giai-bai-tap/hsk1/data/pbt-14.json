@@ -222,10 +222,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "STT | Từ / Chữ Hán | Âm Hán Việt | STT | Từ / Chữ Hán | Âm Hán Việt\n1 | 新 | …… | 5 | 颜色 | ……\n2 | 旧 | …… | 6 | 辆 | ……\n3 | 还是 | …… | 7 | 有点儿 | ……\n4 | 最近 | …… | 8 | 刚刚 | ……",
+     "q": "STT | Từ / Chữ Hán | Âm Hán Việt\n1 | 新 | ……\n2 | 旧 | ……\n3 | 还是 | ……\n4 | 最近 | ……\n5 | 颜色 | ……\n6 | 辆 | ……\n7 | 有点儿 | ……\n8 | 刚刚 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ Hán | Phiên âm & Âm Hán Việt | Từ / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 新 | xīn — Tân (mới) | 5. 颜色 | yánsè — Nhan sắc (màu sắc)\n2. 旧 | jiù — Cựu (cũ) | 6. 辆 | liàng — Lượng (lượng từ: chiếc)\n3. 还是 | háishi — Hoàn thị (hay là) | 7. 有点儿 | yǒudiǎnr — Hữu điểm nhi (hơi, một chút)\n4. 最近 | zuìjìn — Tối cận (gần đây, dạo này) | 8. 刚刚 | gānggāng — Cương cương (vừa mới)"
+      "ans": "Từ / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 新 | xīn — Tân (mới)\n2. 旧 | jiù — Cựu (cũ)\n3. 还是 | háishi — Hoàn thị (hay là)\n4. 最近 | zuìjìn — Tối cận (gần đây, dạo này)\n5. 颜色 | yánsè — Nhan sắc (màu sắc)\n6. 辆 | liàng — Lượng (lượng từ: chiếc)\n7. 有点儿 | yǒudiǎnr — Hữu điểm nhi (hơi, một chút)\n8. 刚刚 | gānggāng — Cương cương (vừa mới)"
      }
     }
    ]

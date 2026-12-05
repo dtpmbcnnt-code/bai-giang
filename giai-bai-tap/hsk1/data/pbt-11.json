@@ -11,37 +11,73 @@
     {
      "n": 1,
      "kind": "text",
-     "q": "留学生 ____ 5. 介绍",
+     "q": "留学生",
      "imgs": [],
      "ref": {
-      "ans": "留学生 | liúxuéshēng | du học sinh | 5. 介绍 | jièshào | giới thiệu"
+      "ans": "留学生 | liúxuéshēng | du học sinh"
      }
     },
     {
      "n": 2,
      "kind": "text",
-     "q": "对不起 ____ 6. 一下儿",
+     "q": "对不起",
      "imgs": [],
      "ref": {
-      "ans": "对不起 | duìbuqǐ | xin lỗi (不 đọc thanh nhẹ) | 6. 一下儿 | yíxiàr | một chút (一 biến điệu thành yí)"
+      "ans": "对不起 | duìbuqǐ | xin lỗi (不 đọc thanh nhẹ)"
      }
     },
     {
      "n": 3,
      "kind": "text",
-     "q": "没什么 ____ 7. 教授",
+     "q": "没什么",
      "imgs": [],
      "ref": {
-      "ans": "没什么 | méi shénme | không có gì | 7. 教授 | jiàoshòu | giáo sư"
+      "ans": "没什么 | méi shénme | không có gì"
      }
     },
     {
      "n": 4,
      "kind": "text",
-     "q": "俩 ____ 8. 我们",
+     "q": "俩",
      "imgs": [],
      "ref": {
-      "ans": "俩 | liǎ | hai (người) | 8. 我们 | wǒmen | chúng tôi, chúng ta"
+      "ans": "俩 | liǎ | hai (người)"
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "介绍",
+     "imgs": [],
+     "ref": {
+      "ans": "介绍 | jièshào | giới thiệu"
+     }
+    },
+    {
+     "n": 6,
+     "kind": "text",
+     "q": "一下儿",
+     "imgs": [],
+     "ref": {
+      "ans": "一下儿 | yíxiàr | một chút (一 biến điệu thành yí)"
+     }
+    },
+    {
+     "n": 7,
+     "kind": "text",
+     "q": "教授",
+     "imgs": [],
+     "ref": {
+      "ans": "教授 | jiàoshòu | giáo sư"
+     }
+    },
+    {
+     "n": 8,
+     "kind": "text",
+     "q": "我们",
+     "imgs": [],
+     "ref": {
+      "ans": "我们 | wǒmen | chúng tôi, chúng ta"
      }
     }
    ]
@@ -281,10 +317,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 秘书 | …… | 5. 校长 | ……\n2. 先 | …… | 6. 欢迎 | ……\n3. 位 | …… | 7. 留学生 | ……\n4. 教授 | …… | 8. 田芳 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 秘书 | ……\n2. 先 | ……\n3. 位 | ……\n4. 教授 | ……\n5. 校长 | ……\n6. 欢迎 | ……\n7. 留学生 | ……\n8. 田芳 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin & Hán Việt | Từ / Chữ | Pinyin & Hán Việt\n1. 秘书 | mìshū — Bí thư (thư ký) | 5. 校长 | xiàozhǎng — Hiệu trưởng\n2. 先 | xiān — Tiên (trước) | 6. 欢迎 | huānyíng — Hoan nghênh (chào đón)\n3. 位 | wèi — Vị (lượng từ lịch sự) | 7. 留学生 | liúxuéshēng — Lưu học sinh\n4. 教授 | jiàoshòu — Giáo thụ (giáo sư) | 8. 田芳 | Tián Fāng — Điền Phương (tên riêng)"
+      "ans": "Từ / Chữ | Pinyin & Hán Việt\n1. 秘书 | mìshū — Bí thư (thư ký)\n2. 先 | xiān — Tiên (trước)\n3. 位 | wèi — Vị (lượng từ lịch sự)\n4. 教授 | jiàoshòu — Giáo thụ (giáo sư)\n5. 校长 | xiàozhǎng — Hiệu trưởng\n6. 欢迎 | huānyíng — Hoan nghênh (chào đón)\n7. 留学生 | liúxuéshēng — Lưu học sinh\n8. 田芳 | Tián Fāng — Điền Phương (tên riêng)"
      }
     }
    ]

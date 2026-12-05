@@ -322,10 +322,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ | Phiên âm & HV | Từ / Chữ | Phiên âm & HV | Từ / Chữ | Phiên âm & HV\n1. 学 | …… | 6. 韩国 | …… | 11. 见 | ……\n2. 英 | …… | 7. 日 | …… | 12. 去 | ……\n3. 德 | …… | 8. 北京 | …… | 13. 邮局 | ……\n4. 俄 | …… | 9. 对 | …… | 14. 寄 | ……\n5. 法 | …… | 10. 明天 | …… | 15. 信 | ……",
+     "q": "Từ / Chữ | Phiên âm & HV\n1. 学 | ……\n2. 英 | ……\n3. 德 | ……\n4. 俄 | ……\n5. 法 | ……\n6. 韩国 | ……\n7. 日 | ……\n8. 北京 | ……\n9. 对 | ……\n10. 明天 | ……\n11. 见 | ……\n12. 去 | ……\n13. 邮局 | ……\n14. 寄 | ……\n15. 信 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 学 | xué — Học | 6. 韩国 | Hánguó — Hàn Quốc | 11. 见 | jiàn — Kiến\n2. 英 | yīng — Anh | 7. 日 | rì — Nhật | 12. 去 | qù — Khứ\n3. 德 | dé — Đức | 8. 北京 | Běijīng — Bắc Kinh | 13. 邮局 | yóujú — Bưu cục\n4. 俄 | é — Nga | 9. 对 | duì — Đối | 14. 寄 | jì — Ký\n5. 法 | fǎ — Pháp | 10. 明天 | míngtiān — Minh thiên | 15. 信 | xìn — Tín"
+      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 学 | xué — Học\n2. 英 | yīng — Anh\n3. 德 | dé — Đức\n4. 俄 | é — Nga\n5. 法 | fǎ — Pháp\n6. 韩国 | Hánguó — Hàn Quốc\n7. 日 | rì — Nhật\n8. 北京 | Běijīng — Bắc Kinh\n9. 对 | duì — Đối\n10. 明天 | míngtiān — Minh thiên\n11. 见 | jiàn — Kiến\n12. 去 | qù — Khứ\n13. 邮局 | yóujú — Bưu cục\n14. 寄 | jì — Ký\n15. 信 | xìn — Tín"
      }
     }
    ]

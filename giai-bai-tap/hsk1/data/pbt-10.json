@@ -327,10 +327,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 在 | …… | 4. 房间 | ……\n2. 家 | …… | 5. 知道 | ……\n3. 楼 | …… | 6. 电话 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 在 | ……\n2. 家 | ……\n3. 楼 | ……\n4. 房间 | ……\n5. 知道 | ……\n6. 电话 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 在 | zài — Tại (ở, đang ở) | 4. 房间 | fángjiān — Phòng gian (căn phòng)\n2. 家 | jiā — Gia (nhà, gia đình) | 5. 知道 | zhīdào — Tri đạo (biết)\n3. 楼 | lóu — Lâu (tầng, tòa nhà) | 6. 电话 | diànhuà — Điện thoại"
+      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 在 | zài — Tại (ở, đang ở)\n2. 家 | jiā — Gia (nhà, gia đình)\n3. 楼 | lóu — Lâu (tầng, tòa nhà)\n4. 房间 | fángjiān — Phòng gian (căn phòng)\n5. 知道 | zhīdào — Tri đạo (biết)\n6. 电话 | diànhuà — Điện thoại"
      }
     }
    ]

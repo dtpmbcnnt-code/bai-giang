@@ -224,10 +224,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 请 | …… | 5. 客气 | ……\n2. 进 | …… | 6. 工作 | ……\n3. 坐 | …… | 7. 身体 | ……\n4. 谢 | …… | 8. 王 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 请 | ……\n2. 进 | ……\n3. 坐 | ……\n4. 谢 | ……\n5. 客气 | ……\n6. 工作 | ……\n7. 身体 | ……\n8. 王 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 请 | qǐng — Thỉnh (mời) | 5. 客气 | kèqi — Khách khí (khách sáo)\n2. 进 | jìn — Tiến (vào) | 6. 工作 | gōngzuò — Công tác (công việc)\n3. 坐 | zuò — Tọa (ngồi) | 7. 身体 | shēntǐ — Thân thể (sức khỏe)\n4. 谢 | xiè — Tạ (cảm ơn) | 8. 王 | Wáng — Vương (họ Vương)"
+      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 请 | qǐng — Thỉnh (mời)\n2. 进 | jìn — Tiến (vào)\n3. 坐 | zuò — Tọa (ngồi)\n4. 谢 | xiè — Tạ (cảm ơn)\n5. 客气 | kèqi — Khách khí (khách sáo)\n6. 工作 | gōngzuò — Công tác (công việc)\n7. 身体 | shēntǐ — Thân thể (sức khỏe)\n8. 王 | Wáng — Vương (họ Vương)"
      }
     }
    ]

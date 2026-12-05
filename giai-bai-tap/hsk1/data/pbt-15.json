@@ -9,11 +9,48 @@
    "notes": [],
    "items": [
     {
+     "n": 1,
      "kind": "text",
-     "q": "1.   275   → ____ 4.   10.005   → ____\n2.   901   → ____ 5.   207.005   → ____\n3.   2.015   → ____",
+     "q": "275",
      "imgs": [],
      "ref": {
-      "ans": "1. 275 → 二百七十五 (èrbǎi qīshíwǔ — lưu ý: ở hàng trăm có thể đọc 二百 hoặc 两百, nhưng trước hàng chục và đơn vị chỉ dùng 二).\n2. 901 → 九百零一 (jiǔbǎi líng yī — chữ số 0 nằm giữa hàng trăm và hàng đơn vị đọc là 零 líng).\n3. 2.015 → 两千零一十五 (liǎngqiān líng yīshíwǔ — từ hàng nghìn trở lên ưu tiên dùng 两 liǎng; số 0 ở giữa đọc một chữ 零).\n4. 10.005 → 一万零五 (yí wàn líng wǔ — đơn vị 10.000 là 万 wàn; nhiều chữ số 0 đứng liền nhau ở giữa chỉ đọc một lần 零).\n5. 207.005 → 二十万七千零五 (èrshí wàn qīqiān líng wǔ — tách 4 chữ số từ phải sang: 20|7005 → 二十万 + 七千零五)."
+      "ans": "275 → 二百七十五 (èrbǎi qīshíwǔ — lưu ý: ở hàng trăm có thể đọc 二百 hoặc 两百, nhưng trước hàng chục và đơn vị chỉ dùng 二)."
+     }
+    },
+    {
+     "n": 2,
+     "kind": "text",
+     "q": "901",
+     "imgs": [],
+     "ref": {
+      "ans": "901 → 九百零一 (jiǔbǎi líng yī — chữ số 0 nằm giữa hàng trăm và hàng đơn vị đọc là 零 líng)."
+     }
+    },
+    {
+     "n": 3,
+     "kind": "text",
+     "q": "2.015",
+     "imgs": [],
+     "ref": {
+      "ans": "2.015 → 两千零一十五 (liǎngqiān líng yīshíwǔ — từ hàng nghìn trở lên ưu tiên dùng 两 liǎng; số 0 ở giữa đọc một chữ 零)."
+     }
+    },
+    {
+     "n": 4,
+     "kind": "text",
+     "q": "10.005",
+     "imgs": [],
+     "ref": {
+      "ans": "10.005 → 一万零五 (yí wàn líng wǔ — đơn vị 10.000 là 万 wàn; nhiều chữ số 0 đứng liền nhau ở giữa chỉ đọc một lần 零)."
+     }
+    },
+    {
+     "n": 5,
+     "kind": "text",
+     "q": "207.005",
+     "imgs": [],
+     "ref": {
+      "ans": "207.005 → 二十万七千零五 (èrshí wàn qīqiān líng wǔ — tách 4 chữ số từ phải sang: 20|7005 → 二十万 + 七千零五)."
      }
     }
    ]
@@ -201,10 +238,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "STT | Từ / Chữ Hán | Âm Hán Việt | STT | Từ / Chữ Hán | Âm Hán Việt\n1 | 公司 | …… | 5 | 经理 | ……\n2 | 职员 | …… | 6 | 秘书 | ……\n3 | 照片 | …… | 7 | 大概 | ……\n4 | 家 | …… | 8 | 万 | ……",
+     "q": "STT | Từ / Chữ Hán | Âm Hán Việt\n1 | 公司 | ……\n2 | 职员 | ……\n3 | 照片 | ……\n4 | 家 | ……\n5 | 经理 | ……\n6 | 秘书 | ……\n7 | 大概 | ……\n8 | 万 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ Hán | Phiên âm & Âm Hán Việt | Từ / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 公司 | gōngsī — Công ty | 5. 经理 | jīnglǐ — Kinh lý (giám đốc)\n2. 职员 | zhíyuán — Chức viên (nhân viên) | 6. 秘书 | mìshū — Bí thư (thư ký)\n3. 照片 | zhàopiàn — Chiếu phiến (bức ảnh) | 7. 大概 | dàgài — Đại khái (khoảng chừng)\n4. 家 | jiā — Gia (nhà / lượng từ công ty) | 8. 万 | wàn — Vạn (mười nghìn)"
+      "ans": "Từ / Chữ Hán | Phiên âm & Âm Hán Việt\n1. 公司 | gōngsī — Công ty\n2. 职员 | zhíyuán — Chức viên (nhân viên)\n3. 照片 | zhàopiàn — Chiếu phiến (bức ảnh)\n4. 家 | jiā — Gia (nhà / lượng từ công ty)\n5. 经理 | jīnglǐ — Kinh lý (giám đốc)\n6. 秘书 | mìshū — Bí thư (thư ký)\n7. 大概 | dàgài — Đại khái (khoảng chừng)\n8. 万 | wàn — Vạn (mười nghìn)"
      }
     }
    ]

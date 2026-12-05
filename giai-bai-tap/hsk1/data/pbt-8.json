@@ -285,10 +285,10 @@
    "items": [
     {
      "kind": "text",
-     "q": "Từ / Chữ Hán | Âm Hán Việt | Từ / Chữ Hán | Âm Hán Việt\n1. 水果 | …… | 3. 别的 | ……\n2. 多少 | …… | 4. 一共 | ……",
+     "q": "Từ / Chữ Hán | Âm Hán Việt\n1. 水果 | ……\n2. 多少 | ……\n3. 别的 | ……\n4. 一共 | ……",
      "imgs": [],
      "ref": {
-      "ans": "Từ / Chữ | Pinyin / Hán Việt | Từ / Chữ | Pinyin / Hán Việt\n1. 水果 | shuǐguǒ — Thủy quả (hoa quả) | 3. 别的 | biéde — Biệt đích (cái khác)\n2. 多少 | duōshao — Đa thiểu (bao nhiêu) | 4. 一共 | yígòng — Nhất cộng (tổng cộng)"
+      "ans": "Từ / Chữ | Pinyin / Hán Việt\n1. 水果 | shuǐguǒ — Thủy quả (hoa quả)\n2. 多少 | duōshao — Đa thiểu (bao nhiêu)\n3. 别的 | biéde — Biệt đích (cái khác)\n4. 一共 | yígòng — Nhất cộng (tổng cộng)"
      }
     }
    ]
