@@ -54,11 +54,21 @@
         h('section', { class: 'card' }, h('h3', {}, 'Tạo phiên lớp mới'), h('div', { class: 'row' }, sel, cls, h('button', { class: 'btn primary', onclick: create }, 'Tạo phiên')), msg),
         importCard(),
         h('section', { class: 'card' }, h('h3', {}, 'Các phiên đã tạo'),
-          sessions.length ? h('table', { class: 'tbl' }, h('tr', {}, h('th', {}, 'Mã'), h('th', {}, 'Lớp'), h('th', {}, 'Bài'), h('th', {}, 'Học sinh'), h('th', {}, 'Trạng thái'), h('th', {}, 'Tạo lúc')),
+          sessions.length ? h('table', { class: 'tbl' }, h('tr', {}, h('th', {}, 'Mã'), h('th', {}, 'Lớp'), h('th', {}, 'Bài'), h('th', {}, 'Học sinh'), h('th', {}, 'Trạng thái'), h('th', {}, 'Tạo lúc'), h('th', {}, '')),
             sessions.map(s => h('tr', { class: 'click', onclick: () => { location.hash = s.code; } },
               h('td', {}, h('b', {}, s.code)), h('td', {}, s.className || '—'), h('td', {}, s.lesson), h('td', {}, s.students),
-              h('td', {}, s.status === 'live' ? 'Đang dạy' : 'Ôn tập'), h('td', {}, new Date(s.createdAt).toLocaleString('vi-VN')))))
+              h('td', {}, s.status === 'live' ? 'Đang dạy' : 'Ôn tập'), h('td', {}, new Date(s.createdAt).toLocaleString('vi-VN')),
+              h('td', {}, h('button', { class: 'btn sm del', title: 'Xoá phiên ' + s.code, onclick: e => delSession(e, s) }, 'Xoá')))))
             : h('p', { class: 'muted' }, 'Chưa có phiên nào.'))));
+  }
+
+  // Xoá phiên: xoá luôn danh sách học sinh và bài làm của phiên đó, không khôi phục được
+  async function delSession(e, s) {
+    e.stopPropagation();
+    const ai = s.students ? ` và ${s.students} học sinh cùng bài làm của các em` : '';
+    if (!confirm(`Xoá phiên ${s.code}${s.className ? ' (' + s.className + ')' : ''}${ai}?\nLink vào lớp của phiên này sẽ không dùng được nữa. Không khôi phục được.`)) return;
+    try { await call('bg_t_delete', { p_code: s.code }); listScreen(); }
+    catch (err) { alert('Chưa xoá được: ' + err.message); }
   }
 
   // Nạp đáp án/ghi chú của bài từ tệp private/keys/<bài>.import.json (tệp này KHÔNG đăng lên web)
