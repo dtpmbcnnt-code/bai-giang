@@ -16,7 +16,7 @@
   function screenMsg(t, sub) { app.innerHTML = ''; app.appendChild(h('div', { class: 'center-card' }, h('h2', {}, t), sub ? h('p', { class: 'muted' }, sub) : null)); }
 
   async function start() {
-    if (!code) return screenMsg('Thiếu mã lớp', 'Hãy mở đúng link giáo viên gửi (có dạng …/?ma=ABC123).');
+    if (!code) return location.replace('kho/');  // mở web không kèm mã lớp → về Kho học tiếng Trung
     if (!token) return joinScreen();
     try { await refresh(true); } catch (e) {
       if (e.code === 'P0401') { localStorage.removeItem(TOK); token = null; return joinScreen(); }
