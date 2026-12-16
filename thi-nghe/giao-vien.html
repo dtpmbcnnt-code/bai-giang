@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giáo viên · Thi thử Nghe tốt nghiệp</title><meta name="robots" content="noindex">
-<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261216a">
+<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261216b">
 <style>
 html, body { background: #F0EBF8; font-family: var(--lat); }
 .top { position: sticky; top: 0; z-index: 30; background: #fff; border-bottom: 1px solid #ddd; }
@@ -28,7 +28,8 @@ html, body { background: #F0EBF8; font-family: var(--lat); }
 .btn.sm { padding: 5px 10px; font-size: .88em; }
 .btn.danger { color: var(--bad); }
 .pill { display: inline-block; border-radius: 999px; padding: 1px 10px; font-size: .82em; background: #eee; }
-.pill.live { background: #E6F4EA; color: #137333; } .pill.done { background: #E8F0FE; color: #1967D2; } .pill.off { background: #FCE8E6; color: #C5221F; } .pill.idle { background: #FEF7E0; color: #8a5a00; }
+.pill.live { background: #E6F4EA; color: #137333; } .pill.done { background: #E8F0FE; color: #1967D2; } .pill.off { background: #FCE8E6; color: #C5221F; } .pill.idle { background: #FEF7E0; color: #8a5a00; } .pill.away { background: #FFE0B2; color: #8A3B00; font-weight: 700; }
+.away-n { color: #B06000; }
 
 .qrrow { display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center; }
 .qr svg { width: 150px; height: 150px; display: block; }
@@ -109,7 +110,7 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
 <main class="wrap" id="app"></main>
 <div id="veil"></div>
 <script src="../config.js"></script><script src="../js/vendor/supabase.js"></script><script src="../js/vendor/qrcode.js"></script>
-<script src="assets/paper.js?v=20261216a"></script>
+<script src="assets/paper.js?v=20261216b"></script>
 <script>
 (function () {
   const C = window.BG_CONFIG, sb = supabase.createClient(C.supabaseUrl, C.supabaseAnonKey);
@@ -236,10 +237,19 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
     if (a.submittedAt) return { k: 'done', t: 'Đã nộp' + (a.late ? ' (trễ)' : '') };
     const left = board.durSec - (now - new Date(a.startedAt)) / 1000;
     if (left < -90) return { k: 'off', t: 'Hết giờ, chưa nộp' };
+    const lv = a.leaves || [], last = lv[lv.length - 1];
+    if (last && !last.back) return { k: 'away', t: 'Đang ở ngoài trang', left };
     if (now - new Date(a.lastSeen) > 45000) return { k: 'idle', t: 'Mất kết nối' };
     return { k: 'live', t: 'Đang làm', left };
   }
   const nAns = a => Object.keys(a.answers || {}).length;
+  // tổng số giây rời trang (lượt đang mở tính đến bây giờ, hoặc đến lúc nộp)
+  const awaySec = a => (a.leaves || []).reduce((s, l) => {
+    const end = l.back ? new Date(l.back) : a.submittedAt ? new Date(a.submittedAt) : new Date(Date.now() + board.skew);
+    return s + Math.max(0, (end - new Date(l.out)) / 1000);
+  }, 0);
+  const leaveCell = a => { const n = (a.leaves || []).length;
+    return n ? `<b class="away-n">${n} lần</b><div class="sub" style="font-size:.78em">tổng ${mmss(awaySec(a))}</div>` : '<span class="sub">0</span>'; };
   const wrongOf = a => board.key.reduce((s, k, i) => s + (a.answers[i + 1] === k ? 0 : 1), 0);
 
   function drawTab() {
@@ -254,7 +264,7 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
     const at = board.attempts, sts = at.map(status), N = board.key.length;
     const c = k => sts.filter(s => s.k === k).length;
     const rows = at.map((a, i) => ({ a, s: sts[i] }));
-    const ord = { live: 0, idle: 1, off: 2, done: 3 };
+    const ord = { away: 0, live: 1, idle: 2, off: 3, done: 4 };
     if (sortBy === 'name') rows.sort((x, y) => x.a.name.localeCompare(y.a.name, 'vi'));
     else if (sortBy === 'score') rows.sort((x, y) => (y.a.score ?? -1) - (x.a.score ?? -1));
     else rows.sort((x, y) => ord[x.s.k] - ord[y.s.k] || nAns(y.a) - nAns(x.a));
@@ -262,18 +272,20 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
         <div class="kpi"><b>${at.length}</b><span>em đã vào làm</span></div>
         <div class="kpi"><b style="color:#137333">${c('live')}</b><span>● đang làm</span></div>
         <div class="kpi"><b style="color:#1967D2">${c('done')}</b><span>✓ đã nộp</span></div>
+        <div class="kpi"><b style="color:#B06000">${c('away')}</b><span>↗ đang rời trang · tổng ${at.reduce((s, a) => s + (a.leaves || []).length, 0)} lượt rời</span></div>
         <div class="kpi"><b style="color:#8a5a00">${c('idle') + c('off')}</b><span>⚠ mất kết nối / hết giờ chưa nộp</span></div></div>
       <div class="box"><div class="sortbar">Sắp xếp: <select id="sb"><option value="num">Đang làm trước</option><option value="name">Theo tên</option><option value="score">Điểm cao trước</option></select>
         <span class="sub">Tự cập nhật 3 giây/lần</span></div>
         <div class="legend"><span><i style="background:#e5e5e5"></i>chưa làm</span><span><i style="background:#8AB4F8"></i>đã khoanh</span><span><i style="background:#34A853"></i>đúng</span><span><i style="background:#EA4335"></i>sai</span><span><i style="outline:2px solid #F9AB00;background:#fff"></i>câu băng đang phát</span></div>
-        ${at.length ? `<div style="overflow-x:auto"><table class="st"><thead><tr><th>#</th><th>Họ tên</th><th>Lớp</th><th>Trạng thái</th><th>Tiến độ 30 câu</th><th>Đã làm</th><th>Còn lại / Nộp lúc</th><th>Điểm</th></tr></thead><tbody>
+        ${at.length ? `<div style="overflow-x:auto"><table class="st"><thead><tr><th>#</th><th>Họ tên</th><th>Lớp</th><th>Trạng thái</th><th>Tiến độ 30 câu</th><th>Đã làm</th><th>Rời trang</th><th>Còn lại / Nộp lúc</th><th>Điểm</th></tr></thead><tbody>
         ${rows.map(({ a, s }, i) => `<tr class="click" data-id="${a.id}"><td>${i + 1}</td><td><b>${esc(a.name)}</b></td><td>${esc(a.className)}</td>
-          <td><span class="pill ${s.k}">${s.t}</span>${s.k === 'live' && a.listenQ ? `<div class="sub" style="font-size:.78em">đang nghe câu ${a.listenQ}</div>` : ''}</td>
+          <td><span class="pill ${s.k}">${s.t}</span>${(s.k === 'live' || s.k === 'away') && a.listenQ ? `<div class="sub" style="font-size:.78em">đang nghe câu ${a.listenQ}</div>` : ''}</td>
           <td><div class="cells">${board.key.map((k, j) => { const v = a.answers[j + 1];
               const cls = a.submittedAt ? (v === k ? 'ok' : 'no') : (v ? 'a' : '');
               return `<i class="${cls}${!a.submittedAt && a.listenQ === j + 1 ? ' now' : ''}" title="Câu ${j + 1}: ${v ? (TN.TFV[v] || v) : 'chưa làm'}"></i>`; }).join('')}</div></td>
           <td class="num">${nAns(a)}/${N}</td>
-          <td class="num">${a.submittedAt ? new Date(a.submittedAt).toLocaleTimeString('vi-VN') : s.k === 'live' ? mmss(s.left) : '—'}</td>
+          <td class="num">${leaveCell(a)}</td>
+          <td class="num">${a.submittedAt ? new Date(a.submittedAt).toLocaleTimeString('vi-VN') : (s.k === 'live' || s.k === 'away') ? mmss(s.left) : '—'}</td>
           <td class="num">${a.submittedAt ? `<b>${a.score}/${N}</b> · ${TN.fmt10(a.score, N)}đ<div class="sub" style="font-size:.78em">sai ${N - a.score} câu</div>` : ''}</td></tr>`).join('')}
         </tbody></table></div>` : `<div class="empty">Chưa có em nào vào. Cho học sinh quét QR phía trên nhé.</div>`}</div>`;
     $('sb').value = sortBy; $('sb').onchange = e => { sortBy = e.target.value; liveTab(); };
@@ -318,16 +330,27 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
   }
   const n10 = (n, v) => n <= 10 ? TN.TFV[v] : v;
 
+  function leaveList(a) {
+    const lv = a.leaves || [], t0 = new Date(a.startedAt), tm = d => new Date(d).toLocaleTimeString('vi-VN');
+    if (!lv.length) return '<div class="box sub">Không rời trang lần nào trong lúc làm bài.</div>';
+    return `<div class="box"><h2 style="margin-bottom:6px">Rời trang ${lv.length} lần · tổng ${mmss(awaySec(a))}</h2>
+      <table class="st"><thead><tr><th>#</th><th>Rời lúc</th><th>Quay lại lúc</th><th>Thời gian ở ngoài</th><th>Phút thứ (tính từ lúc bắt đầu)</th></tr></thead><tbody>
+      ${lv.map((l, i) => { const end = l.back ? new Date(l.back) : a.submittedAt ? new Date(a.submittedAt) : new Date(Date.now() + board.skew);
+        return `<tr><td>${i + 1}</td><td class="num">${tm(l.out)}</td><td class="num">${l.back ? tm(l.back) : a.submittedAt ? 'không quay lại trước khi nộp' : '<span class="pill away">đang ở ngoài</span>'}</td>
+          <td class="num"><b>${mmss((end - new Date(l.out)) / 1000)}</b></td><td class="num">${mmss((new Date(l.out) - t0) / 1000)}</td></tr>`; }).join('')}
+      </tbody></table></div>`;
+  }
   function eachTab() {
     const at = board.attempts, N = board.key.length;
     if (!at.length) { $('tabv').innerHTML = '<div class="box empty">Chưa có em nào vào làm.</div>'; return; }
     if (!at.find(a => a.id === pick)) pick = at[0].id;
     const a = at.find(x => x.id === pick), s = status(a);
-    $('tabv').innerHTML = `<div class="split"><div class="slist">${at.map(x => `<a href="#" data-id="${x.id}" class="${x.id === pick ? 'on' : ''}"><span>${esc(x.name)}</span><span class="num">${x.submittedAt ? x.score + '/' + N : nAns(x) + ' câu…'}</span></a>`).join('')}</div>
+    $('tabv').innerHTML = `<div class="split"><div class="slist">${at.map(x => `<a href="#" data-id="${x.id}" class="${x.id === pick ? 'on' : ''}"><span>${esc(x.name)}</span><span class="num">${(x.leaves || []).length ? `<span class="away-n" title="số lần rời trang">↗${x.leaves.length}</span> ` : ''}${x.submittedAt ? x.score + '/' + N : nAns(x) + ' câu…'}</span></a>`).join('')}</div>
       <div><div class="box" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
           <div><b>${esc(a.name)}</b> · Lớp ${esc(a.className || '—')} · <span class="pill ${s.k}">${s.t}</span>
             ${a.submittedAt ? ` · <b>${a.score}/${N}</b> câu đúng (${TN.fmt10(a.score, N)} điểm), sai ${N - a.score} câu: ${board.key.map((k, i) => a.answers[i + 1] === k ? '' : i + 1).filter(Boolean).join(', ')}` : ` · đã làm ${nAns(a)}/${N}`}</div>
           <button class="btn sm danger" id="rm">Xoá lượt này (cho làm lại)</button></div>
+        ${leaveList(a)}
         ${TN.paper(board.ex, { answers: a.answers, key: a.submittedAt ? board.key : null, score: a.score, locked: true, name: a.name, className: a.className })}</div></div>`;
     $('tabv').querySelectorAll('.slist a').forEach(x => x.onclick = e => { e.preventDefault(); pick = +x.dataset.id; eachTab(); });
     $('rm').onclick = async () => {

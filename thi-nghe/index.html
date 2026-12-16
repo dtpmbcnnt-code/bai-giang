@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thi thử Nghe tốt nghiệp</title><meta name="robots" content="noindex">
-<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261216a">
+<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261216b">
 </head>
 <body>
 <header class="deck"><div class="deck-in">
@@ -26,7 +26,7 @@
 <audio id="au" preload="auto"></audio>
 <div id="veil"></div>
 <script src="../config.js"></script><script src="../js/vendor/supabase.js"></script>
-<script src="assets/paper.js?v=20261216a"></script>
+<script src="assets/paper.js?v=20261216b"></script>
 <script>
 (function () {
   const C = window.BG_CONFIG, sb = supabase.createClient(C.supabaseUrl, C.supabaseAnonKey, { auth: { persistSession: false } });
@@ -107,6 +107,7 @@
         <li>Thời gian làm bài: <b>${mmss(d)}</b> (băng ${mmss(ex.duration)} + 3 phút). Hết giờ máy tự nộp.</li>
         <li>Bấm <b>Bắt đầu</b>: đồng hồ chạy và băng phát liên tục. Em được tua lại, nghe lại, giảm tốc độ 0,8x.</li>
         <li>Khoanh đáp án ngay trên đề. Bài được lưu tự động.</li>
+        <li>Trong lúc làm bài, nếu em rời khỏi trang (mở tab khác, chuyển ứng dụng, tắt màn hình, đóng trang) thì <b>mỗi lần rời trang đều được ghi lại</b> và cô sẽ thấy.</li>
       </ul>
       <label for="nm">Họ và tên</label><input id="nm" autocomplete="name" maxlength="60" value="${esc(saved.name || '')}">
       <label for="lp">Lớp</label><input id="lp" maxlength="30" value="${esc(saved.className || info.className || '')}">
@@ -133,12 +134,37 @@
     $('submit').disabled = false; $('submit').onclick = confirmSubmit;
     setInterval(() => save(true), 15000);
     if (Object.keys(store.get().draft || {}).length) save();
+    watchLeave();
+    if (resumed) back(true);
     if (resumed) {
       au.currentTime = store.get().pos || 0;
       veilCard(`<h2>Em đang làm dở bài</h2><p>Bài làm đã được giữ lại. Đồng hồ vẫn chạy trong lúc em rời trang.</p>
         <div class="row"><button class="btn primary" id="ok">Tiếp tục nghe</button></div>`);
       $('ok').onclick = () => { closeVeil(); au.play().catch(() => {}); };
     }
+  }
+
+  // ---------- rời trang: chuyển tab/ứng dụng, khoá máy, đóng hay tải lại trang ----------
+  let isOut = false;
+  function watchLeave() {
+    document.addEventListener('visibilitychange', () => document.hidden ? out() : back(false));
+    window.addEventListener('pagehide', out);
+  }
+  function out() {
+    if (!tok || done || st?.submitted || isOut) return;
+    isOut = true;
+    // keepalive: vẫn gửi được khi trang đang bị đóng
+    fetch(C.supabaseUrl + '/rest/v1/rpc/tn_out', { method: 'POST', keepalive: true,
+      headers: { 'content-type': 'application/json', apikey: C.supabaseAnonKey },
+      body: JSON.stringify({ p_token: tok }) }).catch(() => {});
+  }
+  async function back(afterReload) {
+    if (!tok || done || st?.submitted) return;
+    isOut = false;
+    const r = await sb.rpc('tn_back', { p_token: tok });
+    if (r.error || !r.data || r.data.sec == null) return;
+    const s = r.data.sec, t = s >= 60 ? Math.floor(s / 60) + ' phút ' + (s % 60) + ' giây' : s + ' giây';
+    toast(`${afterReload ? 'Em đã rời trang bài thi' : 'Em vừa rời trang bài thi'} ${t} (lần ${r.data.count}). Hệ thống đã ghi lại, cô sẽ thấy.`, 5000);
   }
 
   // ---------- tờ đề ----------
