@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thi thử Nghe tốt nghiệp</title><meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261216a">
+</head>
+<body>
+<header class="deck"><div class="deck-in">
+  <img class="logo" src="assets/logo-bk.png" alt="BK">
+  <div class="player">
+    <button class="pbtn" id="play" title="Phát / tạm dừng (phím cách)" aria-label="Phát">▶</button>
+    <button class="sbtn" id="back" title="Lùi 5 giây (phím ←)">⟲ 5s</button>
+    <button class="sbtn" id="fwd" title="Tới 5 giây (phím →)">5s ⟳</button>
+    <span class="tt" id="tt">0:00 / 0:00</span>
+    <input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Tua băng">
+    <button class="sbtn" id="spd" title="Đổi tốc độ băng">Tốc độ 1x</button>
+    <span class="nowq" id="nowq"></span>
+  </div>
+  <div class="right">
+    <span class="count"><span id="cnt">0/30 câu</span><br><span class="saveflag" id="sv"></span></span>
+    <span class="clock" id="clock" title="Thời gian còn lại">--:--</span>
+    <button class="go" id="submit" disabled>Nộp bài</button>
+  </div>
+  <div class="keys">Băng phát liên tục từ đầu đến cuối · <kbd>←</kbd> <kbd>→</kbd> tua 5 giây · <kbd>cách</kbd> phát/dừng · em có thể tua lại để nghe lại · bấm vào chữ A/B/C/D hoặc √/× để khoanh, bấm lại để bỏ</div>
+</div></header>
+<main class="desk" id="desk"></main>
+<audio id="au" preload="auto"></audio>
+<div id="veil"></div>
+<script src="../config.js"></script><script src="../js/vendor/supabase.js"></script>
+<script src="assets/paper.js?v=20261216a"></script>
+<script>
+(function () {
+  const C = window.BG_CONFIG, sb = supabase.createClient(C.supabaseUrl, C.supabaseAnonKey, { auth: { persistSession: false } });
+  const { esc, mmss, errText } = TN;
+  const $ = id => document.getElementById(id);
+  const au = $('au'), desk = $('desk'), veil = $('veil');
+  const code = (new URLSearchParams(location.search).get('ma') || '').trim().toUpperCase();
+  const LK = 'tn-' + code;                                   // localStorage: token, nháp, vị trí băng
+  let ex = null, info = null, st = null, tok = null, answers = {}, offset = 0, timer = null, saveT = null, done = false;
+
+  const store = {
+    get() { try { return JSON.parse(localStorage.getItem(LK) || '{}'); } catch { return {}; } },
+    set(p) { localStorage.setItem(LK, JSON.stringify(Object.assign(store.get(), p))); },
+  };
+  const toast = (t, ms) => { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), ms || 2600); };
+
+  // ---------- máy nghe ----------
+  const playBtn = $('play'), seek = $('seek');
+  let dragging = false;
+  playBtn.onclick = () => au.paused ? au.play() : au.pause();
+  $('back').onclick = () => { au.currentTime = Math.max(0, au.currentTime - 5); };
+  $('fwd').onclick = () => { au.currentTime = Math.min(au.duration || 0, au.currentTime + 5); };
+  $('spd').onclick = () => { au.playbackRate = au.playbackRate === 1 ? 0.8 : 1; showSpd(); store.set({ rate: au.playbackRate }); };
+  function showSpd() { $('spd').textContent = 'Tốc độ ' + (au.playbackRate === 1 ? '1x' : '0,8x'); $('spd').classList.toggle('on', au.playbackRate !== 1); }
+  au.onplay = () => { playBtn.textContent = '❚❚'; playBtn.setAttribute('aria-label', 'Tạm dừng'); };
+  au.onpause = () => { playBtn.textContent = '▶'; playBtn.setAttribute('aria-label', 'Phát'); };
+  au.ontimeupdate = () => {
+    const d = au.duration || ex?.duration || 0;
+    if (!dragging && d) seek.value = Math.round(au.currentTime / d * 1000);
+    $('tt').textContent = mmss(au.currentTime) + ' / ' + mmss(d);
+    const q = TN.qAt(ex, au.currentTime);
+    $('nowq').textContent = q ? 'Đang phát: câu ' + q : (au.currentTime > 1 ? 'Đang phát: phần mở đầu' : '');
+    if (Math.floor(au.currentTime) % 3 === 0) store.set({ pos: au.currentTime });
+  };
+  seek.oninput = () => { dragging = true; const d = au.duration || 0; $('tt').textContent = mmss(seek.value / 1000 * d) + ' / ' + mmss(d); };
+  seek.onchange = () => { dragging = false; au.currentTime = seek.value / 1000 * (au.duration || 0); };
+  document.addEventListener('keydown', e => {
+    if (e.target.closest('input, textarea') || veil.firstChild) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); $('back').click(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); $('fwd').click(); }
+    else if (e.key === ' ') { e.preventDefault(); playBtn.click(); }
+  });
+
+  // ---------- khởi động ----------
+  async function boot() {
+    if (!code) return askCode();
+    try {
+      ex = await fetch('data/demo-tn.json?v=' + Date.now()).then(r => r.json());   // đề mặc định; đổi theo info.exam bên dưới
+      const r = await sb.rpc('tn_info', { p_code: code });
+      if (r.error) throw r.error;
+      info = r.data;
+      if (!info) return askCode('Mã bài thi "' + code + '" không đúng. Em kiểm tra lại với cô nhé.');
+      if (info.exam !== ex.id) ex = await fetch('data/' + info.exam + '.json?v=' + Date.now()).then(r => r.json());
+      document.title = info.title + ' · Thi thử Nghe';
+      au.src = ex.audio; au.playbackRate = store.get().rate || 1; showSpd();
+      const saved = store.get();
+      if (saved.tok) {
+        const s = await sb.rpc('tn_resume', { p_token: saved.tok });
+        if (!s.error && s.data) { tok = saved.tok; return enter(s.data, true); }
+      }
+      draw(); joinForm();
+    } catch (e) { draw(); veilCard(`<h2>Không tải được bài thi</h2><p>${esc(errText(e))}</p><div class="row"><button class="btn primary" onclick="location.reload()">Thử lại</button></div>`); }
+  }
+
+  function askCode(err) {
+    veilCard(`<h2>Thi thử Nghe tốt nghiệp</h2><p>Nhập mã bài thi cô đưa (hoặc quét mã QR).</p>
+      <label for="c">Mã bài thi</label><input id="c" autocomplete="off" style="text-transform:uppercase;letter-spacing:.15em">
+      <p class="msg">${esc(err || '')}</p><div class="row"><button class="btn primary" id="ok">Vào làm bài</button></div>`);
+    const go = () => { const v = $('c').value.trim().toUpperCase(); if (v) location.search = '?ma=' + encodeURIComponent(v); };
+    $('ok').onclick = go; $('c').onkeydown = e => { if (e.key === 'Enter') go(); }; $('c').focus();
+  }
+
+  function joinForm() {
+    if (info.closed) return veilCard(`<h2>${esc(info.title)}</h2><p>Cô đã đóng bài thi này.</p>`);
+    const d = info.durSec, saved = store.get();
+    veilCard(`<h2>${esc(info.title)}</h2><p>${esc(info.examTitle)}${info.className ? ' · Lớp ' + esc(info.className) : ''}</p>
+      <ul class="rules">
+        <li>Thời gian làm bài: <b>${mmss(d)}</b> (băng ${mmss(ex.duration)} + 3 phút). Hết giờ máy tự nộp.</li>
+        <li>Bấm <b>Bắt đầu</b>: đồng hồ chạy và băng phát liên tục. Em được tua lại, nghe lại, giảm tốc độ 0,8x.</li>
+        <li>Khoanh đáp án ngay trên đề. Bài được lưu tự động.</li>
+      </ul>
+      <label for="nm">Họ và tên</label><input id="nm" autocomplete="name" maxlength="60" value="${esc(saved.name || '')}">
+      <label for="lp">Lớp</label><input id="lp" maxlength="30" value="${esc(saved.className || info.className || '')}">
+      <p class="msg" id="m"></p><div class="row"><button class="btn primary" id="ok">Bắt đầu làm bài</button></div>`);
+    const go = async () => {
+      const nm = $('nm').value.trim(), lp = $('lp').value.trim();
+      if (nm.length < 2) { $('m').textContent = 'Em nhập đủ họ và tên nhé.'; return; }
+      $('ok').disabled = true; $('m').textContent = 'Đang vào…';
+      au.play().catch(() => {});            // bấm nút = được phép phát âm thanh
+      const r = await sb.rpc('tn_join', { p_code: code, p_name: nm, p_class: lp });
+      if (r.error) { au.pause(); $('ok').disabled = false; $('m').textContent = errText(r.error); return; }
+      tok = r.data.token; store.set({ tok, name: nm, className: lp, draft: {}, pos: 0 });
+      au.currentTime = 0;
+      enter(r.data, false);
+    };
+    $('ok').onclick = go; $('lp').onkeydown = e => { if (e.key === 'Enter') go(); }; $('nm').focus();
+  }
+
+  function enter(s, resumed) {
+    st = s; offset = new Date(s.now) - Date.now();
+    answers = Object.assign({}, s.answers, s.submitted ? {} : store.get().draft || {});
+    if (s.submitted) return showResult(s);
+    closeVeil(); draw(); tick(); timer = setInterval(tick, 500);
+    $('submit').disabled = false; $('submit').onclick = confirmSubmit;
+    setInterval(() => save(true), 15000);
+    if (Object.keys(store.get().draft || {}).length) save();
+    if (resumed) {
+      au.currentTime = store.get().pos || 0;
+      veilCard(`<h2>Em đang làm dở bài</h2><p>Bài làm đã được giữ lại. Đồng hồ vẫn chạy trong lúc em rời trang.</p>
+        <div class="row"><button class="btn primary" id="ok">Tiếp tục nghe</button></div>`);
+      $('ok').onclick = () => { closeVeil(); au.play().catch(() => {}); };
+    }
+  }
+
+  // ---------- tờ đề ----------
+  function draw() {
+    const o = { answers, name: st?.name || '', className: st?.className || '' };
+    if (st?.submitted) Object.assign(o, { key: st.key, score: st.score, locked: true });
+    else if (!tok) o.locked = true;
+    desk.innerHTML = ex ? TN.paper(ex, o) : '';
+    const n = Object.keys(answers).length;
+    $('cnt').textContent = n + '/' + (ex?.tf.length + Object.keys(ex?.mc || {}).length || 30) + ' câu';
+  }
+  desk.addEventListener('click', e => {
+    const el = e.target.closest('[data-q]');
+    if (!el || !tok || done || st?.submitted) return;
+    const q = el.dataset.q, v = el.dataset.v;
+    if (answers[q] === v) delete answers[q]; else answers[q] = v;
+    const y = window.scrollY; draw(); window.scrollTo(0, y);
+    store.set({ draft: answers });
+    clearTimeout(saveT); saveT = setTimeout(save, 700);
+  });
+
+  async function save(beat) {
+    if (!tok || done) return;
+    const r = await sb.rpc('tn_save', { p_token: tok, p_answers: answers, p_listen: TN.qAt(ex, au.currentTime) });
+    const f = $('sv');
+    if (r.error) { f.textContent = 'chưa lưu được (mất mạng?)'; f.className = 'saveflag err'; return; }
+    if (r.data && r.data.submitted) return location.reload();
+    offset = new Date(r.data.now) - Date.now();
+    if (!beat) { f.textContent = '✓ đã lưu'; f.className = 'saveflag'; }
+  }
+
+  // ---------- đồng hồ ----------
+  function left() { return st.durSec - (Date.now() + offset - new Date(st.startedAt)) / 1000; }
+  function tick() {
+    const l = left(), c = $('clock');
+    c.textContent = mmss(l); c.classList.toggle('warn', l < 180 && l > 0); c.classList.toggle('over', l <= 0);
+    if (l <= 0 && !done) { toast('Hết giờ! Máy tự nộp bài cho em.', 4000); submit(); }
+  }
+
+  // ---------- nộp bài ----------
+  function confirmSubmit() {
+    const all = Array.from({ length: 30 }, (_, i) => String(i + 1)), miss = all.filter(q => !answers[q]);
+    veilCard(`<h2>Nộp bài?</h2>${miss.length ? `<p>Em còn <b>${miss.length} câu</b> chưa làm: ${miss.join(', ')}.</p>` : '<p>Em đã làm đủ 30 câu.</p>'}
+      <p>Nộp xong không sửa được nữa, và em sẽ thấy điểm, đáp án ngay.</p>
+      <div class="row"><button class="btn" id="no">Làm tiếp</button><button class="btn primary" id="ok">Nộp bài</button></div>`);
+    $('no').onclick = closeVeil; $('ok').onclick = () => { closeVeil(); submit(); };
+  }
+  async function submit(tries) {
+    if (done) return; done = true; clearInterval(timer); $('submit').disabled = true; $('submit').textContent = 'Đang nộp…';
+    const r = await sb.rpc('tn_submit', { p_token: tok, p_answers: answers });
+    if (r.error) {
+      done = false; $('submit').disabled = false; $('submit').textContent = 'Nộp bài';
+      if ((tries || 0) < 5) { toast('Chưa nộp được, đang thử lại…'); return setTimeout(() => submit((tries || 0) + 1), 3000); }
+      return veilCard(`<h2>Chưa nộp được</h2><p>${esc(errText(r.error))}</p><p>Bài của em vẫn còn trên máy. Kiểm tra mạng rồi bấm Nộp lại.</p>
+        <div class="row"><button class="btn primary" id="ok">Nộp lại</button></div>`), $('ok').onclick = () => { closeVeil(); submit(); };
+    }
+    store.set({ draft: {} });
+    showResult(r.data);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function showResult(s) {
+    st = s; done = true; answers = s.answers || {}; clearInterval(timer);
+    closeVeil(); draw();
+    $('clock').textContent = s.score + '/' + s.key.length; $('clock').className = 'clock'; $('clock').title = 'Số câu đúng';
+    $('submit').textContent = 'Đã nộp'; $('submit').disabled = true;
+    $('sv').textContent = TN.fmt10(s.score, s.key.length) + ' điểm';
+  }
+
+  function veilCard(h) { veil.innerHTML = `<div class="veil"><div class="card">${h}</div></div>`; }
+  function closeVeil() { veil.innerHTML = ''; }
+  boot();
+})();
+</script>
+</body></html>
