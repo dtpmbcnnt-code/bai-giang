@@ -209,12 +209,11 @@ window.DECK = {
 
         // 2.1 语序背后的语义观
         { id: "r2-1-intro", type: "text", heading: "2.1 语序背后的语义观",
-          body: "[[语序]]和[[虚词]]是汉语语法的最大特点。因汉语最小语法单位[[缺乏足够的形式区别特征]]，所以[[语序]]成为最重要的语法手段之一。语序的变化不仅改变语意的轻重强弱，还可能改变整个句式，甚至使意思完全不同。汉语的语意重心一般落在后面的成分上。" },
+          body: "[[语序]]和[[虚词]]是汉语语法的最大特点。因汉语最小语法单位[[缺乏足够的形式区别特征]]，所以[[语序]]成为最重要的语法手段之一。语序的变化不仅改变语意的轻重强弱，还可能改变整个句式，甚至使意思完全不同。" },
         { id: "r2-1-ex", type: "words", kicker: "2.1", tag: "语序背后的语义观", heading: "例句", cols: 1,
           items: [
             { big: "例1：屡战屡败 ↔ 屡败屡战" },
-            { big: "例2：来客人了 ↔ 客人来了" },
-            { line: "汉语的语意重心一般落在后面的成分上。" }
+            { big: "例2：来客人了 ↔ 客人来了" }
           ] },
         // 18/12: nhóm đã tải đủ 6 video lên Drive/Phần 2 → đã gắn tệp; trường link giữ lại để đối chiếu nguồn.
         { id: "r2-v1", type: "video", src: "media/video/phan2-v1.mp4", drive: "1vIQv9FZ3AD17u7vs1CkFxqzrIoLYBLaM", title: "例1：“屡战屡败”-“屡败屡战”",
@@ -225,8 +224,8 @@ window.DECK = {
           def: "分析搭配不能只看表层语序，须深入[[语义层]]考察“左邻右舍”，厘清[[语义性质、语义地位、语义关系]]。",
           items: [
             { line: "例如：“我喝醉了酒”与“我喝光了酒”表层结构相同" },
-            { big: "我喝[[醉]]了酒", note: "前者补语“醉”说明主语“我”" },
-            { big: "我喝[[光]]了酒", note: "后者“光”说明宾语“酒”" }
+            { big: "我喝[[醉]]了酒", note: "补语“醉”说明主语“我”" },
+            { big: "我喝[[光]]了酒", note: "“光”说明宾语“酒”" }
           ] },
         { id: "r2-v3", type: "video", src: "media/video/phan2-v3.mp4", drive: "12wAIZYYBZcvjGO2gY5VN_C5zs8yDFjyp", title: "第一次学中文语法 #老外学中文", link: "https://youtu.be/uE-HD5VEC7g?si=_V_3V8ugMc7xfhMp" },
         { id: "r2-v4", type: "video", src: "media/video/phan2-v4.mp4", drive: "18O725Rz3dUdLBlzHyoU7KsvRI1qY0XaN", title: "真没想到 #老外学中文 #方便", link: "https://youtu.be/lG7dx_xoJRI?si=81n-QxWJSXS57PoK" },
