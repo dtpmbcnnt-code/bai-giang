@@ -628,6 +628,17 @@
     if (Array.isArray(st.accent)) return st.accent.map(a => `<img class="el" src="${esc(a.src)}" alt="" style="${esc(a.style || '')}">`).join('');
     return (ACCENTS[st.type] || (() => ''))(st, ri);
   }
+
+  // Pinyin nhỏ trên đầu chữ: b.pinyin = { "君臣": "jūn chén", ... } — mỗi chữ Hán một âm tiết.
+  function addPinyin(html, map) {
+    if (!map) return html;
+    for (const [w, py] of Object.entries(map)) {
+      const sy = py.trim().split(/\s+/), ch = [...w];
+      if (sy.length !== ch.length) continue;
+      html = html.split(w).join(`<ruby>${ch.map((c, i) => `${c}<rt>${esc(sy[i])}</rt>`).join('')}</ruby>`);
+    }
+    return html;
+  }
   function renderStep(opts) {
     const ri = S.r, list = steps(ri);
     if (!list.length) { // chặng chưa có bước nào: vẫn cho trang mở chương
@@ -665,11 +676,22 @@
     // Bản đăng online không kèm tệp video (quá nặng, và không nên đăng lại video của người khác):
     // thiếu tệp thì tự chuyển sang phát từ thư mục Drive của nhóm (st.drive = mã tệp trên Drive).
     const iv = el.querySelector('.in-video[data-drive]');
-    if (iv) iv.querySelector('video').addEventListener('error', () => {
+    if (iv) {
+      const vid = iv.querySelector('video');
+      const toDrive = () => {
+      if (!iv.querySelector('video')) return;
       const id = encodeURIComponent(iv.dataset.drive);
       iv.innerHTML = `<iframe src="https://drive.google.com/file/d/${id}/preview" allow="autoplay; fullscreen"></iframe>`;
       iv.insertAdjacentHTML('afterend', `<a class="chip drive-open" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">在 Google Drive 中打开 ↗</a>`);
-    }, { once: true });
+      };
+      vid.addEventListener('error', toDrive, { once: true });
+      // Safari/điện thoại thường không báo lỗi khi thiếu tệp (preload=metadata) → tự hỏi máy chủ trước.
+      // Mở bằng file:// thì fetch lỗi → bỏ qua, giữ video trên máy.
+      if (location.protocol.startsWith('http')) {
+        fetch(vid.getAttribute('src').split('#')[0], { method: 'HEAD', cache: 'no-store' })
+          .then(r => { if (!r.ok) toDrive(); }).catch(() => {});
+      }
+    }
     return el;
   }
   function fitText(el) {
@@ -839,7 +861,7 @@
       return `<div class="page nt vc">
         ${kicker(st.kicker || '文化', st.tag || '')}
         ${empty(st.heading) ? '' : `<h2 class="head">${esc(st.heading)}</h2>`}
-        <div class="pbody">${(st.blocks || []).map(b => `<div class="nblock"${st.labelWidth ? ` style="grid-template-columns:${+st.labelWidth}px 1fr"` : ''}><div class="lbl">${esc(b.label || '')}</div><div class="ntxt">${P(b.text)}${empty(b.small) ? '' : `<div class="nsmall">${rich(b.small)}</div>`}</div></div>`).join('')}</div>
+        <div class="pbody">${(st.blocks || []).map(b => `<div class="nblock"${st.labelWidth ? ` style="grid-template-columns:${+st.labelWidth}px 1fr"` : ''}><div class="lbl">${esc(b.label || '')}</div><div class="ntxt${b.pinyin ? ' has-py' : ''}">${addPinyin(P(b.text), b.pinyin)}${empty(b.small) ? '' : `<div class="nsmall">${rich(b.small)}</div>`}</div></div>`).join('')}</div>
       </div>`;
     },
     outline(st) {
