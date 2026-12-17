@@ -337,7 +337,7 @@ window.DECK = {
         ] },
 
         // Slide 4: video chữ 把 (Drive: “chữ 把.mp4”, 40 giây)
-        { id: "r3-v1", type: "video", src: "media/video/phan3-chu-ba.mp4", drive: "1QcjXTXzty0em1VSD3bpck_HNry8f_2h-", title: "视频：“把”字句" },
+        { id: "r3-v1", type: "video", src: "media/video/phan3-chu-ba.mp4", drive: "15XDH_KCTrtcgfZYQvRNtTaoe7hx15dkp", title: "视频：“把”字句" },
 
         // Slide 5 (phân tích)
         { id: "r3-5", type: "analysis", kicker: "分析", tag: "把字句", heading: "视频分析",
@@ -390,9 +390,8 @@ window.DECK = {
           "[[注意区分:]] \"他是老师的朋友\"\"这本书是我的\"不是\"是……的\"句。"
         ] },
 
-        // Slide 8: video 是……的 — tệp “是……的.mp4” trên Drive (18/12) trùng từng byte với “chữ 把.mp4”
-        // (đều là video gấu trúc). Chờ nhóm tải đúng video rồi điền src.
-        { id: "r3-v2", type: "video", src: null, title: "视频：“是……的”句" },
+        // Slide 8: video 是……的 — 18/12 nhóm tải lại cả 2 video Phần 3 (把.mp4, 是……的.mp4) → đã gắn bản mới.
+        { id: "r3-v2", type: "video", src: "media/video/phan3-shi-de.mp4", drive: "1LAmQDP9ER86-NPy7SWmqWZVHb20BgGCz", title: "视频：“是……的”句" },
 
         // Slide 9 (phân tích)
         { id: "r3-9a", type: "words", kicker: "分析", tag: "是……的", heading: "例句(视频中的五个句子)", cols: 2,
