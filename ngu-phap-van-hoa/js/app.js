@@ -666,7 +666,9 @@
     // thiếu tệp thì tự chuyển sang phát từ thư mục Drive của nhóm (st.drive = mã tệp trên Drive).
     const iv = el.querySelector('.in-video[data-drive]');
     if (iv) iv.querySelector('video').addEventListener('error', () => {
-      iv.innerHTML = `<iframe src="https://drive.google.com/file/d/${encodeURIComponent(iv.dataset.drive)}/preview" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+      const id = encodeURIComponent(iv.dataset.drive);
+      iv.innerHTML = `<iframe src="https://drive.google.com/file/d/${id}/preview" allow="autoplay; fullscreen"></iframe>`;
+      iv.insertAdjacentHTML('afterend', `<a class="chip drive-open" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">在 Google Drive 中打开 ↗</a>`);
     }, { once: true });
     return el;
   }
