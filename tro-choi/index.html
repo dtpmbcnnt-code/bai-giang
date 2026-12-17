@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f0e3">
+<title>语法与文化 · 小测验</title>
+<style>
+  :root { --paper:#f6f0e3; --ink:#314739; --soft:#5d7062; --wine:#790000; --gold:#D8B675;
+          --o0:#a8323a; --o1:#2c7a83; --o2:#b98a2c; --o3:#4d7c4f; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; min-height: 100%; background: var(--paper); color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
+  body { padding: max(16px, env(safe-area-inset-top)) 16px max(20px, env(safe-area-inset-bottom)); }
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--soft); margin-bottom: 14px; }
+  .top b { color: var(--wine); letter-spacing: .1em; }
+  .card { background: rgba(255,255,255,.7); border: 1px solid rgba(216,182,117,.6); border-radius: 18px; padding: 20px; box-shadow: 0 8px 24px rgba(49,71,57,.08); }
+  h1 { font-family: "Kaiti SC", "STKaiti", "KaiTi", serif; color: var(--wine); font-size: 30px; margin: 6px 0 14px; text-align: center; }
+  .big { font-size: 22px; text-align: center; margin: 10px 0; }
+  .muted { color: var(--soft); text-align: center; font-size: 15px; line-height: 1.6; }
+  input { width: 100%; font-size: 20px; padding: 14px 16px; border-radius: 12px; border: 2px solid var(--gold); background: #fff; color: var(--ink); outline: none; text-align: center; }
+  input:focus { border-color: var(--wine); }
+  button.main { width: 100%; margin-top: 14px; font-size: 20px; padding: 14px; border: 0; border-radius: 12px; background: var(--wine); color: #fff; font-weight: 700; }
+  button.main:disabled { opacity: .5; }
+  .err { color: var(--o0); text-align: center; min-height: 22px; margin-top: 10px; font-size: 15px; }
+  .q { font-family: "Kaiti SC", "STKaiti", "KaiTi", serif; font-size: 21px; line-height: 1.5; margin: 0 0 14px; }
+  .timer { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 14px; color: var(--soft); }
+  .bar { flex: 1; height: 8px; border-radius: 8px; background: rgba(49,71,57,.12); overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--gold); transition: width .25s linear; }
+  .opts { display: grid; gap: 12px; }
+  .opt { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 66px; padding: 12px 16px; border: 0; border-radius: 14px; color: #fff; font-size: 19px; text-align: left; line-height: 1.35; box-shadow: 0 4px 0 rgba(0,0,0,.18); }
+  .opt:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,.18); }
+  .opt b { flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.25); display: grid; place-items: center; font-size: 18px; }
+  .o0 { background: var(--o0); } .o1 { background: var(--o1); } .o2 { background: var(--o2); } .o3 { background: var(--o3); }
+  .result { text-align: center; padding: 26px 16px; border-radius: 18px; color: #fff; }
+  .result.ok { background: var(--o3); } .result.no { background: var(--o0); } .result.none { background: var(--soft); }
+  .result .t { font-size: 28px; font-weight: 800; }
+  .result .p { font-size: 22px; margin-top: 6px; }
+  .ans { margin-top: 14px; font-size: 16px; line-height: 1.6; }
+  .ans .lbl { display: inline-block; background: var(--wine); color: #fff; border-radius: 6px; padding: 1px 8px; margin-right: 6px; font-size: 13px; }
+  .score { display: flex; justify-content: space-around; margin-top: 16px; text-align: center; }
+  .score div { font-size: 13px; color: var(--soft); } .score b { display: block; font-size: 26px; color: var(--wine); }
+  .net { position: fixed; left: 12px; right: 12px; bottom: 12px; background: #fff3d6; border: 1px solid var(--gold); color: var(--ink); border-radius: 10px; padding: 8px 12px; font-size: 14px; text-align: center; display: none; }
+  .chosen { opacity: .45; } .chosen.me { opacity: 1; outline: 4px solid var(--ink); outline-offset: 2px; }
+  .pulse { animation: pulse 1.6s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .55; } }
+</style>
+</head>
+<body>
+<div class="top"><span>语法与文化 · 小测验</span><b id="room"></b></div>
+<main id="app"></main>
+<div class="net" id="net">网络不稳定，正在重新连接……</div>
+<script>
+(function () {
+  'use strict';
+  // Hai giá trị công khai của Supabase (giống web bài giảng). Đáp án được bảo vệ ở máy chủ.
+  const SB_URL = 'https://rxpqiaxrysyteemuyeic.supabase.co';
+  const SB_KEY = 'sb_publishable_hnA6t_YWyd-g04jtiCFevw_W4rlPPMj';
+  const LETTERS = 'ABCD';
+  const app = document.getElementById('app');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  async function rpc(fn, args) {
+    const r = await fetch(SB_URL + '/rest/v1/rpc/' + fn, {
+      method: 'POST', headers: { apikey: SB_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(args)
+    });
+    const j = await r.json().catch(() => null);
+    if (!r.ok) { const e = new Error((j && j.message) || ('HTTP ' + r.status)); e.code = j && j.code; e.http = r.status; throw e; }
+    return j;
+  }
+  function newToken() {
+    const a = new Uint8Array(24); crypto.getRandomValues(a);
+    return Array.from(a, b => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  const params = new URLSearchParams(location.search);
+  let code = (params.get('ma') || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+  let token = null;
+  let state = null, lastKey = '', timerT = null, pollT = null, sending = false, localDeadline = 0;
+
+  function askCode(msg) {
+    app.innerHTML = `<div class="card"><h1>加入游戏</h1>
+      <input id="c" maxlength="8" placeholder="房间号" autocomplete="off" autocapitalize="characters">
+      <button class="main" id="go">进入</button><div class="err">${esc(msg || '')}</div></div>`;
+    const go = () => { const v = document.getElementById('c').value.trim().toUpperCase(); if (v) { location.search = '?ma=' + encodeURIComponent(v); } };
+    document.getElementById('go').onclick = go;
+    document.getElementById('c').onkeydown = e => { if (e.key === 'Enter') go(); };
+  }
+
+  function askName(msg) {
+    app.innerHTML = `<div class="card"><h1>欢迎来玩！</h1>
+      <p class="muted">请输入你的名字（大家会在大屏幕上看到）</p>
+      <input id="n" maxlength="16" placeholder="你的名字" autocomplete="nickname">
+      <button class="main" id="go">加入</button><div class="err" id="e">${esc(msg || '')}</div></div>`;
+    const inp = document.getElementById('n'), btn = document.getElementById('go');
+    const go = async () => {
+      const name = inp.value.normalize('NFC').trim(); if (!name) { document.getElementById('e').textContent = '请先输入名字'; return; }
+      btn.disabled = true;
+      const t = newToken();
+      try {
+        await rpc('qz_join', { p_code: code, p_name: name, p_token: t });
+        token = t; localStorage.setItem('qz_tok_' + code, t);
+        start();
+      } catch (e) {
+        btn.disabled = false;
+        document.getElementById('e').textContent = e.code === 'P0404' ? '房间不存在，请检查房间号' : (e.message || '加入失败，请再试一次');
+      }
+    };
+    btn.onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') go(); };
+    setTimeout(() => inp.focus(), 50);
+  }
+
+  function scoreBox(me) {
+    return `<div class="score"><div>得分<b>${me.score}</b></div><div>排名<b>${me.rank}</b></div></div>`;
+  }
+
+  function render() {
+    const s = state, me = s.me, q = s.question;
+    const key = [s.phase, q && q.i, me.choice, me.score, s.players].join('|');
+    if (key === lastKey) return;
+    lastKey = key;
+    clearInterval(timerT);
+    if (s.phase === 'lobby') {
+      app.innerHTML = `<div class="card"><h1>已加入！</h1>
+        <div class="big">${esc(me.name)}</div>
+        <p class="muted pulse">等待老师开始游戏……</p>
+        <p class="muted">现在有 ${s.players} 位同学在房间里</p></div>`;
+      return;
+    }
+    if (s.phase === 'question' && q) {
+      const head = `<div class="timer"><span>第 ${q.i + 1} / ${s.total} 题</span><div class="bar"><i id="bar"></i></div><span id="sec"></span></div>`;
+      if (me.choice == null) {
+        app.innerHTML = `<div class="card">${head}<p class="q">${esc(q.q)}</p>
+          <div class="opts">${q.options.map((o, i) => `<button class="opt o${i}" data-i="${i}"><b>${LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</div></div>`;
+        app.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(q.i, +b.dataset.i));
+      } else {
+        app.innerHTML = `<div class="card">${head}<p class="q">${esc(q.q)}</p>
+          <div class="opts">${q.options.map((o, i) => `<div class="opt o${i} chosen ${i === me.choice ? 'me' : ''}"><b>${LETTERS[i]}</b><span>${esc(o)}</span></div>`).join('')}</div>
+          <p class="muted pulse" style="margin-top:16px">已提交，等待公布答案……</p></div>`;
+      }
+      tick();
+      timerT = setInterval(tick, 250);
+      return;
+    }
+    if ((s.phase === 'reveal' || s.phase === 'board') && q) {
+      const cls = me.choice == null ? 'none' : (me.correct ? 'ok' : 'no');
+      const title = me.choice == null ? '未作答' : (me.correct ? '回答正确！' : '回答错误');
+      app.innerHTML = `<div class="card">
+        <div class="result ${cls}"><div class="t">${title}</div><div class="p">${me.correct ? '+' + me.points + ' 分' : '+0 分'}</div></div>
+        <div class="ans"><span class="lbl">答案</span>${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</div>
+        ${q.explain ? `<div class="ans"><span class="lbl">解析</span>${esc(q.explain)}</div>` : ''}
+        ${scoreBox(me)}</div>`;
+      return;
+    }
+    if (s.phase === 'end') {
+      app.innerHTML = `<div class="card"><h1>游戏结束</h1>
+        <div class="big">${esc(me.name)}</div>
+        ${me.rank <= 3 ? `<p class="big" style="font-size:40px">${['🥇', '🥈', '🥉'][me.rank - 1]}</p>` : ''}
+        ${scoreBox(me)}<p class="muted" style="margin-top:16px">谢谢参与！请看大屏幕。</p></div>`;
+      return;
+    }
+  }
+
+  function tick() {
+    const left = Math.max(0, localDeadline - Date.now());
+    const bar = document.getElementById('bar'), sec = document.getElementById('sec');
+    if (bar) bar.style.width = (100 * left / (state.limit * 1000)) + '%';
+    if (sec) sec.textContent = Math.ceil(left / 1000) + ' 秒';
+    if (left <= 0 && state.me.choice == null) {
+      app.querySelectorAll('button.opt').forEach(b => { b.disabled = true; b.style.opacity = .5; });
+    }
+  }
+
+  async function answer(qi, choice) {
+    if (sending) return; sending = true;
+    app.querySelectorAll('button.opt').forEach(b => b.disabled = true);
+    try {
+      const r = await rpc('qz_answer', { p_code: code, p_token: token, p_q: qi, p_choice: choice });
+      if (r && r.ok) state.me.choice = choice;
+      render();
+    } catch (e) { app.querySelectorAll('button.opt').forEach(b => b.disabled = false); }
+    sending = false;
+    poll();
+  }
+
+  let fails = 0;
+  async function poll() {
+    clearTimeout(pollT);
+    try {
+      const s = await rpc('qz_state', { p_code: code, p_token: token });
+      fails = 0; document.getElementById('net').style.display = 'none';
+      if (s.phase === 'question' && s.remaining_ms != null) {
+        const d = Date.now() + s.remaining_ms;
+        if (!state || state.phase !== 'question' || !state.question || state.question.i !== s.question.i || Math.abs(d - localDeadline) > 1500) localDeadline = d;
+      }
+      state = s; render();
+    } catch (e) {
+      if (e.code === 'P0403') { localStorage.removeItem('qz_tok_' + code); token = null; return askName(); }
+      if (e.code === 'P0404') return askCode('房间不存在或已关闭');
+      if (++fails >= 2) document.getElementById('net').style.display = 'block';
+    }
+    pollT = setTimeout(poll, document.hidden ? 4000 : 1200);
+  }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && token) poll(); });
+
+  function start() { lastKey = ''; poll(); }
+
+  if (!code) return askCode();
+  document.getElementById('room').textContent = '房间 ' + code;
+  token = localStorage.getItem('qz_tok_' + code);
+  if (token) start(); else askName();
+})();
+</script>
+</body>
+</html>
