@@ -1,0 +1,49 @@
+/* =========================================================
+   语法与文化 · Biến màu, font và kích thước chữ
+   Sửa ở đây để đổi tông màu/font cho toàn bộ bài.
+   ========================================================= */
+
+/* Font tuỳ chọn: nếu nhóm thả tệp font có giấy phép (ví dụ Noto Serif SC – OFL)
+   vào thư mục fonts/ với đúng tên dưới đây thì trình chiếu sẽ dùng; nếu không
+   có tệp, trình duyệt tự bỏ qua và dùng font hệ thống trong danh sách dự phòng. */
+@font-face {
+  font-family: "DeckSerif";
+  src: local("Source Han Serif SC"), local("Source Han Serif CN"), local("Noto Serif SC"),
+       url("../fonts/NotoSerifSC-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DeckSerif";
+  src: local("Source Han Serif SC Bold"), local("Noto Serif SC Bold"),
+       url("../fonts/NotoSerifSC-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* Bảng màu đã chốt */
+  --paper:      #F8F3E8;  /* giấy trắng ngà */
+  --jade:       #A9C8BA;  /* xanh ngọc Hán phục – chủ đạo */
+  --jade-deep:  #7FA898;
+  --ink:        #314739;  /* mực xanh rêu – thân bài */
+  --ink-soft:   #5d7062;
+  --wine:       #790000;  /* đỏ rượu vang – đầu đề */
+  --gold:       #D8B675;  /* vàng champagne – ánh sáng, lộ trình */
+  --gold-soft:  #ead6a8;
+  --peach:      #EDC5C2;  /* hồng đào – cánh hoa */
+  --seal:       #A63D48;  /* đỏ son – triện nhỏ */
+
+  /* Font: hành thư cho vài chữ tiêu đề, 思源宋体 cho đề mục, 楷体 cho ví dụ */
+  --f-brush: "Xingkai SC", "STXingkai", "华文行楷", "Libian SC", "Kaiti SC", "STKaiti", "KaiTi", serif;
+  --f-serif: "DeckSerif", "Source Han Serif SC", "Noto Serif SC", "思源宋体", "Songti SC", "STSong", "SimSun", "宋体", serif;
+  --f-kai:   "Kaiti SC", "STKaiti", "KaiTi", "楷体", "BiauKai", "DeckSerif", "Songti SC", "SimSun", serif;
+  --f-vi:    -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; /* chữ tiếng Việt cho người soạn */
+  --f-ui:    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+
+  /* Cỡ chữ ở sân khấu chuẩn 1920 × 1080 (tự co theo cửa sổ) */
+  --fs-body:    40px;   /* thân bài 36–44 */
+  --fs-example: 56px;   /* ví dụ 48–60 */
+  --fs-head:    64px;
+  --fs-small:   28px;
+}
