@@ -24,7 +24,7 @@
 
     const score = graded && o.score != null ? `<div class="score"><b>${o.score}/${K.length}</b><small>câu đúng</small><small>${fmt10(o.score, K.length)} điểm</small></div>` : '';
 
-    const tf = ex.tf.map((t, i) => {
+    const tf = (ex.tf || []).map((t, i) => {
       const n = i + 1, a = A[n], k = kv(n);
       const mk = v => {
         const sel = a === v, right = graded && k === v && a !== v;
@@ -46,12 +46,25 @@
       const col = s => Array.from({ length: 5 }, (_, i) => one(s + i)).join('');
       return `<div class="mcgrid"><div>${col(a)}</div><div>${col(b)}</div></div>`;
     };
+    const range = ([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => one(a + i)).join('');
+    const cls = 'paper' + (o.locked ? ' locked' : '');
+
+    // Đề có bố cục riêng (ex.layout: mỗi trang một danh sách khối) — ví dụ HSK 5, 45 câu trắc nghiệm
+    if (ex.layout) return ex.layout.map((pg, i) => `<div class="${cls}">${i === 0 ? head + score : ''}${pg.map(b =>
+        b.t ? `<div class="sec-t${b.c ? ' c' : ''}${b.i ? ' i' : ''}">${esc(b.t)}</div>`
+        : b.cols ? `<div class="mcgrid"><div>${range(b.cols[0])}</div><div>${range(b.cols[1])}</div></div>` : '').join('')}
+        <div class="pagefoot">${i + 1}</div></div>`).join('');
 
     // Trang 1: đầu đề + 1–10 + khối 11–20; trang 2: khối 21–30 (giống bản PDF)
-    return `<div class="paper${o.locked ? ' locked' : ''}">${head}${score}
+    return `<div class="${cls}">${head}${score}
         <div class="sec-t">${esc(ex.tfTitle)}</div>${tf}${block(ex.blocks[0])}<div class="pagefoot">1</div></div>
-      <div class="paper${o.locked ? ' locked' : ''}">${block(ex.blocks[1])}<div class="pagefoot">2</div></div>`;
+      <div class="${cls}">${block(ex.blocks[1])}<div class="pagefoot">2</div></div>`;
   }
+
+  const nQ = ex => (ex.tf || []).length + Object.keys(ex.mc || {}).length;
+  const isTF = (ex, n) => n <= (ex.tf || []).length;
+  // các đoạn hội thoại/bài đọc dài dùng chung cho nhiều câu (cho trang băng của cô)
+  const groupsOf = ex => ex.groups || (ex.passage ? [{ id: 'bai-doc-26-30', name: 'Bài đọc 26–30', qs: [26, 30] }] : []);
 
   function fmt10(score, n) { return (Math.round(score / n * 100) / 10).toLocaleString('vi-VN'); }
   function mmss(s) {
@@ -69,5 +82,5 @@
     if (/fetch|network|Failed/i.test(m)) return 'Mất kết nối mạng, em thử lại nhé.';
     return m;
   }
-  window.TN = { paper, esc, mmss, fmt10, qAt, errText, TFV };
+  window.TN = { paper, esc, mmss, fmt10, qAt, errText, TFV, nQ, isTF, groupsOf };
 })();

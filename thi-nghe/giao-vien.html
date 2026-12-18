@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giáo viên · Thi thử Nghe tốt nghiệp</title><meta name="robots" content="noindex">
-<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261216b">
+<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261218a">
 <style>
 html, body { background: #F0EBF8; font-family: var(--lat); }
 .top { position: sticky; top: 0; z-index: 30; background: #fff; border-bottom: 1px solid #ddd; }
@@ -110,7 +110,7 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
 <main class="wrap" id="app"></main>
 <div id="veil"></div>
 <script src="../config.js"></script><script src="../js/vendor/supabase.js"></script><script src="../js/vendor/qrcode.js"></script>
-<script src="assets/paper.js?v=20261216b"></script>
+<script src="assets/paper.js?v=20261218a"></script>
 <script>
 (function () {
   const C = window.BG_CONFIG, sb = supabase.createClient(C.supabaseUrl, C.supabaseAnonKey);
@@ -277,10 +277,10 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
       <div class="box"><div class="sortbar">Sắp xếp: <select id="sb"><option value="num">Đang làm trước</option><option value="name">Theo tên</option><option value="score">Điểm cao trước</option></select>
         <span class="sub">Tự cập nhật 3 giây/lần</span></div>
         <div class="legend"><span><i style="background:#e5e5e5"></i>chưa làm</span><span><i style="background:#8AB4F8"></i>đã khoanh</span><span><i style="background:#34A853"></i>đúng</span><span><i style="background:#EA4335"></i>sai</span><span><i style="outline:2px solid #F9AB00;background:#fff"></i>câu băng đang phát</span></div>
-        ${at.length ? `<div style="overflow-x:auto"><table class="st"><thead><tr><th>#</th><th>Họ tên</th><th>Lớp</th><th>Trạng thái</th><th>Tiến độ 30 câu</th><th>Đã làm</th><th>Rời trang</th><th>Còn lại / Nộp lúc</th><th>Điểm</th></tr></thead><tbody>
+        ${at.length ? `<div style="overflow-x:auto"><table class="st"><thead><tr><th>#</th><th>Họ tên</th><th>Lớp</th><th>Trạng thái</th><th>Tiến độ ${N} câu</th><th>Đã làm</th><th>Rời trang</th><th>Còn lại / Nộp lúc</th><th>Điểm</th></tr></thead><tbody>
         ${rows.map(({ a, s }, i) => `<tr class="click" data-id="${a.id}"><td>${i + 1}</td><td><b>${esc(a.name)}</b></td><td>${esc(a.className)}</td>
           <td><span class="pill ${s.k}">${s.t}</span>${(s.k === 'live' || s.k === 'away') && a.listenQ ? `<div class="sub" style="font-size:.78em">đang nghe câu ${a.listenQ}</div>` : ''}</td>
-          <td><div class="cells">${board.key.map((k, j) => { const v = a.answers[j + 1];
+          <td><div class="cells" style="grid-template-columns:repeat(${N},9px)">${board.key.map((k, j) => { const v = a.answers[j + 1];
               const cls = a.submittedAt ? (v === k ? 'ok' : 'no') : (v ? 'a' : '');
               return `<i class="${cls}${!a.submittedAt && a.listenQ === j + 1 ? ' now' : ''}" title="Câu ${j + 1}: ${v ? (TN.TFV[v] || v) : 'chưa làm'}"></i>`; }).join('')}</div></td>
           <td class="num">${nAns(a)}/${N}</td>
@@ -304,9 +304,9 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
     });
     const worst = [...qs].sort((a, b) => b.wrong - a.wrong || a.n - b.n);
     const order = sortBy === 'wrong' ? worst : qs;
-    const stem = n => n <= 10 ? ex.tf[n - 1] : '';
-    const optLabel = (n, v) => v === '-' ? 'Bỏ trống' : n <= 10 ? (v === 'D' ? 'Đúng' : 'Sai') : ex.mc[n]['ABCD'.indexOf(v)];
-    const optKeys = n => (n <= 10 ? ['D', 'S'] : ['A', 'B', 'C', 'D']);
+    const stem = n => TN.isTF(ex, n) ? ex.tf[n - 1] : '';
+    const optLabel = (n, v) => v === '-' ? 'Bỏ trống' : TN.isTF(ex, n) ? (v === 'D' ? 'Đúng' : 'Sai') : ex.mc[n]['ABCD'.indexOf(v)];
+    const optKeys = n => (TN.isTF(ex, n) ? ['D', 'S'] : ['A', 'B', 'C', 'D']);
     $('tabv').innerHTML = `<div class="kpis" style="margin-bottom:12px">
         <div class="kpi"><b>${sub.length}</b><span>bài đã nộp</span></div>
         <div class="kpi"><b>${(Math.round(avg * 10) / 10).toLocaleString('vi-VN')}/${N}</b><span>điểm trung bình (${TN.fmt10(avg, N)}đ)</span></div>
@@ -328,7 +328,7 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
     $('sq').value = sortBy === 'wrong' ? 'wrong' : 'num';
     $('sq').onchange = e => { sortBy = e.target.value; statTab(); };
   }
-  const n10 = (n, v) => n <= 10 ? TN.TFV[v] : v;
+  const n10 = (n, v) => TN.isTF(board.ex, n) ? TN.TFV[v] : v;
 
   function leaveList(a) {
     const lv = a.leaves || [], t0 = new Date(a.startedAt), tm = d => new Date(d).toLocaleTimeString('vi-VN');
@@ -368,7 +368,7 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
     const ex = await loadExam(examId), keyRow = examsDb.find(e => e.id === examId);
     const K = keyRow ? keyRow.key : [];
     const tracks = [{ id: 'mo-dau', name: 'Mở đầu' }, ...ex.seg.map(s => ({ id: 'q' + String(s.n).padStart(2, '0'), name: 'Câu ' + s.n, n: s.n }))];
-    if (ex.passage) tracks.push({ id: 'bai-doc-26-30', name: 'Bài đọc 26–30', wide: true });
+    TN.groupsOf(ex).forEach(g => tracks.push({ id: g.id, name: g.name, wide: true }));
     tracks.push({ id: 'full', name: 'Cả băng', wide: true });
     let cur = 1, showKey = false;
     app.innerHTML = `<div class="box head"><h1>Băng từng câu</h1><div class="sub">${esc(ex.head[0])} · ${esc(keyRow ? keyRow.title : '')} · băng đã cắt thành ${ex.seg.length} câu riêng.</div>
@@ -397,7 +397,7 @@ table.st { width: 100%; border-collapse: collapse; font-size: .92em; }
       if (!n) { q.hidden = true; return; }
       q.hidden = false;
       const k = K[n - 1];
-      q.innerHTML = n <= 10 ? `${n}.★ ${esc(ex.tf[n - 1])}${showKey ? ` <span class="k">（${TN.TFV[k]}）</span>` : ''}`
+      q.innerHTML = TN.isTF(ex, n) ? `${n}.★ ${esc(ex.tf[n - 1])}${showKey ? ` <span class="k">（${TN.TFV[k]}）</span>` : ''}`
         : ex.mc[n].map((t, j) => `<div${showKey && 'ABCD'[j] === k ? ' class="k"' : ''}>${'ABCD'[j]}. ${t}${showKey && 'ABCD'[j] === k ? ' ✓' : ''}</div>`).join('');
     }
     au.onplay = () => $('pp').textContent = '❚❚'; au.onpause = () => $('pp').textContent = '▶';

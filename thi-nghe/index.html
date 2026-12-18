@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thi thử Nghe tốt nghiệp</title><meta name="robots" content="noindex">
-<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261216b">
+<link rel="icon" href="assets/logo-bk.png"><link rel="stylesheet" href="assets/thi.css?v=20261218a">
 </head>
 <body>
 <header class="deck"><div class="deck-in">
@@ -26,7 +26,7 @@
 <audio id="au" preload="auto"></audio>
 <div id="veil"></div>
 <script src="../config.js"></script><script src="../js/vendor/supabase.js"></script>
-<script src="assets/paper.js?v=20261216b"></script>
+<script src="assets/paper.js?v=20261218a"></script>
 <script>
 (function () {
   const C = window.BG_CONFIG, sb = supabase.createClient(C.supabaseUrl, C.supabaseAnonKey, { auth: { persistSession: false } });
@@ -174,7 +174,7 @@
     else if (!tok) o.locked = true;
     desk.innerHTML = ex ? TN.paper(ex, o) : '';
     const n = Object.keys(answers).length;
-    $('cnt').textContent = n + '/' + (ex?.tf.length + Object.keys(ex?.mc || {}).length || 30) + ' câu';
+    $('cnt').textContent = n + '/' + (ex ? TN.nQ(ex) : 30) + ' câu';
   }
   desk.addEventListener('click', e => {
     const el = e.target.closest('[data-q]');
@@ -206,8 +206,8 @@
 
   // ---------- nộp bài ----------
   function confirmSubmit() {
-    const all = Array.from({ length: 30 }, (_, i) => String(i + 1)), miss = all.filter(q => !answers[q]);
-    veilCard(`<h2>Nộp bài?</h2>${miss.length ? `<p>Em còn <b>${miss.length} câu</b> chưa làm: ${miss.join(', ')}.</p>` : '<p>Em đã làm đủ 30 câu.</p>'}
+    const all = Array.from({ length: TN.nQ(ex) }, (_, i) => String(i + 1)), miss = all.filter(q => !answers[q]);
+    veilCard(`<h2>Nộp bài?</h2>${miss.length ? `<p>Em còn <b>${miss.length} câu</b> chưa làm: ${miss.join(', ')}.</p>` : `<p>Em đã làm đủ ${all.length} câu.</p>`}
       <p>Nộp xong không sửa được nữa, và em sẽ thấy điểm, đáp án ngay.</p>
       <div class="row"><button class="btn" id="no">Làm tiếp</button><button class="btn primary" id="ok">Nộp bài</button></div>`);
     $('no').onclick = closeVeil; $('ok').onclick = () => { closeVeil(); submit(); };

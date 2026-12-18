@@ -58,6 +58,10 @@ a { color: var(--red); }
 .who span { white-space: nowrap; }
 .who .hw { font-family: var(--hand); color: var(--pen); font-size: 1.12em; border-bottom: 1px dotted #555; padding: 0 10px; }
 .sec-t { margin: 16px 0 6px; }
+.sec-t.c { text-align: center; font-weight: 700; margin: 10px 0 4px; }
+.sec-t.i { margin-top: 4px; }
+.ph + .who + .sec-t, .score + .sec-t { margin-top: 22px; }
+.sec-t + .sec-t { margin-top: 4px; }
 .tf { display: flex; align-items: baseline; gap: 6px; padding: 5px 0; }
 .tf .n { white-space: nowrap; }
 .tf .txt { flex: 1; }
