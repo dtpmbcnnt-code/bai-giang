@@ -18,7 +18,22 @@ window.DECK = {
     title: "语法与文化",
     subtitle: "语言与文化",
     org: "ULIS",
-    presenters: []            // ví dụ: ["……", "……"] – để trống thì không hiện
+    presenters: [],           // ví dụ: ["……", "……"] – để trống thì không hiện
+    // Danh sách nhóm (Mai gửi 18/12) — hiện ở trang ngay sau trang bìa; để trống thì bỏ trang đó.
+    team: [
+      "Phùng Thị Quỳnh Giao",
+      "Nguyễn Thị Nhung",
+      "Lương Hồng Loan",
+      "Đỗ Thị Phương Mai",
+      "Trần Thị Thu Trang",
+      "Đỗ Thị Ngọc Tuyến",
+      "Điêu Thị Chuyên",
+      "Đặng Thị Dung",
+      "Dương Thị Phương Thanh",
+      "Đặng Thị Hằng",
+      "La Xương Hà Mi",
+      "Hoàng Thị Phương Anh"
+    ]
   },
 
   /* ---------- Video mở đầu (Google Flow) ----------

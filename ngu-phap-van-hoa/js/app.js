@@ -119,7 +119,7 @@
     if (screen === 'step') { S.r = opts.r; S.s = opts.s || 0; S.lastStep[D.regions[S.r].id] = S.s; }
     if (!opts.nosave) save();
     const el = ({
-      cover: renderCover, intro: renderIntro, map: renderMap, step: renderStep,
+      cover: renderCover, team: renderTeam, intro: renderIntro, map: renderMap, step: renderStep,
       summary: renderSummary, references: renderRefs, outro: renderOutro, thanks: renderThanks
     })[screen](opts);
     show(el);
@@ -131,7 +131,8 @@
   function afterRefs() { return hasOutro() || PREVIEW ? 'outro' : 'thanks'; }
   function next() {
     switch (S.screen) {
-      case 'cover': return go('intro', { autoplay: true });
+      case 'cover': return hasTeam() ? go('team') : go('intro', { autoplay: true });
+      case 'team': return go('intro', { autoplay: true });
       case 'intro': return toMapWithLight();
       case 'map': return mapNext();
       case 'step': {
@@ -150,7 +151,8 @@
   function prev() {
     switch (S.screen) {
       case 'cover': return;
-      case 'intro': return go('cover');
+      case 'intro': return go(hasTeam() ? 'team' : 'cover');
+      case 'team': return go('cover');
       case 'map':
         if (S.lastLeft && D.regions[S.lastLeft.r]) {
           const n = steps(S.lastLeft.r).length;
@@ -350,11 +352,26 @@
         if (sc === 'step' && D.regions[S.r]) return go('step', { r: S.r, s: Math.min(S.s, steps(S.r).length - 1) });
         return go(sc === 'cover' ? 'intro' : sc, { autoplay: false });
       }
+      if (hasTeam()) return go('team');
       go('intro', { autoplay: true });
     });
     const rs = el.querySelector('[data-restart]');
     if (rs) rs.addEventListener('click', askReset);
     return el;
+  }
+
+  /* ---------------- DANH SÁCH NHÓM (sau trang bìa; D.meta.team) ---------------- */
+  function hasTeam() { return !empty(D.meta && D.meta.team); }
+  function renderTeam() {
+    const t = D.meta.team;
+    return h(`<section class="screen paper team-screen">
+      ${EL('sen-hong', 'right:40px;bottom:30px;width:260px')}
+      <div class="page">
+        <div class="kicker"><span class="seal sq">小组</span><span class="k-txt">${esc(D.meta.title)}</span></div>
+        <h2 class="head">小组成员</h2>
+        <ol class="team-list">${t.map(n => `<li>${esc(n)}</li>`).join('')}</ol>
+      </div>
+    </section>`);
   }
 
   /* ---------------- VIDEO (mở đầu / tạm biệt) ---------------- */
@@ -443,7 +460,7 @@
     return videoScreen({
       list: introList(), autoplay: opts.autoplay, poster: D.intro && D.intro.poster,
       doneLabel: '进入地图', placeholderTitle: '穿越时空之门', todoNote: 'Chưa có video mở đầu (intro.full hoặc intro.clips trong deck.js)',
-      onDone: toMapWithLight, onBack: () => go('cover')
+      onDone: toMapWithLight, onBack: () => go(hasTeam() ? 'team' : 'cover')
     });
   }
   function renderOutro(opts) {
